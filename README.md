@@ -4,6 +4,12 @@
 
 **许可**：代码 [MIT](LICENSE) · 数据 [CC BY-NC 4.0](LICENSE-DATA) · 数值来源与免责见 [NOTICE](NOTICE) · 更新日志见 [CHANGELOG.md](CHANGELOG.md)。
 
+## 架构
+
+![mechanical-kit 项目架构](docs/architecture.svg)
+
+四个分区：**① 书源与证据链**（PDF → Swift 工具 → 页图/OCR → 拆章记录，全程零模型）→ **② 沉淀资产**（公式库、表字典、画法函数、出图管线与计算书模板）→ **③ 验收与入口**（`check/` 验收器、`mdkit` CLI、两份标准 Agent Skill 与交付物）→ **④ 版本与发布**（`skills/` 唯一真源、跨 Agent 安装器与白名单发布树）。
+
 ## 一分钟安装
 
 ```bash

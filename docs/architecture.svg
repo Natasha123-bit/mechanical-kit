@@ -31,7 +31,7 @@
   </defs>
   <rect class="bg" width="1040" height="940"/>
   <text x="40" y="66" class="t1 serif">mechanical-kit · 项目架构</text>
-  <text x="40" y="93" class="note">三本书 → 一章一库 · 25 个 mdkit 子命令 · 60 个测试目标 / 9,310 条断言</text>
+  <text x="40" y="93" class="note">三本书 → 一章一库 · 27 个 mdkit 子命令 · 60 个测试目标 / 9,310 条断言</text>
   <text x="1000" y="93" class="meta mono" text-anchor="end">v0.1.0</text>
   <line x1="40" y1="116" x2="1000" y2="116" class="sep"/>
   <text x="40" y="148" class="num serif">01</text>
@@ -86,7 +86,7 @@
   <text x="450.4" y="398" class="ct mono">lib/drawing/</text>
   <text x="450.4" y="422" class="d2">图样型 · 画法函数</text>
   <text x="450.4" y="441" class="d2">图幅层 · AST 契约</text>
-  <text x="450.4" y="460" class="d3">134 用例 · 632 断言</text>
+  <text x="450.4" y="460" class="d3">135 用例 · 636 断言</text>
   <rect x="631.6" y="372" width="171.2" height="112" rx="12" class="card"/>
   <text x="647.6" y="398" class="ct mono">draw/ · 出图管线</text>
   <text x="647.6" y="422" class="d2">GB 图元 · 毫米坐标</text>
@@ -110,7 +110,7 @@
   <text x="56.0" y="652" class="d3">只读测量 · 编号闭环</text>
   <line x1="265.0" y1="620.0" x2="277.0" y2="620.0" class="arw" marker-end="url(#arw)"/>
   <rect x="286.0" y="564" width="222.0" height="112" rx="12" class="card"/>
-  <text x="302.0" y="590" class="ct mono">mdkit.py · 25 个子命令</text>
+  <text x="302.0" y="590" class="ct mono">mdkit · 27 个子命令</text>
   <text x="302.0" y="614" class="d2">唯一命令行入口</text>
   <text x="302.0" y="633" class="d2">读库 · 扫描 · 验收 · 排版</text>
   <text x="302.0" y="652" class="d3">缺省三本书 · 0 断言即红</text>
