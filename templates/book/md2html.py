@@ -30,17 +30,17 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+_ROOT = os.path.normpath(os.path.join(HERE, os.pardir, os.pardir))
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+import mdkit_paths  # noqa: E402
+
 KA_DIR = os.path.normpath(os.path.join(HERE, os.pardir, "katex"))
 KA_JS = os.path.join(KA_DIR, "katex.min.js")
 KA_CSS = os.path.join(KA_DIR, "katex.min.css")
 KA_FONTS = os.path.join(KA_DIR, "fonts")
 RENDER_JS = os.path.join(HERE, "katex_render.js")
 BOOK_CSS = os.path.join(HERE, "book.css")
-
-CHROME_GLOBS = [
-    "~/.hermes/tools/chromium-*/chrome-mac-arm64/*.app/Contents/MacOS/*",
-    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-]
 
 
 class MdError(Exception):
@@ -307,17 +307,14 @@ def link_katex(dst_dir):
 
 
 def find_chrome():
-    for pat in CHROME_GLOBS:
-        hits = sorted(glob.glob(os.path.expanduser(pat)))
-        if hits:
-            return hits[-1]
-    return None
+    return mdkit_paths.find_chrome()
 
 
 def print_pdf(html_path, pdf_path=None):
     chrome = find_chrome()
     if not chrome:
-        raise MdError("找不到 Chrome（试过 ~/.hermes/tools/chromium-* 与 /Applications）")
+        raise MdError("找不到 Chrome（设置 MDKIT_CHROME 或安装 Chrome/Chromium，再跑 mdkit doctor）")
+    chrome = str(chrome)
     pdf_path = pdf_path or os.path.splitext(html_path)[0] + ".pdf"
     p = subprocess.run([chrome, "--headless=new", "--disable-gpu", "--allow-file-access-from-files",
                         "--no-pdf-header-footer", f"--print-to-pdf={pdf_path}",

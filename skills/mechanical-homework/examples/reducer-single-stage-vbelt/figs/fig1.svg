@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" font-family="STFangsong, FangSong, serif">
+<rect x="120" y="250" width="570" height="220" fill="none" stroke="#000" stroke-width="2.0"/>
+<line x1="560" y1="108" x2="560" y2="470" stroke="#000" stroke-width="1.5"/>
+<line x1="460" y1="250" x2="460" y2="500" stroke="#000" stroke-width="1.5"/>
+<line x1="551" y1="238" x2="551" y2="262" stroke="#000" stroke-width="1.7"/><line x1="569" y1="238" x2="569" y2="262" stroke="#000" stroke-width="1.7"/>
+<line x1="551" y1="458" x2="551" y2="482" stroke="#000" stroke-width="1.7"/><line x1="569" y1="458" x2="569" y2="482" stroke="#000" stroke-width="1.7"/>
+<line x1="451" y1="238" x2="451" y2="262" stroke="#000" stroke-width="1.7"/><line x1="469" y1="238" x2="469" y2="262" stroke="#000" stroke-width="1.7"/>
+<line x1="451" y1="458" x2="451" y2="482" stroke="#000" stroke-width="1.7"/><line x1="469" y1="458" x2="469" y2="482" stroke="#000" stroke-width="1.7"/>
+<rect x="543" y="343" width="34" height="34" fill="none" stroke="#000" stroke-width="1.8"/><line x1="552" y1="352" x2="568" y2="368" stroke="#000" stroke-width="1.5"/><line x1="552" y1="368" x2="568" y2="352" stroke="#000" stroke-width="1.5"/>
+<rect x="377" y="341" width="166" height="38" fill="none" stroke="#000" stroke-width="1.8"/><line x1="452" y1="352" x2="468" y2="368" stroke="#000" stroke-width="1.5"/><line x1="452" y1="368" x2="468" y2="352" stroke="#000" stroke-width="1.5"/>
+<rect x="498" y="108" width="124" height="42" fill="none" stroke="#000" stroke-width="1.8"/>
+<line x1="498" y1="108" x2="498" y2="150" stroke="#000" stroke-width="1.8"/>
+<rect x="760" y="172" width="80" height="106" fill="none" stroke="#000" stroke-width="1.8"/>
+<rect x="774" y="150" width="52" height="22" fill="none" stroke="#000" stroke-width="1.8"/>
+<rect x="774" y="278" width="52" height="22" fill="none" stroke="#000" stroke-width="1.8"/>
+<line x1="800" y1="138" x2="800" y2="312" stroke="#000" stroke-width="0.9" stroke-dasharray="12,5,2,5"/>
+<line x1="800" y1="150" x2="800" y2="108" stroke="#000" stroke-width="1.9"/>
+<rect x="780" y="108" width="40" height="42" fill="none" stroke="#000" stroke-width="1.8"/>
+<line x1="780" y1="108" x2="622" y2="108" stroke="#000" stroke-width="1.9"/>
+<line x1="780" y1="150" x2="622" y2="150" stroke="#000" stroke-width="1.9"/>
+<rect x="434" y="505" width="52" height="9" fill="none" stroke="#000" stroke-width="1.8"/>
+<rect x="434" y="520" width="52" height="9" fill="none" stroke="#000" stroke-width="1.8"/>
+<line x1="460" y1="529" x2="460" y2="566" stroke="#000" stroke-width="1.9"/>
+<rect x="398" y="566" width="124" height="104" fill="none" stroke="#000" stroke-width="1.8"/>
+<line x1="460" y1="566" x2="460" y2="672" stroke="#000" stroke-width="0.9" stroke-dasharray="12,5,2,5"/>
+<text x="872" y="152" font-size="21" text-anchor="middle" fill="#000">1</text>
+<line x1="863" y1="145" x2="840" y2="212" stroke="#000" stroke-width="1.0"/>
+<text x="706" y="52" font-size="21" text-anchor="middle" fill="#000">2</text>
+<line x1="697" y1="45" x2="690" y2="108" stroke="#000" stroke-width="1.0"/>
+<text x="86" y="196" font-size="21" text-anchor="middle" fill="#000">3</text>
+<line x1="95" y1="189" x2="122" y2="262" stroke="#000" stroke-width="1.0"/>
+<text x="214" y="512" font-size="21" text-anchor="middle" fill="#000">4</text>
+<line x1="223" y1="505" x2="434" y2="511" stroke="#000" stroke-width="1.0"/>
+<text x="150" y="616" font-size="21" text-anchor="middle" fill="#000">5</text>
+<line x1="159" y1="609" x2="398" y2="618" stroke="#000" stroke-width="1.0"/>
+</svg>

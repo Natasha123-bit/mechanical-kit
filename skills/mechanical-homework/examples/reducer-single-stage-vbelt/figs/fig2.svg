@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="194.8mm" height="84mm" viewBox="0 0 194.8 84">
+<title></title>
+<style>.thick{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;}.thin{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;}.center{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:8 2 1 2;}.hidden{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:4 1.5;}.wavy{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:6 2;}.phase{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;}.thick-hidden{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;stroke-dasharray:4 1.5;}.thick-center{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;stroke-dasharray:18 3 1 3;}.double-dash{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:18 5 1 5 1 5;}.txt{fill:#000;font-family:'PingFang SC','Heiti SC',sans-serif;}polygon.solid{fill:#000}</style>
+<line x1="16" y1="44" x2="164.8" y2="44" class="center"/>
+<polygon points="20,35.75 46.4,35.75 46.4,34.375 79.95,34.375 79.95,34.375 89.3,34.375 89.3,32.45 97.55,32.45 97.55,29.562 139.9,29.562 139.9,32.45 148.15,32.45 148.15,34.375 157.5,34.375 157.5,35.75 160.8,35.75 160.8,52.25 157.5,52.25 157.5,53.625 148.15,53.625 148.15,55.55 139.9,55.55 139.9,58.438 97.55,58.438 97.55,55.55 89.3,55.55 89.3,53.625 79.95,53.625 79.95,53.625 46.4,53.625 46.4,52.25 20,52.25" class="thick" fill="none"/>
+<line x1="46.4" y1="53.625" x2="46.4" y2="34.375" class="thick"/>
+<line x1="89.3" y1="55.55" x2="89.3" y2="32.45" class="thick"/>
+<line x1="97.55" y1="58.438" x2="97.55" y2="29.562" class="thick"/>
+<line x1="139.9" y1="58.438" x2="139.9" y2="29.562" class="thick"/>
+<line x1="148.15" y1="55.55" x2="148.15" y2="32.45" class="thick"/>
+<line x1="157.5" y1="53.625" x2="157.5" y2="34.375" class="thick"/>
+<rect x="97.55" y="25.85" width="42.35" height="36.3" class="hidden" fill="none"/>
+<line x1="33.2" y1="52.25" x2="33.2" y2="35.75" class="thin"/>
+<polygon points="33.2,35.75 33.74,38.75 32.66,38.75" class="thin solid" fill="#000"/>
+<polygon points="33.2,52.25 32.66,49.25 33.74,49.25" class="thin solid" fill="#000"/>
+<text x="32.4" y="40.7" font-size="3.2" text-anchor="middle" class="txt" transform="rotate(-90 32.4 40.7)">⌀30</text>
+<line x1="67.85" y1="53.625" x2="67.85" y2="34.375" class="thin"/>
+<polygon points="67.85,34.375 68.39,37.375 67.31,37.375" class="thin solid" fill="#000"/>
+<polygon points="67.85,53.625 67.31,50.625 68.39,50.625" class="thin solid" fill="#000"/>
+<text x="67.05" y="40.15" font-size="3.2" text-anchor="middle" class="txt" transform="rotate(-90 67.05 40.15)">⌀35</text>
+<line x1="93.425" y1="55.55" x2="93.425" y2="32.45" class="thin"/>
+<polygon points="93.425,32.45 93.965,35.45 92.885,35.45" class="thin solid" fill="#000"/>
+<polygon points="93.425,55.55 92.885,52.55 93.965,52.55" class="thin solid" fill="#000"/>
+<text x="92.625" y="39.38" font-size="3.2" text-anchor="middle" class="txt" transform="rotate(-90 92.625 39.38)">⌀42</text>
+<line x1="118.725" y1="58.438" x2="118.725" y2="29.562" class="thin"/>
+<polygon points="118.725,29.562 119.265,32.562 118.185,32.562" class="thin solid" fill="#000"/>
+<polygon points="118.725,58.438 118.185,55.438 119.265,55.438" class="thin solid" fill="#000"/>
+<text x="117.925" y="38.225" font-size="3.2" text-anchor="middle" class="txt" transform="rotate(-90 117.925 38.225)">⌀52.5</text>
+<line x1="144.025" y1="55.55" x2="144.025" y2="32.45" class="thin"/>
+<polygon points="144.025,32.45 144.565,35.45 143.485,35.45" class="thin solid" fill="#000"/>
+<polygon points="144.025,55.55 143.485,52.55 144.565,52.55" class="thin solid" fill="#000"/>
+<text x="143.225" y="39.38" font-size="3.2" text-anchor="middle" class="txt" transform="rotate(-90 143.225 39.38)">⌀42</text>
+<line x1="152.825" y1="53.625" x2="152.825" y2="34.375" class="thin"/>
+<polygon points="152.825,34.375 153.365,37.375 152.285,37.375" class="thin solid" fill="#000"/>
+<polygon points="152.825,53.625 152.285,50.625 153.365,50.625" class="thin solid" fill="#000"/>
+<text x="152.025" y="40.15" font-size="3.2" text-anchor="middle" class="txt" transform="rotate(-90 152.025 40.15)">⌀35</text>
+<line x1="159.15" y1="52.25" x2="159.15" y2="35.75" class="thin"/>
+<polygon points="159.15,35.75 159.69,38.75 158.61,38.75" class="thin solid" fill="#000"/>
+<polygon points="159.15,52.25 158.61,49.25 159.69,49.25" class="thin solid" fill="#000"/>
+<text x="158.35" y="40.7" font-size="3.2" text-anchor="middle" class="txt" transform="rotate(-90 158.35 40.7)">⌀30</text>
+<polygon points="84.625,33.575 84.085,30.575 85.165,30.575" class="thin solid" fill="#000"/>
+<line x1="84.625" y1="30.575" x2="84.625" y2="20.562" class="thin"/>
+<text x="84.625" y="17.963" font-size="3.2" text-anchor="middle" class="txt">左轴承 6207</text>
+<polygon points="148.48,33.575 147.94,30.575 149.02,30.575" class="thin solid" fill="#000"/>
+<line x1="148.48" y1="30.575" x2="148.48" y2="12.203" class="thin"/>
+<text x="152.825" y="9.603" font-size="3.2" text-anchor="middle" class="txt">右轴承 6207</text>
+<line x1="20" y1="65.438" x2="46.4" y2="65.438" class="thin"/>
+<polygon points="20,65.438 23,64.898 23,65.977" class="thin solid" fill="#000"/>
+<polygon points="46.4,65.438 43.4,65.977 43.4,64.898" class="thin solid" fill="#000"/>
+<line x1="20" y1="52.75" x2="20" y2="67.438" class="thin"/>
+<line x1="46.4" y1="52.75" x2="46.4" y2="67.438" class="thin"/>
+<text x="33.2" y="64.237" font-size="3.2" text-anchor="middle" class="txt">48</text>
+<line x1="46.4" y1="65.438" x2="79.95" y2="65.438" class="thin"/>
+<polygon points="46.4,65.438 49.4,64.898 49.4,65.977" class="thin solid" fill="#000"/>
+<polygon points="79.95,65.438 76.95,65.977 76.95,64.898" class="thin solid" fill="#000"/>
+<line x1="46.4" y1="54.125" x2="46.4" y2="67.438" class="thin"/>
+<line x1="79.95" y1="54.125" x2="79.95" y2="67.438" class="thin"/>
+<text x="63.175" y="64.237" font-size="3.2" text-anchor="middle" class="txt">61</text>
+<line x1="79.95" y1="65.438" x2="89.3" y2="65.438" class="thin"/>
+<polygon points="79.95,65.438 82.95,64.898 82.95,65.977" class="thin solid" fill="#000"/>
+<polygon points="89.3,65.438 86.3,65.977 86.3,64.898" class="thin solid" fill="#000"/>
+<line x1="79.95" y1="54.125" x2="79.95" y2="67.438" class="thin"/>
+<line x1="89.3" y1="54.125" x2="89.3" y2="67.438" class="thin"/>
+<text x="84.625" y="64.237" font-size="3.2" text-anchor="middle" class="txt">17</text>
+<line x1="89.3" y1="73.797" x2="97.55" y2="73.797" class="thin"/>
+<polygon points="89.3,73.797 92.3,73.257 92.3,74.338" class="thin solid" fill="#000"/>
+<polygon points="97.55,73.797 94.55,74.338 94.55,73.257" class="thin solid" fill="#000"/>
+<line x1="89.3" y1="56.05" x2="89.3" y2="75.797" class="thin"/>
+<line x1="97.55" y1="56.05" x2="97.55" y2="75.797" class="thin"/>
+<text x="93.425" y="72.597" font-size="3.2" text-anchor="middle" class="txt">15</text>
+<line x1="97.55" y1="65.438" x2="139.9" y2="65.438" class="thin"/>
+<polygon points="97.55,65.438 100.55,64.898 100.55,65.977" class="thin solid" fill="#000"/>
+<polygon points="139.9,65.438 136.9,65.977 136.9,64.898" class="thin solid" fill="#000"/>
+<line x1="97.55" y1="58.938" x2="97.55" y2="67.438" class="thin"/>
+<line x1="139.9" y1="58.938" x2="139.9" y2="67.438" class="thin"/>
+<text x="118.725" y="64.237" font-size="3.2" text-anchor="middle" class="txt">77</text>
+<line x1="139.9" y1="73.797" x2="148.15" y2="73.797" class="thin"/>
+<polygon points="139.9,73.797 142.9,73.257 142.9,74.338" class="thin solid" fill="#000"/>
+<polygon points="148.15,73.797 145.15,74.338 145.15,73.257" class="thin solid" fill="#000"/>
+<line x1="139.9" y1="56.05" x2="139.9" y2="75.797" class="thin"/>
+<line x1="148.15" y1="56.05" x2="148.15" y2="75.797" class="thin"/>
+<text x="144.025" y="72.597" font-size="3.2" text-anchor="middle" class="txt">15</text>
+<line x1="148.15" y1="65.438" x2="157.5" y2="65.438" class="thin"/>
+<polygon points="148.15,65.438 151.15,64.898 151.15,65.977" class="thin solid" fill="#000"/>
+<polygon points="157.5,65.438 154.5,65.977 154.5,64.898" class="thin solid" fill="#000"/>
+<line x1="148.15" y1="54.125" x2="148.15" y2="67.438" class="thin"/>
+<line x1="157.5" y1="54.125" x2="157.5" y2="67.438" class="thin"/>
+<text x="152.825" y="64.237" font-size="3.2" text-anchor="middle" class="txt">17</text>
+<line x1="157.5" y1="73.797" x2="160.8" y2="73.797" class="thin"/>
+<polygon points="152.5,73.797 155.5,73.257 155.5,74.338" class="thin solid" fill="#000"/>
+<polygon points="165.8,73.797 162.8,74.338 162.8,73.257" class="thin solid" fill="#000"/>
+<line x1="157.5" y1="52.75" x2="157.5" y2="75.797" class="thin"/>
+<line x1="160.8" y1="52.75" x2="160.8" y2="75.797" class="thin"/>
+<text x="159.15" y="72.597" font-size="3.2" text-anchor="middle" class="txt">6</text>
+<line x1="20" y1="82.797" x2="160.8" y2="82.797" class="thin"/>
+<polygon points="20,82.797 23,82.257 23,83.338" class="thin solid" fill="#000"/>
+<polygon points="160.8,82.797 157.8,83.338 157.8,82.257" class="thin solid" fill="#000"/>
+<line x1="20" y1="79.797" x2="20" y2="84.797" class="thin"/>
+<line x1="160.8" y1="79.797" x2="160.8" y2="84.797" class="thin"/>
+<text x="90.4" y="81.597" font-size="3.2" text-anchor="middle" class="txt">总长 256</text>
+</svg>

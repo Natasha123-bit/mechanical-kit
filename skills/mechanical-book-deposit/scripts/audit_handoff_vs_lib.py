@@ -26,8 +26,20 @@ import json
 import os
 import sys
 
-BOOK = os.path.expanduser("~/.hermes/lib/mdkit/books")
-LIB = os.path.expanduser("~/.hermes/lib/mdkit/lib")
+from pathlib import Path
+_ROOT = None
+for _p in Path(__file__).resolve().parents:
+    if (_p / "mdkit_paths.py").exists():
+        _ROOT = _p
+        break
+if _ROOT is None:
+    _ROOT = Path(os.environ.get("MDKIT_HOME", Path.cwd())).expanduser()
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+import mdkit_paths  # noqa: E402
+
+BOOK = str(mdkit_paths.books_workdir())
+LIB = str(_ROOT / "lib")
 BOOK_SLUG = os.environ.get("BOOK_SLUG", "handbook")
 
 
@@ -138,7 +150,7 @@ def main(pairs):
                             detail.append(f"{tn}[{vname}] 行{hr[r]} 列{(L.get('cols') or [])[c]}: handoff={a!r} lib={b!r}")
         unused = [v for i, (v, L) in enumerate(libs) if i not in used]
         print(f"\n=== {chdir} \u2194 {modname} ===")
-        print(f"handoff \u8868\u6bb5 {len(hos)} \u00b7 \u914d\u4e0a {matched} \u00b7 \u5e93\u5185\u5b57\u5178 {len(libs)} \u00b7 \u5e93\u5185\u672a\u914d\u5bf9 {unused or '\u65e0'}")
+        print(f"handoff \u8868\u6bb5 {len(hos)} \u00b7 \u914d\u4e0a {matched} \u00b7 \u5e93\u5185\u5b57\u5178 {len(libs)} \u00b7 \u5e93\u5185\u672a\u914d\u5bf9 {unused or '无'}")
         print(f"\u683c\uff1a\u6bd4\u5bf9 {cells} \u00b7 \u4e0d\u4e00\u81f4 {bad}")
         if matched == 0 and libs:
             print("   \u26a0\ufe0f WARN \u914d\u4e0a 0 \u6bb5 \u4f46\u5e93\u91cc\u6709\u5b57\u5178\uff1a\u8fd9\u4e0d\u662f\u300c\u96f6\u5dee\u5f02\u300d\uff0c\u662f\u4e00\u683c\u6ca1\u9a8c\u3002\u5e38\u89c1\u4e8e\u955c\u50cf handoff\uff08\u5148\u5165\u5e93\u540e\u5bfc\u51fa\uff09\u6216\u952e\u540d\u4e0d\u540c\uff1b\u672c\u7ae0\u5fc5\u987b\u6539\u8d70\u9875\u56fe\u62bd\u6838\uff0c\u5e76\u5728\u9a8c\u6536\u8bb0\u5f55\u91cc\u5199\u660e\u300c\u65e0\u72ec\u7acb\u8bc1\u636e\u300d")

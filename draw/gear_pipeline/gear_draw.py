@@ -64,25 +64,21 @@ from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 import svgwrite
 
-# 标题栏身份字段：这里不写死作者信息（公开版会被陌生人安装，写死等于把作者的名字/学校
-# 印到别人的零件图上）。取值顺序：环境变量 MDKIT_DESIGNER / MDKIT_ORG（临时覆盖）> 本机私有配置 > 占位符。
-_IDENTITY_PLACEHOLDER = {"designer": "（你的名字）", "org": "（你的学校）"}
-_IDENTITY_FILE = "~/.hermes/private/drawing-identity.json"
+# 标题栏身份字段不写死个人或单位信息。取值顺序：环境变量
+# MDKIT_DESIGNER / MDKIT_ORG > mdkit config > 中性占位符。
+from pathlib import Path
+_ROOT = Path(__file__).resolve().parents[2]
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+import mdkit_paths  # noqa: E402
 
 
 def identity(key: str) -> str:
-    import os
-    env = os.environ.get("MDKIT_" + key.upper())
-    if env:
-        return env
-    try:
-        with open(os.path.expanduser(_IDENTITY_FILE), encoding="utf-8") as fh:
-            v = json.load(fh).get(key)
-        if v:
-            return v
-    except Exception:
-        pass
-    return _IDENTITY_PLACEHOLDER[key]
+    if key == "designer":
+        return mdkit_paths.designer()
+    if key == "org":
+        return mdkit_paths.organization()
+    return ""
 
 # --------------------------------------------------------------------------- #
 # 0. 常量

@@ -22,15 +22,27 @@ import argparse
 import json
 import math
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 from PIL import Image
 
+for _parent in Path(__file__).resolve().parents:
+    if (_parent / "mdkit_paths.py").exists():
+        if str(_parent) not in sys.path:
+            sys.path.insert(0, str(_parent))
+        break
+try:
+    import mdkit_paths  # type: ignore
+except Exception:
+    mdkit_paths = None
+
 CHROME_CANDIDATES = [
-    "~/.hermes/tools/chromium-1208/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
-    "~/Library/Caches/ms-playwright/chromium-1234/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "~/Library/Caches/ms-playwright/chromium-*/chrome-mac-arm64/*.app/Contents/MacOS/*",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Chromium.app/Contents/MacOS/Chromium",
 ]
 ROW_DY = 24.0      # 行距 mm：rotate(-90) 的文字纵向跨度≈字串长，留足
 PER_PAGE = 10
@@ -44,10 +56,22 @@ ATTR = re.compile(r'([\w:-]+)="([^"]*)"')
 
 
 def find_chrome(explicit=None):
-    for c in ([explicit] if explicit else []) + [str(Path(c).expanduser()) for c in CHROME_CANDIDATES]:
-        if c and Path(c).exists():
-            return c
-    sys.exit("找不到 Chromium：用 --chrome <路径> 指定")
+    if explicit:
+        return explicit
+    if mdkit_paths is not None:
+        found = mdkit_paths.find_chrome()
+        if found:
+            return str(found)
+    for pat in CHROME_CANDIDATES:
+        hits = sorted(Path.home().glob(pat[2:]) if pat.startswith("~/") else [Path(pat)])
+        for c in hits:
+            if c.exists():
+                return str(c)
+    for name in ("google-chrome", "chromium", "chromium-browser"):
+        p = shutil.which(name)
+        if p:
+            return p
+    sys.exit("找不到 Chromium：设置 MDKIT_CHROME 或用 --chrome <路径> 指定")
 
 
 def parse(svg_text):

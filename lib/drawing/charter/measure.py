@@ -9,7 +9,7 @@ x/y/w/h 会漏掉旋转与分组变换"。本图里竖排尺寸文字全在 <g t
 做法：
   1. 把 SVG 原样内联进一个临时 HTML
   2. 页面里跑脚本：逐元素 getBBox() → 累加祖先矩阵 → 四点变换 → 取轴对齐包围盒
-  3. 结果塞进 <pre id="hermes-out">，用 chrome --dump-dom 取回来
+  3. 结果塞进 <pre id="mdkit-out">，用 chrome --dump-dom 取回来
   4. 存成 JSON：{"texts":[...], "segments":[...], "boxes":[...], "meta":{...}}
 
 坐标一律是**图面毫米**（SVG 用户单位），不是像素：累乘的都是元素自身到根 <svg>
@@ -28,10 +28,13 @@ import sys
 import tempfile
 from pathlib import Path
 
-# 浏览器路径可用 CHROME 环境变量覆盖；默认取本机 headless Chromium 那一份
-CHROME = Path(os.environ.get("CHROME") or (
-    Path.home() / ".hermes/tools/chromium-1208/chrome-mac-arm64/"
-                   "Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"))
+_ROOT = Path(__file__).resolve().parents[3]
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+import mdkit_paths  # noqa: E402
+
+# 浏览器路径可用 MDKIT_CHROME / CHROME 环境变量或 mdkit config 覆盖。
+CHROME = mdkit_paths.find_chrome() or Path("")
 
 JS = r"""
 (function () {
@@ -95,7 +98,7 @@ JS = r"""
     }
   }
   var pre = document.createElement('pre');
-  pre.id = 'hermes-out';
+  pre.id = 'mdkit-out';
   pre.textContent = JSON.stringify(out);
   document.body.appendChild(pre);
 })();
@@ -117,7 +120,7 @@ def measure(svg_path: Path, chrome: Path = CHROME, timeout=90) -> dict:
                             "--dump-dom", pg.as_uri()],
                            capture_output=True, text=True, timeout=timeout)
     dom = p.stdout
-    key = '<pre id="hermes-out">'
+    key = '<pre id="mdkit-out">'
     i = dom.find(key)
     if i < 0:
         raise RuntimeError("页面没吐出结果（Chrome 输出 %d 字节，stderr: %s）"

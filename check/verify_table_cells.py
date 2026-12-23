@@ -26,14 +26,16 @@ import sys
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
-OCRBOX = SCRIPTS / "ocrbox"
-if not OCRBOX.exists():                    # check/ 里不再放软链，直接用 bin/
-    OCRBOX = SCRIPTS.parent / "bin" / "ocrbox"
-ASSETS = Path(os.path.expanduser("知识库根/raw/assets"))
+ROOT = SCRIPTS.parent
+sys.path.insert(0, str(ROOT))
+import mdkit_paths  # noqa: E402
+
+OCRBOX = ROOT / "bin" / "ocrbox"
+ASSETS = mdkit_paths.assets_root()
 NUM = re.compile(r"\d+(?:\.\d+)?")
 
 
-LIB = SCRIPTS.parent / "lib"
+LIB = ROOT / "lib"
 
 
 def load(mod):
@@ -90,7 +92,7 @@ def main():
     ap.add_argument("--label-idx", type=int, default=1)
     ap.add_argument("--min-nums", type=int, default=6)
     ap.add_argument("--assets", default=str(ASSETS),
-                    help="页图根目录（默认 知识库根/raw/assets）")
+                    help="页图根目录（默认 $MDKIT_KB/raw/assets）")
     a = ap.parse_args()
 
     lib = getattr(load(a.mod), a.table)["data"]

@@ -6,12 +6,12 @@
 
 | 东西 | 位置 |
 |---|---|
-| 全书 PDF | `~/Documents/<书名>.pdf`（一题一本，原始件，不拆不删） |
+| 全书 PDF | `$MDKIT_KB/books/<书名>.pdf`（一题一本，原始件，不拆不删） |
 | 页图 | `知识库根/raw/assets/design/chNN/pNNN.png`（三位零填充 = 章内第 k 页） |
 | OCR 源 | `raw/sources/design/chNN-全章OCR.md`（每页 `## p.印刷页` 标记） |
-| 章节地图 | `mdkit/books/design/章节地图.{json,md}`；页眉扫描 `页眉扫描.jsonl` |
-| 进度 / 授权 | `mdkit/books/design/沉淀进度.md`、`_批队列.md` |
-| 验收证据 | `mdkit/books/design/验收记录.md` |
+| 章节地图 | `$MDKIT_BOOKS/design/章节地图.{json,md}`；页眉扫描 `页眉扫描.jsonl` |
+| 进度 / 授权 | `$MDKIT_BOOKS/design/沉淀进度.md`、`_批队列.md` |
+| 验收证据 | `$MDKIT_BOOKS/design/验收记录.md` |
 
 ## 形态
 
@@ -23,7 +23,7 @@
 ## 现状（2026-10-26）
 
 - **全书已拆完**：15 章 PDF + 13 章页图 / OCR 源都在盘上，**别重跑**；补章用 `--only`。
-- 沉淀：第 1–15 章已验收，**2,109 断言**；第 10 章「图上系数」已入库（表10-4 450 格 + 图10-8/10-13/10-18/10-19 + 图10-20c/10-21c 调质钢与渗碳钢），其余材料分图抛 `NotImplementedError`（明确声明的未实现，不是未核）。
+- 沉淀：第 1–15 章已验收，**2,123 断言**（单解释器）；第 10 章「图上系数」已入库（表10-4 450 格 + 图10-8/10-13/10-18/10-19 + 图10-20c/10-21c 调质钢与渗碳钢），其余材料分图抛 `NotImplementedError`（明确声明的未实现，不是未核）。
 - 第 10 章是样板章（未重做），三套范式（直齿 / 斜齿 / 锥齿）在 skill `mechanical-homework` 的 `references/design/ch10.md`。
 - 未核项：0（图10-18 曲线 1/2 重合经用户判定为书原样）。
 

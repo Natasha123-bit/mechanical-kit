@@ -31,7 +31,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKILLS = os.path.expanduser('~/.hermes/skills/engineering')
+SKILLS = os.path.join(ROOT, 'skills')
 REF = {
     'design': os.path.join(SKILLS, 'mechanical-homework', 'references', 'design'),
     'handbook': os.path.join(SKILLS, 'mechanical-book-deposit', 'references', 'handbook'),

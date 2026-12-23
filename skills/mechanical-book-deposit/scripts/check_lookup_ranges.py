@@ -6,7 +6,7 @@
 而做题时是拿数值去查（`区间取(表, 35, "…")`）。两回事。
 
 用法：
-    cd ~/.hermes/lib/mdkit/lib/<book>
+    cd lib/<book>
     python3.12 <skill>/scripts/check_lookup_ranges.py .            # 扫全部 *_chNN.py
     python3.12 <skill>/scripts/check_lookup_ranges.py . key_ch04   # 只扫指定模块
 

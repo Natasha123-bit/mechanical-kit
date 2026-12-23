@@ -55,7 +55,8 @@ if [ -z "$SVG" ] || { [ "$DO_BUILD" = 1 ] && [ -z "$BUILD" ]; }; then
   exit 2
 fi
 
-CHROME="${CHROME:-$HOME/.hermes/tools/chromium-1208/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing}"
+source "$ROOT/scripts/shell-lib.sh"
+CHROME="$(mk_find_chrome)"
 mkdir -p "$OUTDIR"
 
 # 挑解释器：build 脚本 import 的第三方包如果 python3 里没有，用 uv 现装现跑

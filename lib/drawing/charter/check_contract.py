@@ -127,12 +127,14 @@ def audit(rows, min_named=0.6):
                 "通过" if cov >= min_named else "警示",
                 "%d/%d = %.1f%%" % (c7_named, c7_tot, 100 * cov)))
 
-    # C8 语义可疑：同一 role+name 组内碎线过多（折线冒充曲线/轮廓）
+    # C8 语义可疑：轮廓类角色由碎线段堆成（折线冒充曲线/轮廓）。
+    # 只对轮廓类角色生效：hatch 等多实例细线天然很多，不参与该启发式。
     sus = []
     for role, tags in per_role_tag.items():
-        if role in MULTI_OK or role in ("section-outline", "key-outline"):
-            if tags.get("line", 0) > 60 and not tags.get("path") and not tags.get("circle"):
-                sus.append("%s: line×%d（疑为折线拼轮廓）" % (role, tags["line"]))
+        if role not in ("outline", "section-outline", "key-outline"):
+            continue
+        if tags.get("line", 0) > 60 and not tags.get("path") and not tags.get("circle"):
+            sus.append("%s: line×%d（疑为折线拼轮廓）" % (role, tags["line"]))
     res.append(("C8", "轮廓类不该由碎线段堆成", "警",
                 "通过" if not sus else "警示",
                 "无需解释的碎线" if not sus else "；".join(sus)))

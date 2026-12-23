@@ -33,8 +33,12 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MDKIT = os.path.dirname(os.path.dirname(HERE))                  # …/mdkit
+if MDKIT not in sys.path:
+    sys.path.insert(0, MDKIT)
+import mdkit_paths  # noqa: E402
+
 BOOKS = os.path.join(MDKIT, "books", "handbook")
-RAW_SRC = os.path.expanduser("知识库根/raw/sources/handbook")
+RAW_SRC = str(mdkit_paths.sources_root() / "handbook")
 SNAPSHOT = os.path.join(BOOKS, "索引.json")
 DATA = os.path.join(HERE, "_data")                     # 随库分发的快照（公开版没有 books/）
 SNAPSHOT_BUNDLED = os.path.join(DATA, "索引.json")

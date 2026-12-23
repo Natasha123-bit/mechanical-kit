@@ -2,8 +2,10 @@
 set -e
 cd "$(dirname "$0")"
 PY=/usr/bin/python3
-CHROME="$HOME/.hermes/tools/chromium-1208/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
-RENDER="$HOME/.hermes/lib/mdkit/bin/renderall"
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+source "$ROOT/scripts/shell-lib.sh"
+CHROME="$(mk_find_chrome)"
+RENDER="$ROOT/bin/renderall"
 $PY batch3_figures.py
 NAMES="${1:-fig7-1 fig7-15 fig7-20 fig7-49 fig9-2 fig9-25}"
 for N in $NAMES; do

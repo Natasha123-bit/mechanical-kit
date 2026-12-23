@@ -18,6 +18,7 @@
   1. 期望值一律从**外部来源**读：计算书 JSON、命令行给的图号，不写死在检查器里。
      写死过一次，把 10-6 的图号焊进了白名单，错误就永远通过了。
   2. 不适用 / 未检查 不算通过。exit 0 只代表「跑了的都过了」，报告里会写明范围。
+     `--part gear` 时 L1-06/L1-11/L2-14 由 PART_NA 显式判「不适用」并给理由。
 
 用法：
     python3 lib/drawing/charter/check_rules.py 图.svg \\
@@ -1846,6 +1847,16 @@ def r_view_overlap(ctx):
 PLUGIN_COMMON = ("common.gdt", "common.font", "common.lw", "common.table")
 PLUGIN_PART = {"shaft": "part.shaft", "gear": "part.gear"}
 
+# 零件类型不适用的通用规则：明确标「不适用」并给理由，
+# 不伪造剖切符号/段表，也不把未覆盖算进通过或未检查。
+PART_NA = {
+    "gear": {
+        "L1-06": "齿轮全剖+端视图无移出断面的剖切字母",
+        "L1-11": "齿轮无移出断面键槽开口方向判据",
+        "L2-14": "L2-14 按轴段表判轴肩，齿轮无段表",
+    },
+}
+
 
 def run_plugins(ctx, part=None):
     """common（任何工程图都查）＋ part（按零件类型加载）两层规则。
@@ -1889,10 +1900,15 @@ def make_ctx(svg, calc_path=None, fig_no=None, bounds_path=None, features_path=N
     return Ctx(svg, calc=calc, fig_no=fig_no, bounds=bounds, features=feats)
 
 
-def run(svg, calc_path=None, fig_no=None, bounds_path=None, features_path=None):
+def run(svg, calc_path=None, fig_no=None, bounds_path=None, features_path=None,
+        part=None):
     ctx = make_ctx(svg, calc_path, fig_no, bounds_path, features_path)
+    na = PART_NA.get(part, {})
     out = []
     for rid, name, chapter, sev, fn in RULES:
+        if rid in na:
+            out.append((rid, name, chapter, sev, "不适用", na[rid]))
+            continue
         try:
             status, evidence = fn(ctx)
         except Exception as e:                       # 规则自己炸了 ≠ 图合格
@@ -1922,6 +1938,8 @@ def main():
     ap.add_argument("--fig-no", help="应出现的图号")
     ap.add_argument("--bounds", help="measure.py 导出的包围盒 JSON（L3 用）")
     ap.add_argument("--features", help="要素清单 JSON（L2-10 用；不给则自动找图旁 features.json）")
+    ap.add_argument("--part", choices=("shaft", "gear"),
+                    help="零件类型（应用不适用映射；插件规则由 check.py 加载）")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     try:
@@ -1929,7 +1947,7 @@ def main():
         if not fp:
             guess = Path(a.svg).with_name("features.json")
             fp = str(guess) if guess.exists() else None
-        rows = run(a.svg, a.calc, a.fig_no, a.bounds, fp)
+        rows = run(a.svg, a.calc, a.fig_no, a.bounds, fp, part=a.part)
     except Exception as e:
         print("检查器异常：%r" % (e,), file=sys.stderr)
         return 2

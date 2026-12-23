@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<title>大齿轮 零件图 KC-01</title>
+<style>.thick{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;}.thin{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;}.center{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:8 2 1 2;}.hidden{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:4 1.5;}.wavy{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:6 2;}.phase{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;}.thick-hidden{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;stroke-dasharray:4 1.5;}.thick-center{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;stroke-dasharray:18 3 1 3;}.double-dash{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:18 5 1 5 1 5;}@font-face{font-family:'GBFang';src:url('fonts/STFANGSO.ttf') format('truetype');}.txt{fill:#000;font-family:'FangSong','STFangsong','GBFang','华文仿宋',serif;}polygon.solid{fill:#000}</style>
+<rect x="5" y="10" width="405" height="282" class="thin" fill="none" data-role="sheet" data-name="frame.bleed" id="sheet001"/>
+<rect x="25" y="10" width="385" height="277" class="thick" fill="none" data-role="sheet" data-name="frame.border" id="sheet002"/>
+<line x1="100" y1="68.5" x2="136" y2="68.5" class="thick" data-role="section-outline" data-feature="tip.上" data-view="main" id="section-outline003"/>
+<line x1="100" y1="71.875" x2="136" y2="71.875" class="thick" data-role="section-outline" data-feature="root.上" data-view="main" id="section-outline004"/>
+<line x1="97.5" y1="70" x2="138.5" y2="70" class="center" data-role="centerline" data-feature="pitch.上" data-view="main" id="centerline005"/>
+<line x1="100" y1="75.875" x2="110.1" y2="75.875" class="thick" data-role="section-outline" data-feature="rim.in.上.L" data-view="main" id="section-outline006"/>
+<line x1="125.9" y1="75.875" x2="136" y2="75.875" class="thick" data-role="section-outline" data-feature="rim.in.上.R" data-view="main" id="section-outline007"/>
+<line x1="100" y1="125" x2="110.1" y2="125" class="thick" data-role="section-outline" data-feature="hub.od.上.L" data-view="main" id="section-outline008"/>
+<line x1="125.9" y1="125" x2="136" y2="125" class="thick" data-role="section-outline" data-feature="hub.od.上.R" data-view="main" id="section-outline009"/>
+<path d="M 112.6000 78.375 A 2.5000 2.5000 0 0 0 110.1000 75.875" class="thick" fill="none" data-role="section-outline" data-name="fillet.rim.L.上" data-view="main" id="section-outline010"/>
+<path d="M 123.4000 78.375 A 2.5000 2.5000 0 0 1 125.9000 75.875" class="thick" fill="none" data-role="section-outline" data-name="fillet.rim.R.上" data-view="main" id="section-outline011"/>
+<path d="M 112.6000 122.5 A 2.5000 2.5000 0 0 1 110.1000 125" class="thick" fill="none" data-role="section-outline" data-name="fillet.hub.L.上" data-view="main" id="section-outline012"/>
+<path d="M 123.4000 122.5 A 2.5000 2.5000 0 0 0 125.9000 125" class="thick" fill="none" data-role="section-outline" data-name="fillet.hub.R.上" data-view="main" id="section-outline013"/>
+<line x1="100" y1="132.5" x2="100" y2="68.5" class="thick" data-role="section-outline" data-feature="face.L.上" data-view="main" id="section-outline014"/>
+<line x1="136" y1="132.5" x2="136" y2="68.5" class="thick" data-role="section-outline" data-feature="face.R.上" data-view="main" id="section-outline015"/>
+<line x1="112.6" y1="122.5" x2="112.6" y2="78.375" class="thick" data-role="section-outline" data-feature="web.L.上" data-view="main" id="section-outline016"/>
+<line x1="123.4" y1="122.5" x2="123.4" y2="78.375" class="thick" data-role="section-outline" data-feature="web.R.上" data-view="main" id="section-outline017"/>
+<line x1="100" y1="132.5" x2="136" y2="132.5" class="thick" data-role="section-outline" data-feature="bore.wall.上" data-view="main" id="section-outline018"/>
+<line x1="101.838" y1="132.5" x2="100" y2="130.662" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch019"/>
+<line x1="105.515" y1="132.5" x2="100" y2="126.985" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch020"/>
+<line x1="109.192" y1="132.5" x2="101.692" y2="125" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch021"/>
+<line x1="112.869" y1="132.5" x2="105.369" y2="125" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch022"/>
+<line x1="116.546" y1="132.5" x2="109.046" y2="125" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch023"/>
+<line x1="120.223" y1="132.5" x2="111.923" y2="124.2" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch024"/>
+<line x1="123.9" y1="132.5" x2="112.6" y2="121.2" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch025"/>
+<line x1="127.577" y1="132.5" x2="112.6" y2="117.523" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch026"/>
+<line x1="131.254" y1="132.5" x2="112.6" y2="113.846" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch027"/>
+<line x1="134.931" y1="132.5" x2="127.431" y2="125" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch028"/>
+<line x1="123.4" y1="120.969" x2="112.6" y2="110.169" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch029"/>
+<line x1="136" y1="129.892" x2="131.108" y2="125" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch030"/>
+<line x1="123.4" y1="117.292" x2="112.6" y2="106.492" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch031"/>
+<line x1="136" y1="126.215" x2="134.785" y2="125" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch032"/>
+<line x1="123.4" y1="113.615" x2="112.6" y2="102.815" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch033"/>
+<line x1="123.4" y1="109.938" x2="112.6" y2="99.138" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch034"/>
+<line x1="123.4" y1="106.261" x2="112.6" y2="95.461" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch035"/>
+<line x1="123.4" y1="102.584" x2="112.6" y2="91.784" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch036"/>
+<line x1="123.4" y1="98.907" x2="112.6" y2="88.107" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch037"/>
+<line x1="100.368" y1="75.875" x2="100" y2="75.507" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch038"/>
+<line x1="123.4" y1="95.23" x2="112.6" y2="84.43" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch039"/>
+<line x1="104.045" y1="75.875" x2="100.045" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch040"/>
+<line x1="123.4" y1="91.553" x2="112.6" y2="80.753" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch041"/>
+<line x1="107.722" y1="75.875" x2="103.722" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch042"/>
+<line x1="123.4" y1="87.876" x2="107.399" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch043"/>
+<line x1="123.4" y1="84.199" x2="111.076" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch044"/>
+<line x1="123.4" y1="80.522" x2="114.753" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch045"/>
+<line x1="123.724" y1="77.169" x2="118.43" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch046"/>
+<line x1="126.106" y1="75.875" x2="122.106" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch047"/>
+<line x1="129.783" y1="75.875" x2="125.783" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch048"/>
+<line x1="133.46" y1="75.875" x2="129.46" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch049"/>
+<line x1="136" y1="74.738" x2="133.137" y2="71.875" class="thin" data-role="hatch" data-name="hatch.上" data-view="main" id="hatch050"/>
+<line x1="100" y1="221.5" x2="136" y2="221.5" class="thick" data-role="section-outline" data-feature="tip.下" data-view="main" id="section-outline051"/>
+<line x1="100" y1="218.125" x2="136" y2="218.125" class="thick" data-role="section-outline" data-feature="root.下" data-view="main" id="section-outline052"/>
+<line x1="97.5" y1="220" x2="138.5" y2="220" class="center" data-role="centerline" data-feature="pitch.下" data-view="main" id="centerline053"/>
+<line x1="100" y1="214.125" x2="110.1" y2="214.125" class="thick" data-role="section-outline" data-feature="rim.in.下.L" data-view="main" id="section-outline054"/>
+<line x1="125.9" y1="214.125" x2="136" y2="214.125" class="thick" data-role="section-outline" data-feature="rim.in.下.R" data-view="main" id="section-outline055"/>
+<line x1="100" y1="165" x2="110.1" y2="165" class="thick" data-role="section-outline" data-feature="hub.od.下.L" data-view="main" id="section-outline056"/>
+<line x1="125.9" y1="165" x2="136" y2="165" class="thick" data-role="section-outline" data-feature="hub.od.下.R" data-view="main" id="section-outline057"/>
+<path d="M 112.6000 211.625 A 2.5000 2.5000 0 0 1 110.1000 214.125" class="thick" fill="none" data-role="section-outline" data-name="fillet.rim.L.下" data-view="main" id="section-outline058"/>
+<path d="M 123.4000 211.625 A 2.5000 2.5000 0 0 0 125.9000 214.125" class="thick" fill="none" data-role="section-outline" data-name="fillet.rim.R.下" data-view="main" id="section-outline059"/>
+<path d="M 112.6000 167.5 A 2.5000 2.5000 0 0 0 110.1000 165" class="thick" fill="none" data-role="section-outline" data-name="fillet.hub.L.下" data-view="main" id="section-outline060"/>
+<path d="M 123.4000 167.5 A 2.5000 2.5000 0 0 1 125.9000 165" class="thick" fill="none" data-role="section-outline" data-name="fillet.hub.R.下" data-view="main" id="section-outline061"/>
+<line x1="100" y1="158.45" x2="100" y2="221.5" class="thick" data-role="section-outline" data-feature="face.L.下" data-view="main" id="section-outline062"/>
+<line x1="136" y1="158.45" x2="136" y2="221.5" class="thick" data-role="section-outline" data-feature="face.R.下" data-view="main" id="section-outline063"/>
+<line x1="112.6" y1="167.5" x2="112.6" y2="211.625" class="thick" data-role="section-outline" data-feature="web.L.下" data-view="main" id="section-outline064"/>
+<line x1="123.4" y1="167.5" x2="123.4" y2="211.625" class="thick" data-role="section-outline" data-feature="web.R.下" data-view="main" id="section-outline065"/>
+<line x1="100" y1="158.45" x2="136" y2="158.45" class="thick" data-role="section-outline" data-feature="bore.wall.下" data-view="main" id="section-outline066"/>
+<line x1="101.838" y1="218.125" x2="100" y2="216.287" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch067"/>
+<line x1="105.515" y1="218.125" x2="101.515" y2="214.125" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch068"/>
+<line x1="109.192" y1="218.125" x2="105.192" y2="214.125" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch069"/>
+<line x1="112.869" y1="218.125" x2="108.869" y2="214.125" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch070"/>
+<line x1="116.546" y1="218.125" x2="111.838" y2="213.417" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch071"/>
+<line x1="120.223" y1="218.125" x2="112.6" y2="210.502" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch072"/>
+<line x1="123.9" y1="218.125" x2="112.6" y2="206.825" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch073"/>
+<line x1="127.577" y1="218.125" x2="112.6" y2="203.148" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch074"/>
+<line x1="131.254" y1="218.125" x2="127.254" y2="214.125" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch075"/>
+<line x1="123.4" y1="210.271" x2="112.6" y2="199.471" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch076"/>
+<line x1="134.931" y1="218.125" x2="130.931" y2="214.125" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch077"/>
+<line x1="123.4" y1="206.594" x2="112.6" y2="195.794" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch078"/>
+<line x1="136" y1="215.517" x2="134.608" y2="214.125" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch079"/>
+<line x1="123.4" y1="202.917" x2="112.6" y2="192.117" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch080"/>
+<line x1="123.4" y1="199.24" x2="112.6" y2="188.44" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch081"/>
+<line x1="123.4" y1="195.563" x2="112.6" y2="184.763" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch082"/>
+<line x1="123.4" y1="191.886" x2="112.6" y2="181.086" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch083"/>
+<line x1="123.4" y1="188.209" x2="112.6" y2="177.409" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch084"/>
+<line x1="100.191" y1="165" x2="100" y2="164.809" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch085"/>
+<line x1="123.4" y1="184.532" x2="112.6" y2="173.732" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch086"/>
+<line x1="103.868" y1="165" x2="100" y2="161.132" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch087"/>
+<line x1="123.4" y1="180.855" x2="112.6" y2="170.055" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch088"/>
+<line x1="107.545" y1="165" x2="100.995" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch089"/>
+<line x1="123.4" y1="177.178" x2="104.672" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch090"/>
+<line x1="123.4" y1="173.501" x2="108.349" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch091"/>
+<line x1="123.4" y1="169.824" x2="112.026" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch092"/>
+<line x1="123.662" y1="166.409" x2="115.703" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch093"/>
+<line x1="125.93" y1="165" x2="119.38" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch094"/>
+<line x1="129.606" y1="165" x2="123.056" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch095"/>
+<line x1="133.283" y1="165" x2="126.733" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch096"/>
+<line x1="136" y1="164.04" x2="130.41" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch097"/>
+<line x1="136" y1="160.363" x2="134.087" y2="158.45" class="thin" data-role="hatch" data-name="hatch.下" data-view="main" id="hatch098"/>
+<line x1="100" y1="158.45" x2="100" y2="132.5" class="thick" data-role="section-outline" data-feature="bore.mouth.L" data-view="main" id="section-outline099"/>
+<line x1="136" y1="158.45" x2="136" y2="132.5" class="thick" data-role="section-outline" data-feature="bore.mouth.R" data-view="main" id="section-outline100"/>
+<line x1="96" y1="145" x2="140" y2="145" class="center" data-role="centerline" data-feature="axis.main" data-view="main" id="centerline101"/>
+<line x1="100" y1="71.875" x2="96" y2="71.875" class="thin" data-role="extension" data-name="d_f" data-view="main" id="extension102"/>
+<line x1="100" y1="218.125" x2="96" y2="218.125" class="thin" data-role="extension" data-name="d_f" data-view="main" id="extension103"/>
+<line x1="94" y1="218.125" x2="94" y2="71.875" class="thin" data-role="dimension" data-name="d_f" data-view="main" id="dimension104"/>
+<polygon points="94,71.875 94.54,74.875 93.46,74.875" class="thin solid" fill="#000" data-role="arrow" data-name="d_f" data-view="main" id="arrow105"/>
+<polygon points="94,218.125 93.46,215.125 94.54,215.125" class="thin solid" fill="#000" data-role="arrow" data-name="d_f" data-view="main" id="arrow106"/>
+<text x="93" y="145" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 93 145)" data-role="dimension" data-name="d_f" data-view="main" id="dimension107">(φ292.5)</text>
+<line x1="100" y1="70" x2="90" y2="70" class="thin" data-role="extension" data-name="d" data-view="main" id="extension108"/>
+<line x1="100" y1="220" x2="90" y2="220" class="thin" data-role="extension" data-name="d" data-view="main" id="extension109"/>
+<line x1="88" y1="220" x2="88" y2="70" class="thin" data-role="dimension" data-name="d" data-view="main" id="dimension110"/>
+<polygon points="88,70 88.54,73 87.46,73" class="thin solid" fill="#000" data-role="arrow" data-name="d" data-view="main" id="arrow111"/>
+<polygon points="88,220 87.46,217 88.54,217" class="thin solid" fill="#000" data-role="arrow" data-name="d" data-view="main" id="arrow112"/>
+<text x="87" y="145" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 87 145)" data-role="dimension" data-name="d" data-view="main" id="dimension113">φ300</text>
+<line x1="100" y1="68.5" x2="84" y2="68.5" class="thin" data-role="extension" data-name="d_a" data-view="main" id="extension114"/>
+<line x1="100" y1="221.5" x2="84" y2="221.5" class="thin" data-role="extension" data-name="d_a" data-view="main" id="extension115"/>
+<line x1="82" y1="221.5" x2="82" y2="68.5" class="thin" data-role="dimension" data-name="d_a" data-view="main" id="dimension116"/>
+<polygon points="82,68.5 82.54,71.5 81.46,71.5" class="thin solid" fill="#000" data-role="arrow" data-name="d_a" data-view="main" id="arrow117"/>
+<polygon points="82,221.5 81.46,218.5 82.54,218.5" class="thin solid" fill="#000" data-role="arrow" data-name="d_a" data-view="main" id="arrow118"/>
+<text x="81" y="145" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 81 145)" data-role="dimension" data-name="d_a" data-view="main" id="dimension119">φ306 h11</text>
+<line x1="100" y1="223.5" x2="100" y2="238.5" class="thin" data-role="extension" data-name="b" data-view="main" id="extension120"/>
+<line x1="136" y1="223.5" x2="136" y2="238.5" class="thin" data-role="extension" data-name="b" data-view="main" id="extension121"/>
+<line x1="100" y1="236.5" x2="136" y2="236.5" class="thin" data-role="dimension" data-name="b" data-view="main" id="dimension122"/>
+<polygon points="100,236.5 103,235.96 103,237.04" class="thin solid" fill="#000" data-role="arrow" data-name="b" data-view="main" id="arrow123"/>
+<polygon points="136,236.5 133,237.04 133,235.96" class="thin solid" fill="#000" data-role="arrow" data-name="b" data-view="main" id="arrow124"/>
+<text x="118" y="234.8" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="b" data-view="main" id="dimension125">72 h11</text>
+<line x1="112.6" y1="78.375" x2="112.6" y2="54.5" class="thin" data-role="extension" data-name="web_t" data-view="main" id="extension126"/>
+<line x1="123.4" y1="78.375" x2="123.4" y2="54.5" class="thin" data-role="extension" data-name="web_t" data-view="main" id="extension127"/>
+<line x1="112.6" y1="56.5" x2="123.4" y2="56.5" class="thin" data-role="dimension" data-name="web_t" data-view="main" id="dimension128"/>
+<polygon points="112.6,56.5 115.6,55.96 115.6,57.04" class="thin solid" fill="#000" data-role="arrow" data-name="web_t" data-view="main" id="arrow129"/>
+<polygon points="123.4,56.5 120.4,57.04 120.4,55.96" class="thin solid" fill="#000" data-role="arrow" data-name="web_t" data-view="main" id="arrow130"/>
+<text x="118" y="54.8" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="web_t" data-view="main" id="dimension131">21.6</text>
+<line x1="138" y1="125" x2="150" y2="125" class="thin" data-role="extension" data-name="hub_d" data-view="main" id="extension132"/>
+<line x1="138" y1="165" x2="150" y2="165" class="thin" data-role="extension" data-name="hub_d" data-view="main" id="extension133"/>
+<line x1="146" y1="165" x2="146" y2="125" class="thin" data-role="dimension" data-name="hub_d" data-view="main" id="dimension134"/>
+<polygon points="146,125 146.54,128 145.46,128" class="thin solid" fill="#000" data-role="arrow" data-name="hub_d" data-view="main" id="arrow135"/>
+<polygon points="146,165 145.46,162 146.54,162" class="thin solid" fill="#000" data-role="arrow" data-name="hub_d" data-view="main" id="arrow136"/>
+<text x="144.8" y="145" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 144.8 145)" data-role="dimension" data-name="hub_d" data-view="main" id="dimension137">φ80</text>
+<line x1="138" y1="75.875" x2="160" y2="75.875" class="thin" data-role="extension" data-name="rim_d" data-view="main" id="extension138"/>
+<line x1="138" y1="214.125" x2="160" y2="214.125" class="thin" data-role="extension" data-name="rim_d" data-view="main" id="extension139"/>
+<line x1="157" y1="214.125" x2="157" y2="75.875" class="thin" data-role="dimension" data-name="rim_d" data-view="main" id="dimension140"/>
+<polygon points="157,75.875 157.54,78.875 156.46,78.875" class="thin solid" fill="#000" data-role="arrow" data-name="rim_d" data-view="main" id="arrow141"/>
+<polygon points="157,214.125 156.46,211.125 157.54,211.125" class="thin solid" fill="#000" data-role="arrow" data-name="rim_d" data-view="main" id="arrow142"/>
+<text x="155.8" y="145" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 155.8 145)" data-role="dimension" data-name="rim_d" data-view="main" id="dimension143">φ276.5</text>
+<polygon points="104,221.5 102.672,223.8 105.328,223.8" class="thin" fill="none" data-role="roughness" data-name="ra.1" data-view="main" id="roughness144"/>
+<line x1="104" y1="221.5" x2="106.309" y2="225.5" class="thin" data-role="roughness" data-name="ra.1" data-view="main" id="roughness145"/>
+<line x1="106.309" y1="225.5" x2="121.759" y2="225.5" class="thin" data-role="roughness" data-name="ra.1" data-view="main" id="roughness146"/>
+<text x="107.009" y="228.5" font-size="2.5" text-anchor="start" class="txt" data-role="roughness" data-name="ra.1" data-view="main" id="roughness147">齿面 Ra1.6</text>
+<line x1="136.6" y1="218" x2="152" y2="226" class="thin" data-role="leader" data-name="ra.face" data-view="main" id="leader148"/>
+<polygon points="136.6,218 139.123,218.783 138.692,219.614" class="thin solid" fill="#000" data-role="arrow" data-name="ra.face" data-view="main" id="arrow149"/>
+<polygon points="152,226 150.672,223.7 153.328,223.7" class="thin" fill="none" data-role="roughness" data-name="ra.2" data-view="main" id="roughness150"/>
+<line x1="152" y1="226" x2="154.309" y2="222" class="thin" data-role="roughness" data-name="ra.2" data-view="main" id="roughness151"/>
+<line x1="154.309" y1="222" x2="163.384" y2="222" class="thin" data-role="roughness" data-name="ra.2" data-view="main" id="roughness152"/>
+<text x="155.009" y="224.55" font-size="2.5" text-anchor="start" class="txt" data-role="roughness" data-name="ra.2" data-view="main" id="roughness153">Ra3.2</text>
+<rect x="150" y="55.1" width="5.5" height="5.9" class="thin" fill="none" data-role="tolerance-frame" data-name="gdt.face" data-view="main" id="tolerance-frame154"/>
+<text x="152.75" y="58.05" font-size="3.5" text-anchor="middle" class="txt" data-role="tolerance-symbol" data-name="gdt.face" data-view="main" id="tolerance-symbol155">↗</text>
+<rect x="155.5" y="55.1" width="12.825" height="5.9" class="thin" fill="none" data-role="tolerance-frame" data-name="gdt.face" data-view="main" id="tolerance-frame156"/>
+<text x="161.912" y="58.05" font-size="3.5" text-anchor="middle" class="txt" data-role="tolerance-frame" data-name="gdt.face" data-view="main" id="tolerance-frame157">0.030</text>
+<rect x="168.325" y="55.1" width="5.5" height="5.9" class="thin" fill="none" data-role="tolerance-frame" data-name="gdt.face" data-view="main" id="tolerance-frame158"/>
+<text x="171.075" y="58.05" font-size="3.5" text-anchor="middle" class="txt" data-role="tolerance-frame" data-name="gdt.face" data-view="main" id="tolerance-frame159">A</text>
+<line x1="150" y1="58.4" x2="136.2" y2="69.7" class="thin" data-role="leader" data-name="gdt.face" data-view="main" id="leader160"/>
+<polygon points="150,58.4 148.285,60.409 147.692,59.685" class="thin solid" fill="#000" data-role="arrow" data-name="gdt.face" data-view="main" id="arrow161"/>
+<circle cx="300" cy="145" r="76.5" class="thick" fill="none" data-role="outline" data-feature="tip.circle" data-view="left" id="outline162"/>
+<circle cx="300" cy="145" r="75" class="center" fill="none" data-role="outline" data-feature="pitch.circle" data-view="left" id="outline163"/>
+<circle cx="300" cy="145" r="73.125" class="thin" fill="none" data-role="outline" data-feature="root.circle" data-view="left" id="outline164"/>
+<circle cx="300" cy="145" r="69.125" class="thick" fill="none" data-role="outline" data-feature="rim.circle" data-view="left" id="outline165"/>
+<circle cx="300" cy="145" r="20" class="thick" fill="none" data-role="outline" data-feature="hub.circle" data-view="left" id="outline166"/>
+<line x1="303.5" y1="157" x2="303.879" y2="156.883" class="thick" data-role="outline" data-name="bore.arc" data-feature="bore.arc" data-view="left" id="outline167"/>
+<line x1="303.879" y1="156.883" x2="304.255" y2="156.754" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline168"/>
+<line x1="304.255" y1="156.754" x2="304.626" y2="156.613" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline169"/>
+<line x1="304.626" y1="156.613" x2="304.992" y2="156.46" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline170"/>
+<line x1="304.992" y1="156.46" x2="305.353" y2="156.296" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline171"/>
+<line x1="305.353" y1="156.296" x2="305.709" y2="156.12" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline172"/>
+<line x1="305.709" y1="156.12" x2="306.059" y2="155.933" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline173"/>
+<line x1="306.059" y1="155.933" x2="306.403" y2="155.735" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline174"/>
+<line x1="306.403" y1="155.735" x2="306.741" y2="155.527" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline175"/>
+<line x1="306.741" y1="155.527" x2="307.072" y2="155.307" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline176"/>
+<line x1="307.072" y1="155.307" x2="307.395" y2="155.078" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline177"/>
+<line x1="307.395" y1="155.078" x2="307.712" y2="154.838" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline178"/>
+<line x1="307.712" y1="154.838" x2="308.02" y2="154.588" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline179"/>
+<line x1="308.02" y1="154.588" x2="308.32" y2="154.329" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline180"/>
+<line x1="308.32" y1="154.329" x2="308.612" y2="154.06" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline181"/>
+<line x1="308.612" y1="154.06" x2="308.896" y2="153.782" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline182"/>
+<line x1="308.896" y1="153.782" x2="309.17" y2="153.495" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline183"/>
+<line x1="309.17" y1="153.495" x2="309.435" y2="153.199" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline184"/>
+<line x1="309.435" y1="153.199" x2="309.691" y2="152.896" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline185"/>
+<line x1="309.691" y1="152.896" x2="309.936" y2="152.584" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline186"/>
+<line x1="309.936" y1="152.584" x2="310.172" y2="152.265" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline187"/>
+<line x1="310.172" y1="152.265" x2="310.398" y2="151.938" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline188"/>
+<line x1="310.398" y1="151.938" x2="310.613" y2="151.605" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline189"/>
+<line x1="310.613" y1="151.605" x2="310.817" y2="151.264" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline190"/>
+<line x1="310.817" y1="151.264" x2="311.01" y2="150.918" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline191"/>
+<line x1="311.01" y1="150.918" x2="311.193" y2="150.565" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline192"/>
+<line x1="311.193" y1="150.565" x2="311.364" y2="150.207" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline193"/>
+<line x1="311.364" y1="150.207" x2="311.523" y2="149.844" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline194"/>
+<line x1="311.523" y1="149.844" x2="311.671" y2="149.475" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline195"/>
+<line x1="311.671" y1="149.475" x2="311.808" y2="149.103" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline196"/>
+<line x1="311.808" y1="149.103" x2="311.932" y2="148.726" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline197"/>
+<line x1="311.932" y1="148.726" x2="312.044" y2="148.345" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline198"/>
+<line x1="312.044" y1="148.345" x2="312.144" y2="147.961" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline199"/>
+<line x1="312.144" y1="147.961" x2="312.232" y2="147.574" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline200"/>
+<line x1="312.232" y1="147.574" x2="312.308" y2="147.184" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline201"/>
+<line x1="312.308" y1="147.184" x2="312.371" y2="146.792" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline202"/>
+<line x1="312.371" y1="146.792" x2="312.422" y2="146.399" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline203"/>
+<line x1="312.422" y1="146.399" x2="312.46" y2="146.004" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline204"/>
+<line x1="312.46" y1="146.004" x2="312.485" y2="145.608" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline205"/>
+<line x1="312.485" y1="145.608" x2="312.498" y2="145.211" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline206"/>
+<line x1="312.498" y1="145.211" x2="312.499" y2="144.814" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline207"/>
+<line x1="312.499" y1="144.814" x2="312.486" y2="144.417" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline208"/>
+<line x1="312.486" y1="144.417" x2="312.462" y2="144.021" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline209"/>
+<line x1="312.462" y1="144.021" x2="312.424" y2="143.626" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline210"/>
+<line x1="312.424" y1="143.626" x2="312.374" y2="143.232" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline211"/>
+<line x1="312.374" y1="143.232" x2="312.312" y2="142.84" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline212"/>
+<line x1="312.312" y1="142.84" x2="312.237" y2="142.45" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline213"/>
+<line x1="312.237" y1="142.45" x2="312.15" y2="142.063" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline214"/>
+<line x1="312.15" y1="142.063" x2="312.051" y2="141.679" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline215"/>
+<line x1="312.051" y1="141.679" x2="311.939" y2="141.298" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline216"/>
+<line x1="311.939" y1="141.298" x2="311.816" y2="140.921" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline217"/>
+<line x1="311.816" y1="140.921" x2="311.68" y2="140.548" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline218"/>
+<line x1="311.68" y1="140.548" x2="311.533" y2="140.179" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline219"/>
+<line x1="311.533" y1="140.179" x2="311.374" y2="139.816" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline220"/>
+<line x1="311.374" y1="139.816" x2="311.204" y2="139.457" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline221"/>
+<line x1="311.204" y1="139.457" x2="311.022" y2="139.104" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline222"/>
+<line x1="311.022" y1="139.104" x2="310.829" y2="138.757" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline223"/>
+<line x1="310.829" y1="138.757" x2="310.626" y2="138.417" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline224"/>
+<line x1="310.626" y1="138.417" x2="310.411" y2="138.082" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline225"/>
+<line x1="310.411" y1="138.082" x2="310.187" y2="137.755" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline226"/>
+<line x1="310.187" y1="137.755" x2="309.951" y2="137.436" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline227"/>
+<line x1="309.951" y1="137.436" x2="309.706" y2="137.124" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline228"/>
+<line x1="309.706" y1="137.124" x2="309.451" y2="136.819" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline229"/>
+<line x1="309.451" y1="136.819" x2="309.187" y2="136.523" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline230"/>
+<line x1="309.187" y1="136.523" x2="308.913" y2="136.236" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline231"/>
+<line x1="308.913" y1="136.236" x2="308.63" y2="135.957" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline232"/>
+<line x1="308.63" y1="135.957" x2="308.339" y2="135.688" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline233"/>
+<line x1="308.339" y1="135.688" x2="308.039" y2="135.428" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline234"/>
+<line x1="308.039" y1="135.428" x2="307.731" y2="135.178" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline235"/>
+<line x1="307.731" y1="135.178" x2="307.415" y2="134.937" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline236"/>
+<line x1="307.415" y1="134.937" x2="307.092" y2="134.707" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline237"/>
+<line x1="307.092" y1="134.707" x2="306.762" y2="134.487" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline238"/>
+<line x1="306.762" y1="134.487" x2="306.425" y2="134.277" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline239"/>
+<line x1="306.425" y1="134.277" x2="306.081" y2="134.079" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline240"/>
+<line x1="306.081" y1="134.079" x2="305.731" y2="133.891" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline241"/>
+<line x1="305.731" y1="133.891" x2="305.376" y2="133.715" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline242"/>
+<line x1="305.376" y1="133.715" x2="305.015" y2="133.55" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline243"/>
+<line x1="305.015" y1="133.55" x2="304.649" y2="133.397" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline244"/>
+<line x1="304.649" y1="133.397" x2="304.278" y2="133.255" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline245"/>
+<line x1="304.278" y1="133.255" x2="303.903" y2="133.125" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline246"/>
+<line x1="303.903" y1="133.125" x2="303.524" y2="133.007" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline247"/>
+<line x1="303.524" y1="133.007" x2="303.141" y2="132.901" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline248"/>
+<line x1="303.141" y1="132.901" x2="302.756" y2="132.808" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline249"/>
+<line x1="302.756" y1="132.808" x2="302.367" y2="132.726" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline250"/>
+<line x1="302.367" y1="132.726" x2="301.976" y2="132.657" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline251"/>
+<line x1="301.976" y1="132.657" x2="301.583" y2="132.601" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline252"/>
+<line x1="301.583" y1="132.601" x2="301.189" y2="132.557" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline253"/>
+<line x1="301.189" y1="132.557" x2="300.793" y2="132.525" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline254"/>
+<line x1="300.793" y1="132.525" x2="300.397" y2="132.506" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline255"/>
+<line x1="300.397" y1="132.506" x2="300" y2="132.5" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline256"/>
+<line x1="300" y1="132.5" x2="299.603" y2="132.506" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline257"/>
+<line x1="299.603" y1="132.506" x2="299.207" y2="132.525" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline258"/>
+<line x1="299.207" y1="132.525" x2="298.811" y2="132.557" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline259"/>
+<line x1="298.811" y1="132.557" x2="298.417" y2="132.601" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline260"/>
+<line x1="298.417" y1="132.601" x2="298.024" y2="132.657" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline261"/>
+<line x1="298.024" y1="132.657" x2="297.633" y2="132.726" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline262"/>
+<line x1="297.633" y1="132.726" x2="297.244" y2="132.808" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline263"/>
+<line x1="297.244" y1="132.808" x2="296.859" y2="132.901" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline264"/>
+<line x1="296.859" y1="132.901" x2="296.476" y2="133.007" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline265"/>
+<line x1="296.476" y1="133.007" x2="296.097" y2="133.125" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline266"/>
+<line x1="296.097" y1="133.125" x2="295.722" y2="133.255" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline267"/>
+<line x1="295.722" y1="133.255" x2="295.351" y2="133.397" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline268"/>
+<line x1="295.351" y1="133.397" x2="294.985" y2="133.55" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline269"/>
+<line x1="294.985" y1="133.55" x2="294.624" y2="133.715" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline270"/>
+<line x1="294.624" y1="133.715" x2="294.269" y2="133.891" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline271"/>
+<line x1="294.269" y1="133.891" x2="293.919" y2="134.079" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline272"/>
+<line x1="293.919" y1="134.079" x2="293.575" y2="134.277" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline273"/>
+<line x1="293.575" y1="134.277" x2="293.238" y2="134.487" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline274"/>
+<line x1="293.238" y1="134.487" x2="292.908" y2="134.707" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline275"/>
+<line x1="292.908" y1="134.707" x2="292.585" y2="134.937" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline276"/>
+<line x1="292.585" y1="134.937" x2="292.269" y2="135.178" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline277"/>
+<line x1="292.269" y1="135.178" x2="291.961" y2="135.428" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline278"/>
+<line x1="291.961" y1="135.428" x2="291.661" y2="135.688" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline279"/>
+<line x1="291.661" y1="135.688" x2="291.37" y2="135.957" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline280"/>
+<line x1="291.37" y1="135.957" x2="291.087" y2="136.236" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline281"/>
+<line x1="291.087" y1="136.236" x2="290.813" y2="136.523" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline282"/>
+<line x1="290.813" y1="136.523" x2="290.549" y2="136.819" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline283"/>
+<line x1="290.549" y1="136.819" x2="290.294" y2="137.124" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline284"/>
+<line x1="290.294" y1="137.124" x2="290.049" y2="137.436" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline285"/>
+<line x1="290.049" y1="137.436" x2="289.813" y2="137.755" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline286"/>
+<line x1="289.813" y1="137.755" x2="289.589" y2="138.082" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline287"/>
+<line x1="289.589" y1="138.082" x2="289.374" y2="138.417" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline288"/>
+<line x1="289.374" y1="138.417" x2="289.171" y2="138.757" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline289"/>
+<line x1="289.171" y1="138.757" x2="288.978" y2="139.104" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline290"/>
+<line x1="288.978" y1="139.104" x2="288.796" y2="139.457" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline291"/>
+<line x1="288.796" y1="139.457" x2="288.626" y2="139.816" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline292"/>
+<line x1="288.626" y1="139.816" x2="288.467" y2="140.179" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline293"/>
+<line x1="288.467" y1="140.179" x2="288.32" y2="140.548" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline294"/>
+<line x1="288.32" y1="140.548" x2="288.184" y2="140.921" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline295"/>
+<line x1="288.184" y1="140.921" x2="288.061" y2="141.298" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline296"/>
+<line x1="288.061" y1="141.298" x2="287.949" y2="141.679" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline297"/>
+<line x1="287.949" y1="141.679" x2="287.85" y2="142.063" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline298"/>
+<line x1="287.85" y1="142.063" x2="287.763" y2="142.45" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline299"/>
+<line x1="287.763" y1="142.45" x2="287.688" y2="142.84" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline300"/>
+<line x1="287.688" y1="142.84" x2="287.626" y2="143.232" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline301"/>
+<line x1="287.626" y1="143.232" x2="287.576" y2="143.626" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline302"/>
+<line x1="287.576" y1="143.626" x2="287.538" y2="144.021" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline303"/>
+<line x1="287.538" y1="144.021" x2="287.514" y2="144.417" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline304"/>
+<line x1="287.514" y1="144.417" x2="287.501" y2="144.814" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline305"/>
+<line x1="287.501" y1="144.814" x2="287.502" y2="145.211" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline306"/>
+<line x1="287.502" y1="145.211" x2="287.515" y2="145.608" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline307"/>
+<line x1="287.515" y1="145.608" x2="287.54" y2="146.004" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline308"/>
+<line x1="287.54" y1="146.004" x2="287.578" y2="146.399" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline309"/>
+<line x1="287.578" y1="146.399" x2="287.629" y2="146.792" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline310"/>
+<line x1="287.629" y1="146.792" x2="287.692" y2="147.184" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline311"/>
+<line x1="287.692" y1="147.184" x2="287.768" y2="147.574" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline312"/>
+<line x1="287.768" y1="147.574" x2="287.856" y2="147.961" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline313"/>
+<line x1="287.856" y1="147.961" x2="287.956" y2="148.345" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline314"/>
+<line x1="287.956" y1="148.345" x2="288.068" y2="148.726" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline315"/>
+<line x1="288.068" y1="148.726" x2="288.192" y2="149.103" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline316"/>
+<line x1="288.192" y1="149.103" x2="288.329" y2="149.475" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline317"/>
+<line x1="288.329" y1="149.475" x2="288.477" y2="149.844" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline318"/>
+<line x1="288.477" y1="149.844" x2="288.636" y2="150.207" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline319"/>
+<line x1="288.636" y1="150.207" x2="288.807" y2="150.565" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline320"/>
+<line x1="288.807" y1="150.565" x2="288.99" y2="150.918" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline321"/>
+<line x1="288.99" y1="150.918" x2="289.183" y2="151.264" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline322"/>
+<line x1="289.183" y1="151.264" x2="289.387" y2="151.605" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline323"/>
+<line x1="289.387" y1="151.605" x2="289.602" y2="151.938" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline324"/>
+<line x1="289.602" y1="151.938" x2="289.828" y2="152.265" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline325"/>
+<line x1="289.828" y1="152.265" x2="290.064" y2="152.584" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline326"/>
+<line x1="290.064" y1="152.584" x2="290.309" y2="152.896" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline327"/>
+<line x1="290.309" y1="152.896" x2="290.565" y2="153.199" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline328"/>
+<line x1="290.565" y1="153.199" x2="290.83" y2="153.495" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline329"/>
+<line x1="290.83" y1="153.495" x2="291.104" y2="153.782" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline330"/>
+<line x1="291.104" y1="153.782" x2="291.388" y2="154.06" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline331"/>
+<line x1="291.388" y1="154.06" x2="291.68" y2="154.329" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline332"/>
+<line x1="291.68" y1="154.329" x2="291.98" y2="154.588" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline333"/>
+<line x1="291.98" y1="154.588" x2="292.288" y2="154.838" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline334"/>
+<line x1="292.288" y1="154.838" x2="292.605" y2="155.078" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline335"/>
+<line x1="292.605" y1="155.078" x2="292.928" y2="155.307" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline336"/>
+<line x1="292.928" y1="155.307" x2="293.259" y2="155.527" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline337"/>
+<line x1="293.259" y1="155.527" x2="293.597" y2="155.735" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline338"/>
+<line x1="293.597" y1="155.735" x2="293.941" y2="155.933" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline339"/>
+<line x1="293.941" y1="155.933" x2="294.291" y2="156.12" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline340"/>
+<line x1="294.291" y1="156.12" x2="294.647" y2="156.296" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline341"/>
+<line x1="294.647" y1="156.296" x2="295.008" y2="156.46" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline342"/>
+<line x1="295.008" y1="156.46" x2="295.374" y2="156.613" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline343"/>
+<line x1="295.374" y1="156.613" x2="295.745" y2="156.754" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline344"/>
+<line x1="295.745" y1="156.754" x2="296.121" y2="156.883" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline345"/>
+<line x1="296.121" y1="156.883" x2="296.5" y2="157" class="thick" data-role="outline" data-name="bore.arc" data-view="left" id="outline346"/>
+<line x1="296.5" y1="157" x2="296.5" y2="158.45" class="thick" data-role="outline" data-feature="key.slot.L" data-view="left" id="outline347"/>
+<line x1="303.5" y1="157" x2="303.5" y2="158.45" class="thick" data-role="outline" data-feature="key.slot.R" data-view="left" id="outline348"/>
+<line x1="296.5" y1="158.45" x2="303.5" y2="158.45" class="thick" data-role="outline" data-feature="key.slot.bottom" data-view="left" id="outline349"/>
+<line x1="214.5" y1="145" x2="385.5" y2="145" class="center" data-role="centerline" data-feature="axis.left" data-view="left" id="centerline350"/>
+<line x1="300" y1="230.5" x2="300" y2="59.5" class="center" data-role="centerline" data-feature="axis.left.v" data-view="left" id="centerline351"/>
+<line x1="291.163" y1="136.162" x2="264" y2="115" class="thin" data-role="leader" data-name="dim.bore" data-view="left" id="leader352"/>
+<polygon points="291.163,136.162 288.824,134.934 289.399,134.195" class="thin solid" fill="#000" data-role="arrow" data-name="dim.bore" data-view="left" id="arrow353"/>
+<text x="259" y="115.8" font-size="3" text-anchor="end" class="txt" data-role="dimension" data-name="dim.bore" data-view="left" id="dimension354">φ50 H7</text>
+<line x1="296.5" y1="158.45" x2="296.5" y2="165.95" class="thin" data-role="extension" data-name="key_b" data-view="left" id="extension355"/>
+<line x1="303.5" y1="158.45" x2="303.5" y2="165.95" class="thin" data-role="extension" data-name="key_b" data-view="left" id="extension356"/>
+<line x1="291" y1="163.95" x2="309" y2="163.95" class="thin" data-role="dimension" data-name="key_b" data-view="left" id="dimension357"/>
+<polygon points="296.5,163.95 293.9,164.418 293.9,163.482" class="thin solid" fill="#000" data-role="arrow" data-name="key_b" data-view="left" id="arrow358"/>
+<polygon points="303.5,163.95 306.1,163.482 306.1,164.418" class="thin solid" fill="#000" data-role="arrow" data-name="key_b" data-view="left" id="arrow359"/>
+<text x="301.6" y="169.25" font-size="2.8" text-anchor="start" class="txt" data-role="dimension" data-name="key_b" data-view="left" id="dimension360">14 JS9</text>
+<line x1="296.5" y1="158.45" x2="281" y2="173.95" class="thin" data-role="leader" data-name="key_depth" data-view="left" id="leader361"/>
+<line x1="281" y1="173.95" x2="273" y2="173.95" class="thin" data-role="leader" data-name="key_depth" data-view="left" id="leader362"/>
+<polygon points="296.5,158.45 294.992,160.619 294.331,159.958" class="thin solid" fill="#000" data-role="arrow" data-name="key_depth" data-view="left" id="arrow363"/>
+<text x="274.6" y="172.55" font-size="3" text-anchor="end" class="txt" data-role="text" data-name="key_depth" data-view="left" id="text364">53.8</text>
+<text x="275" y="170.75" font-size="1.9" text-anchor="start" class="txt" data-role="text" data-name="key_depth" data-view="left" id="text365">+0.2</text>
+<text x="275" y="173.55" font-size="1.9" text-anchor="start" class="txt" data-role="text" data-name="key_depth" data-view="left" id="text366">0</text>
+<polygon points="307.664,154.875 304.72,156.575 304.75,153.227" class="thin solid" fill="#000" data-role="datum" data-name="datum.A" data-view="left" id="datum367"/>
+<line x1="304.75" y1="153.227" x2="304.15" y2="152.188" class="thin" data-role="datum" data-name="datum.A" data-view="left" id="datum368"/>
+<rect x="300.85" y="148.083" width="4.4" height="4.4" class="thin" fill="none" data-role="datum" data-name="datum.A" data-view="left" id="datum369"/>
+<text x="303.05" y="151.083" font-size="3" text-anchor="middle" class="txt" data-role="datum" data-name="datum.A" data-view="left" id="datum370">A</text>
+<line x1="309.85" y1="137.304" x2="322" y2="125" class="thin" data-role="leader" data-name="ra.bore" data-view="left" id="leader371"/>
+<polygon points="309.85,137.304 311.344,135.125 312.01,135.783" class="thin solid" fill="#000" data-role="arrow" data-name="ra.bore" data-view="left" id="arrow372"/>
+<polygon points="322,125 320.672,122.7 323.328,122.7" class="thin" fill="none" data-role="roughness" data-name="ra.3" data-view="left" id="roughness373"/>
+<line x1="322" y1="125" x2="324.309" y2="121" class="thin" data-role="roughness" data-name="ra.3" data-view="left" id="roughness374"/>
+<line x1="324.309" y1="121" x2="333.384" y2="121" class="thin" data-role="roughness" data-name="ra.3" data-view="left" id="roughness375"/>
+<text x="325.009" y="123.55" font-size="2.5" text-anchor="start" class="txt" data-role="roughness" data-name="ra.3" data-view="left" id="roughness376">Ra1.6</text>
+<line x1="363.421" y1="102.222" x2="395" y2="92" class="thin" data-role="leader" data-name="ra.tip" data-view="left" id="leader377"/>
+<polygon points="363.421,102.222 365.751,100.976 366.039,101.866" class="thin solid" fill="#000" data-role="arrow" data-name="ra.tip" data-view="left" id="arrow378"/>
+<polygon points="395,92 393.672,89.7 396.328,89.7" class="thin" fill="none" data-role="roughness" data-name="ra.4" data-view="left" id="roughness379"/>
+<line x1="395" y1="92" x2="397.309" y2="88" class="thin" data-role="roughness" data-name="ra.4" data-view="left" id="roughness380"/>
+<line x1="397.309" y1="88" x2="406.384" y2="88" class="thin" data-role="roughness" data-name="ra.4" data-view="left" id="roughness381"/>
+<text x="398.009" y="90.55" font-size="2.5" text-anchor="start" class="txt" data-role="roughness" data-name="ra.4" data-view="left" id="roughness382">Ra3.2</text>
+<rect x="279.4" y="41.1" width="5.5" height="5.9" class="thin" fill="none" data-role="tolerance-frame" data-name="gdt.tip" data-view="left" id="tolerance-frame383"/>
+<text x="282.15" y="44.05" font-size="3.5" text-anchor="middle" class="txt" data-role="tolerance-symbol" data-name="gdt.tip" data-view="left" id="tolerance-symbol384">↗</text>
+<rect x="284.9" y="41.1" width="12.825" height="5.9" class="thin" fill="none" data-role="tolerance-frame" data-name="gdt.tip" data-view="left" id="tolerance-frame385"/>
+<text x="291.312" y="44.05" font-size="3.5" text-anchor="middle" class="txt" data-role="tolerance-frame" data-name="gdt.tip" data-view="left" id="tolerance-frame386">0.040</text>
+<rect x="297.725" y="41.1" width="5.5" height="5.9" class="thin" fill="none" data-role="tolerance-frame" data-name="gdt.tip" data-view="left" id="tolerance-frame387"/>
+<text x="300.475" y="44.05" font-size="3.5" text-anchor="middle" class="txt" data-role="tolerance-frame" data-name="gdt.tip" data-view="left" id="tolerance-frame388">A</text>
+<line x1="290" y1="47" x2="290" y2="69.156" class="thin" data-role="leader" data-name="gdt.tip" data-view="left" id="leader389"/>
+<polygon points="290,47 290.468,49.6 289.532,49.6" class="thin solid" fill="#000" data-role="arrow" data-name="gdt.tip" data-view="left" id="arrow390"/>
+<rect x="330" y="10" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid391"/>
+<line x1="359" y1="14.8" x2="359" y2="10" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid392"/>
+<line x1="372" y1="14.8" x2="372" y2="10" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid393"/>
+<text x="344.5" y="13.5" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid394">项目</text>
+<text x="365.5" y="13.5" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid395">代号</text>
+<text x="391" y="13.5" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid396">数值</text>
+<rect x="330" y="14.8" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid397"/>
+<line x1="359" y1="19.6" x2="359" y2="14.8" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid398"/>
+<line x1="372" y1="19.6" x2="372" y2="14.8" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid399"/>
+<text x="344.5" y="18.3" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid400">模数</text>
+<text x="365.5" y="18.3" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid401">m</text>
+<text x="391" y="18.3" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid402">3</text>
+<rect x="330" y="19.6" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid403"/>
+<line x1="359" y1="24.4" x2="359" y2="19.6" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid404"/>
+<line x1="372" y1="24.4" x2="372" y2="19.6" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid405"/>
+<text x="344.5" y="23.1" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid406">齿数</text>
+<text x="365.5" y="23.1" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid407">z</text>
+<text x="391" y="23.1" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid408">100</text>
+<rect x="330" y="24.4" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid409"/>
+<line x1="359" y1="29.2" x2="359" y2="24.4" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid410"/>
+<line x1="372" y1="29.2" x2="372" y2="24.4" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid411"/>
+<text x="344.5" y="27.9" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid412">压力角</text>
+<text x="365.5" y="27.9" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid413">α</text>
+<text x="391" y="27.9" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid414">20°</text>
+<rect x="330" y="29.2" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid415"/>
+<line x1="359" y1="34" x2="359" y2="29.2" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid416"/>
+<line x1="372" y1="34" x2="372" y2="29.2" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid417"/>
+<text x="344.5" y="32.7" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid418">齿顶高系数</text>
+<text x="365.5" y="32.7" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid419">h*a</text>
+<text x="391" y="32.7" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid420">1</text>
+<rect x="330" y="34" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid421"/>
+<line x1="359" y1="38.8" x2="359" y2="34" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid422"/>
+<line x1="372" y1="38.8" x2="372" y2="34" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid423"/>
+<text x="344.5" y="37.5" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid424">顶隙系数</text>
+<text x="365.5" y="37.5" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid425">c*</text>
+<text x="391" y="37.5" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid426">0.25</text>
+<rect x="330" y="38.8" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid427"/>
+<line x1="359" y1="43.6" x2="359" y2="38.8" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid428"/>
+<line x1="372" y1="43.6" x2="372" y2="38.8" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid429"/>
+<text x="344.5" y="42.3" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid430">变位系数</text>
+<text x="365.5" y="42.3" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid431">x</text>
+<text x="391" y="42.3" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid432">0</text>
+<rect x="330" y="43.6" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid433"/>
+<line x1="359" y1="48.4" x2="359" y2="43.6" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid434"/>
+<line x1="372" y1="48.4" x2="372" y2="43.6" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid435"/>
+<text x="344.5" y="47.1" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid436">全齿高</text>
+<text x="365.5" y="47.1" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid437">h</text>
+<text x="391" y="47.1" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid438">6.75</text>
+<rect x="330" y="48.4" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid439"/>
+<line x1="359" y1="53.2" x2="359" y2="48.4" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid440"/>
+<line x1="372" y1="53.2" x2="372" y2="48.4" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid441"/>
+<text x="344.5" y="51.9" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid442">齿宽</text>
+<text x="365.5" y="51.9" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid443">b</text>
+<text x="391" y="51.9" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid444">72</text>
+<rect x="330" y="53.2" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid445"/>
+<line x1="359" y1="58" x2="359" y2="53.2" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid446"/>
+<line x1="372" y1="58" x2="372" y2="53.2" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid447"/>
+<text x="344.5" y="56.7" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid448">精度等级</text>
+<text x="365.5" y="56.7" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid449">—</text>
+<text x="391" y="56.7" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid450">8 GB/T 10095.1</text>
+<rect x="330" y="58" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid451"/>
+<line x1="359" y1="62.8" x2="359" y2="58" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid452"/>
+<line x1="372" y1="62.8" x2="372" y2="58" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid453"/>
+<text x="344.5" y="61.5" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid454">配对齿轮齿数</text>
+<text x="365.5" y="61.5" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid455">z1</text>
+<text x="391" y="61.5" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid456">20</text>
+<rect x="330" y="62.8" width="80" height="4.8" class="thin" fill="none" data-role="table-grid" data-name="table" data-view="table" id="table-grid457"/>
+<line x1="359" y1="67.6" x2="359" y2="62.8" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid458"/>
+<line x1="372" y1="67.6" x2="372" y2="62.8" class="thin" data-role="table-grid" data-name="table" data-view="table" id="table-grid459"/>
+<text x="344.5" y="66.3" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid460">齿轮副中心距</text>
+<text x="365.5" y="66.3" font-size="2.3" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid461">a</text>
+<text x="391" y="66.3" font-size="2.2" text-anchor="middle" class="txt" data-role="table-grid" data-name="table" data-view="table" id="table-grid462">180</text>
+<text x="29" y="239" font-size="4" text-anchor="start" class="txt" data-role="text" data-name="tech.head" data-view="tech" id="text463">技术要求</text>
+<text x="29" y="246" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-name="tech.1" data-view="tech" id="text464">1. 未注倒角为 C1，未注圆角为 R2；腹板与轮缘、轮毂连接处圆角 R5；去除毛刺。</text>
+<text x="29" y="251.6" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-name="tech.2" data-view="tech" id="text465">2. 45 钢调质，217~255 HBW（取 225 HBW），与小齿轮硬度差 30 HBW。</text>
+<text x="29" y="257.2" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-name="tech.3" data-view="tech" id="text466">3. 齿轮按 GB/T 10095.1—2008 制造，8 级精度，齿面 Ra1.6，不得有磕碰、烧伤。</text>
+<text x="29" y="262.8" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-name="tech.4" data-view="tech" id="text467">4. 未注公差按 GB/T 1804—m，未注粗糙度 Ra6.3。</text>
+<text x="29" y="268.4" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-name="tech.5" data-view="tech" id="text468">5. 与轴配合后齿顶圆径向圆跳动不大于 0.040，端面圆跳动不大于 0.030。</text>
+<line x1="178" y1="279" x2="191" y2="278" class="thin" data-role="projection-symbol" data-name="proj" data-view="proj" id="projection-symbol469"/>
+<line x1="191" y1="278" x2="191" y2="272" class="thin" data-role="projection-symbol" data-name="proj" data-view="proj" id="projection-symbol470"/>
+<line x1="191" y1="272" x2="178" y2="271" class="thin" data-role="projection-symbol" data-name="proj" data-view="proj" id="projection-symbol471"/>
+<line x1="178" y1="271" x2="178" y2="279" class="thin" data-role="projection-symbol" data-name="proj" data-view="proj" id="projection-symbol472"/>
+<circle cx="200" cy="275" r="4" class="thin" fill="none" data-role="projection-symbol" data-name="proj" data-view="proj" id="projection-symbol473"/>
+<circle cx="200" cy="275" r="2" class="thin" fill="none" data-role="projection-symbol" data-name="proj" data-view="proj" id="projection-symbol474"/>
+<line x1="176" y1="275" x2="206" y2="275" class="center" data-role="projection-symbol" data-name="proj" data-view="proj" id="projection-symbol475"/>
+<line x1="200" y1="282" x2="200" y2="268" class="center" data-role="projection-symbol" data-name="proj" data-view="proj" id="projection-symbol476"/>
+<text x="189" y="285" font-size="2.2" text-anchor="middle" class="txt" data-role="text" data-name="proj.label" data-view="proj" id="text477">第一角投影</text>
+<polygon points="384,237 382.141,233.78 385.859,233.78" class="thin" fill="none" data-role="roughness" data-name="ra.rest" id="roughness478"/>
+<line x1="384" y1="237" x2="387.233" y2="231.4" class="thin" data-role="roughness" data-name="ra.rest" id="roughness479"/>
+<line x1="387.233" y1="231.4" x2="399.938" y2="231.4" class="thin" data-role="roughness" data-name="ra.rest" id="roughness480"/>
+<text x="388.605" y="234.9" font-size="3.5" text-anchor="start" class="txt" data-role="roughness" data-name="ra.rest" id="roughness481">Ra6.3</text>
+<text x="400.918" y="235.775" font-size="5" text-anchor="start" class="txt" data-role="roughness" data-name="ra.rest" id="roughness482">(√)</text>
+<rect x="258" y="247" width="152" height="40" class="thick" fill="none" data-role="title-grid" data-name="title" data-view="title" id="title-grid483"/>
+<line x1="258" y1="277" x2="410" y2="277" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid484"/>
+<line x1="258" y1="267.5" x2="410" y2="267.5" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid485"/>
+<line x1="314" y1="257.5" x2="410" y2="257.5" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid486"/>
+<line x1="272" y1="287" x2="272" y2="267.5" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid487"/>
+<line x1="296" y1="287" x2="296" y2="267.5" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid488"/>
+<line x1="326" y1="287" x2="326" y2="267.5" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid489"/>
+<line x1="346" y1="277" x2="346" y2="267.5" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid490"/>
+<line x1="368" y1="277" x2="368" y2="267.5" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid491"/>
+<line x1="314" y1="267.5" x2="314" y2="247" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid492"/>
+<line x1="336" y1="267.5" x2="336" y2="247" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid493"/>
+<line x1="368" y1="267.5" x2="368" y2="247" class="thin" data-role="title-grid" data-name="title" data-view="title" id="title-grid494"/>
+<text x="286" y="258.45" font-size="5" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid495">大齿轮</text>
+<text x="325" y="252.778" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid496">材料</text>
+<text x="352" y="252.826" font-size="2.4" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid497">45</text>
+<text x="325" y="263.028" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid498">比例</text>
+<text x="352" y="263.172" font-size="2.8" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid499">1:2</text>
+<text x="389" y="263.028" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid500">图号</text>
+<text x="389" y="253.018" font-size="3.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid501">KC-01</text>
+<text x="265" y="272.778" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid502">制图</text>
+<text x="284" y="272.85" font-size="2.5" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid503">示例</text>
+<text x="311" y="272.802" font-size="2.3" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid504">2026.12.23</text>
+<text x="336" y="272.778" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid505">数量</text>
+<text x="357" y="272.874" font-size="2.6" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid506">1</text>
+<text x="389" y="272.778" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid507">共 1 页  第 1 页</text>
+<text x="265" y="282.528" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid508">审核</text>
+<text x="368" y="282.72" font-size="3" text-anchor="middle" class="txt" data-role="title-grid" data-name="title" data-view="title" id="title-grid509">示例单位</text>
+</svg>

@@ -4,7 +4,9 @@
 set -e
 cd "$(dirname "$0")"
 NAME="${1:-大齿轮零件图}"
-CHROME="$HOME/.hermes/tools/chromium-1208/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+source "$ROOT/scripts/shell-lib.sh"
+CHROME="$(mk_find_chrome)"
 
 echo "== 1) 渲染 SVG + 六项校验 =="
 python3 gear_draw.py --out "$NAME.svg" --check

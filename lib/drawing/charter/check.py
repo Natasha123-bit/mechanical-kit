@@ -108,7 +108,7 @@ def main():
             return 2
 
     try:
-        rows = run_rules(path, a.calc, a.fig_no, bounds, fp)
+        rows = run_rules(path, a.calc, a.fig_no, bounds, fp, part=a.part)
     except Exception as e:
         print("\nL1~L3 检查器异常：%r" % (e,), file=sys.stderr)
         return 2
@@ -143,16 +143,24 @@ def main():
     st_all = Counter(x[1] for x in l0) + Counter(x[4] for x in rows) + Counter(x[4] for x in plug)
     bad = st_all.get("不通过", 0)
     unk = st_all.get("未检查", 0)
+    na = st_all.get("不适用", 0)
     print("\n── 汇总 ──")
-    print("  L0 %d 条 + L1~L3 %d 条 + common/part %d 条（合计 %d）：%d 通过 / %d 不通过 / %d 警示 / %d 未检查"
+    print("  L0 %d 条 + L1~L3 %d 条 + common/part %d 条（合计 %d）："
+          "%d 通过 / %d 不通过 / %d 警示 / %d 未检查 / %d 不适用"
           % (len(l0), len(rows), len(plug), len(l0) + len(rows) + len(plug),
-             st_all.get("通过", 0), bad, st_all.get("警示", 0), unk))
+             st_all.get("通过", 0), bad, st_all.get("警示", 0), unk, na))
     if unk:
         names = ([x[0] for x in l0 if x[1] == "未检查"]
                  + [x[0] for x in rows if x[4] == "未检查"]
                  + [x[0] for x in plug if x[4] == "未检查"])
         print("  未检查：%s" % "、".join(names))
         print("  （未检查 ≠ 通过。CHK-08 要求把没自动覆盖的类型写出来，不能算进绿。）")
+    if na:
+        na_rows = [x for x in rows if x[4] == "不适用"] + [x for x in plug if x[4] == "不适用"]
+        print("  不适用：%s" % "、".join(x[0] for x in na_rows))
+        for x in na_rows:
+            print("    %s：%s" % (x[0], x[5]))
+        print("  （不适用由零件类型判定，不计入通过，也不计入未检查。）")
     if bad:
         names = ([x[0] for x in l0 if x[1] == "不通过"]
                  + [x[0] for x in rows if x[4] == "不通过"]
@@ -174,6 +182,7 @@ def main():
                        "status": r[4], "evidence": r[5]} for r in rows],
             "summary": {"pass": st_all.get("通过", 0), "fail": bad,
                         "warn": st_all.get("警示", 0), "unknown": unk,
+                        "na": na,
                         "n_l0": len(l0), "n_rules": len(rows),
                         "n_plugin": len(plug)},
             "mutants": None if mut_rc is None else {"rc": mut_rc},

@@ -41,8 +41,7 @@ if str(ROOT) not in sys.path:
 from lib.drawing.charter.check_rules import run as check_run   # noqa: E402
 from lib.drawing.charter.measure import measure               # noqa: E402
 
-# 底图与计算书一律放仓库内 fixtures/：以前指向 ~/Documents 下的项目目录，
-# 那边一改目录名，注错反测不是报错而是静默失效（跑完 exit 0 或误报漏抓）。
+# 底图与计算书一律放仓库内 fixtures/，避免依赖外部项目目录导致注错反测静默失效。
 FIX = Path(__file__).resolve().parent / "fixtures"
 SVG = FIX / "样例-输出轴零件图.svg"
 CALC = FIX / "calc_shaft.json"
@@ -118,6 +117,11 @@ PART_CALC = str(FIX / "中间轴_calc.json")
 GEAR_SVG = FIX / "齿轮零件图.svg"
 GEAR_CALC = str(FIX / "齿轮_calc.json")
 GEAR_FEAT = FIX / "齿轮_features.json"
+# 当前齿轮样例（键宽 14 JS9 是 P-13 线性集契约的真实用例；底图随 examples 发布）
+GEAR_EX = ROOT / "skills" / "mechanical-homework" / "examples" / "gear-kc-01"
+GEAR_EX_SVG = GEAR_EX / "大齿轮零件图.svg"
+GEAR_EX_CALC = str(GEAR_EX / "calc.json")
+GEAR_EX_FEAT = GEAR_EX / "features.json"
 
 
 CASES = [
@@ -217,6 +221,10 @@ CASES = [
              r'<line x1="([\d.]+)" y1="[\d.]+" x2="\1" y2="[\d.]+"[^>]*'
              r'data-feature="web\.hole"[^>]*/>\s*', "", s, count=1),
          svg=GEAR_SVG, calc=GEAR_CALC, features=GEAR_FEAT),
+    Case("gear_key_width", "PART", "P-13", "错值文字",
+         "KC-01 键槽宽 14 JS9 改成 15 JS9（P-13 线性集应含 键.*.b）",
+         lambda s: s.replace(">14 JS9<", ">15 JS9<", 1),
+         part="gear", svg=GEAR_EX_SVG, calc=GEAR_EX_CALC, features=GEAR_EX_FEAT),
     Case("fill_text", "L3", "L3-05", "穿字",
          "数字挪到箭头尖上（压住实心符号）",
          lambda s: swap(swap(s, ">41<", 'x="85.5"', 'x="147"'), ">41<", 'y="45.5"', 'y="90.5"'),
@@ -268,7 +276,7 @@ def run_case(c: Case, src: str, tmp: Path, base_dir: Path | None = None) -> tupl
     calc = c.calc or str(CALC)
     feats = str(c.features) if c.features else (str(FEATURES) if FEATURES.exists() else None)
     fig = FIG_NO
-    rows = check_run(f, calc, fig, str(bp) if bp else None, feats)
+    rows = check_run(f, calc, fig, str(bp) if bp else None, feats, part=c.part)
     if c.part:                      # common/part 层（G-xx / P-xx）也要跑，否则漏抓判不准
         from lib.drawing.charter.check_rules import make_ctx, run_plugins
         rows = rows + run_plugins(make_ctx(f, calc, fig,
@@ -300,7 +308,8 @@ def require_browser():
 def require_fixtures():
     """夹具缺失时明确报错，不让 L4 静默失效（MUT-03 的前提是底图在）。"""
     need = [SVG, FEATURES, Path(CALC), PART_SVG, Path(PART_CALC),
-            GEAR_SVG, Path(GEAR_CALC), GEAR_FEAT]
+            GEAR_SVG, Path(GEAR_CALC), GEAR_FEAT,
+            GEAR_EX_SVG, Path(GEAR_EX_CALC), GEAR_EX_FEAT]
     miss = [str(p) for p in need if not p.exists()]
     if miss:
         print("L4 夹具缺失：%s" % "、".join(miss), file=sys.stderr)

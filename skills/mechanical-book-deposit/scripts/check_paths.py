@@ -10,11 +10,12 @@
 用法：
   python3 check_paths.py
   python3 check_paths.py --book design
-  python3 check_paths.py --vault 知识库根 --skills ... --mdkit ...
+  python3 check_paths.py --vault $MDKIT_KB --skills ... --mdkit ...
 
 退出码 0 = 全过，1 = 有问题（非 0 就不要说「搬完了」）。
 """
 import argparse
+import os
 import pathlib
 import re
 import sys
@@ -24,12 +25,23 @@ OLD = re.compile(r'raw/(?:assets|sources)/ch\d')
 BOOKDIR = re.compile(r'^[a-z][a-z0-9_-]*$')
 REF = re.compile(r'assets/([a-z][a-z0-9_-]*)/ch(\d\d)/p(\d{3})\.png')
 
+_ROOT = None
+for _p in pathlib.Path(__file__).resolve().parents:
+    if (_p / 'mdkit_paths.py').exists():
+        _ROOT = _p
+        break
+if _ROOT is None:
+    _ROOT = pathlib.Path(os.environ.get('MDKIT_HOME', pathlib.Path.cwd())).expanduser()
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+import mdkit_paths  # noqa: E402
+
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--vault', default=str(HOME / '知识库根'))
-    ap.add_argument('--skills', default=str(HOME / '.hermes/skills/engineering'))
-    ap.add_argument('--mdkit', default=str(HOME / '.hermes/lib/mdkit'))
+    ap.add_argument('--vault', default=str(mdkit_paths.knowledge_base()))
+    ap.add_argument('--skills', default=str(_ROOT / 'skills'))
+    ap.add_argument('--mdkit', default=str(_ROOT))
     ap.add_argument('--book', default='', help='只看某本书；留空查全部')
     a = ap.parse_args()
 

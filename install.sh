@@ -1,91 +1,195 @@
-#!/bin/bash
-# 把 mechanical-kit 装到这台机器上。
+#!/usr/bin/env bash
+# Install mechanical-kit skills into one or more Agent Skills directories.
 #
-# 两种布局：
-#   标准（访客 / 新机）  仓库本体就在 ~/.hermes/lib/mdkit，脚本只把 skill 装进 Hermes
-#   开发（作者本机）     真身在项目目录里，靠 --dev-link 建入口
+#   ./install.sh                 auto: ~/.agents/skills + existing agent dirs
+#   ./install.sh --target all    agents + zcode + claude + codex + cursor
+#   ./install.sh --target zcode  only ~/.zcode/skills
+#   ./install.sh --target /path/to/skills
+#   ./install.sh --copy          copy skills instead of symlinking
+#   ./install.sh --uninstall     remove links/copies created by this script
 #
-# 用法：
-#   ./install.sh              标准安装（仓库已在 ~/.hermes/lib/mdkit）
-#   ./install.sh --dev-link   把当前仓库 symlink 成入口（作者本机）
+# The kit runtime stays in this repository; a `mdkit` launcher is linked into
+# ~/.local/bin (override with --bin-dir). No network access, no system changes.
 set -euo pipefail
 
-MODE="guest"
-FORCE_SKILLS=0
-for a in "$@"; do
-  case "$a" in
-    --dev-link)     MODE="dev" ;;
-    --force-skills) FORCE_SKILLS=1 ;;
-    *) echo "未知参数：${a}（可用：--dev-link / --force-skills）" >&2; exit 2 ;;
+REPO="$(cd "$(dirname "$0")" && pwd)"
+MODE="install"
+COPY=0
+DRY=0
+FORCE=0
+NO_BIN=0
+TARGET_SPEC="auto"
+BIN_DIR="${MDKIT_BIN_DIR:-$HOME/.local/bin}"
+SKILLS=(mechanical-homework mechanical-book-deposit)
+
+usage() { sed -n '2,10p' "$0" | sed 's/^# \{0,1\}//'; }
+
+need_value() { [ $# -ge 2 ] || { echo "缺少参数：$1" >&2; exit 2; }; }
+
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --target) need_value "$@"; TARGET_SPEC="$2"; shift 2 ;;
+    --bin-dir) need_value "$@"; BIN_DIR="$2"; shift 2 ;;
+    --copy) COPY=1; shift ;;
+    --dry-run) DRY=1; shift ;;
+    --force) FORCE=1; shift ;;
+    --no-bin) NO_BIN=1; shift ;;
+    --uninstall) MODE="uninstall"; shift ;;
+    -h|--help) usage; exit 0 ;;
+    *) echo "未知参数：$1（用 --help 看用法）" >&2; exit 2 ;;
   esac
 done
 
-REPO="$(cd -P "$(dirname "$0")" && pwd)"
-SKILLS_ROOT="${HERMES_SKILLS_ROOT:-$HOME/.hermes/skills}/engineering"
-ENTRY="$HOME/.hermes/lib/mdkit"
+run() {
+  if [ "$DRY" = 1 ]; then printf '[dry-run] %s\n' "$*"; else "$@"; fi
+}
 
-# ---------- 1) 落点 ----------
-# REPO 用 -P 取物理路径，ENTRY 来自 $HOME（可能是逻辑路径）；两边都取物理路径再比，
-# 否则 /tmp -> /private/tmp、或 $HOME 本身带软链时，标准布局会被误判成「已存在且不是链接」。
-ENTRY_REAL="$(cd -P "$ENTRY" 2>/dev/null && pwd -P || echo "")"
+TARGET_DIRS=()
+add_target() {
+  local name="$1" dir
+  case "$name" in
+    agents) dir="$HOME/.agents/skills" ;;
+    zcode)  dir="$HOME/.zcode/skills" ;;
+    claude) dir="$HOME/.claude/skills" ;;
+    codex)  dir="$HOME/.codex/skills" ;;
+    cursor) dir="$HOME/.cursor/skills" ;;
+    *) echo "未知 target：$name" >&2; exit 2 ;;
+  esac
+  for existing in ${TARGET_DIRS[@]+"${TARGET_DIRS[@]}"}; do
+    [ "$existing" = "$dir" ] && return 0
+  done
+  TARGET_DIRS+=("$dir")
+}
 
-if [ "$REPO" = "$ENTRY" ] || [ -n "$ENTRY_REAL" ] && [ "$REPO" = "$ENTRY_REAL" ]; then
-  echo "标准布局：本体就在 $ENTRY"
-elif [ -L "$ENTRY" ]; then
-  cur="$(readlink "$ENTRY")"
-  if [ "$cur" = "$REPO" ]; then
-    echo "开发布局：入口已指向本仓库（${cur}）"
-  else
-    echo "!! 入口已指向别处：$cur" >&2
-    echo "   要改指本仓库：rm \"$ENTRY\" && ./install.sh --dev-link" >&2
-    exit 1
-  fi
-elif [ -e "$ENTRY" ]; then
-  echo "!! $ENTRY 已存在且不是链接，未改动。" >&2
-  echo "   若那是旧的独立安装，先挪开再重跑本脚本。" >&2
-  exit 1
-elif [ "$MODE" = "dev" ]; then
-  mkdir -p "$(dirname "$ENTRY")"
-  ln -s "$REPO" "$ENTRY"
-  echo "已建开发入口：$ENTRY -> $REPO"
+if [ "$TARGET_SPEC" = "auto" ]; then
+  add_target agents
+  for tool in zcode claude codex cursor; do
+    [ -d "$HOME/.$tool" ] && add_target "$tool"
+  done
+elif [ "$TARGET_SPEC" = "all" ]; then
+  for tool in agents zcode claude codex cursor; do add_target "$tool"; done
 else
-  cat >&2 <<EOF
-!! 本仓库在 ${REPO}，但标准安装位置是 ${ENTRY}。
-
-   访客 / 新机请直接克隆到标准位置（真身就放在 Hermes 私有目录，不建链接）：
-     mkdir -p ~/.hermes/lib
-     git clone <本仓库地址> ~/.hermes/lib/mdkit
-     cd ~/.hermes/lib/mdkit && ./install.sh
-
-   作者本机（真身在 Documents，只为本机管理方便）改用：
-     ./install.sh --dev-link
-EOF
-  exit 1
+  IFS=',' read -ra parts <<< "$TARGET_SPEC"
+  for part in "${parts[@]}"; do
+    case "$part" in
+      agents|zcode|claude|codex|cursor) add_target "$part" ;;
+      */*)
+        dir="${part/#\~/$HOME}"
+        dup=0
+        for e in ${TARGET_DIRS[@]+"${TARGET_DIRS[@]}"}; do [ "$e" = "$dir" ] && dup=1; done
+        [ "$dup" = 0 ] && TARGET_DIRS+=("$dir") ;;
+      *) echo "--target 只能是 agents|zcode|claude|codex|cursor|all|<目录>" >&2; exit 2 ;;
+    esac
+  done
 fi
 
-# ---------- 2) skill 装进 Hermes ----------
-# 方向是「仓库快照 -> Hermes」。作者本机的真身可能比快照新，硬装等于回退。
-# 同样按物理路径比较：$HOME 带软链（或 /tmp）时逻辑路径与 REPO 不相等，会误判成「开发布局」
-if [ "$REPO" != "${ENTRY_REAL:-$ENTRY}" ] && [ "$FORCE_SKILLS" = 0 ]; then
-  echo
-  echo "开发布局：跳过 skill 安装（仓库快照可能比本机真身旧，装了会回退）。"
-  echo "  回写方向（Hermes 真身 -> 仓库快照）：$REPO/sync-skills.sh 说明"
-  echo "  确实要用快照覆盖真身：./install.sh --dev-link --force-skills"
-  echo
-  echo "版本：mechanical-kit $(cat "$ENTRY/VERSION" 2>/dev/null || echo unknown)"
-  echo "验证：python3 $ENTRY/mdkit.py test all"
+same_target() {
+  local link="$1" want="$2"
+  [ -L "$link" ] || return 1
+  python3 - "$link" "$want" <<'PY'
+import os, sys
+sys.exit(0 if os.path.realpath(sys.argv[1]) == os.path.realpath(sys.argv[2]) else 1)
+PY
+}
+
+install_skill() {
+  local src="$1" dest="$2"
+  run mkdir -p "$(dirname "$dest")"
+  if [ -L "$dest" ]; then
+    if same_target "$dest" "$src"; then
+      echo "  = $dest"
+      return 0
+    fi
+    if [ "$FORCE" != 1 ]; then
+      echo "!! 已存在指向别处的链接：$dest -> $(readlink "$dest")（加 --force 覆盖）" >&2
+      return 1
+    fi
+    run rm "$dest"
+  elif [ -e "$dest" ]; then
+    if [ "$COPY" = 1 ] && [ -f "$dest/.mechanical-kit-installed" ]; then
+      run rm -rf "$dest"
+    elif [ "$FORCE" = 1 ]; then
+      run rm -rf "$dest"
+    else
+      echo "!! 已存在同名目录：$dest（不覆盖；换 --copy 或加 --force）" >&2
+      return 1
+    fi
+  fi
+  if [ "$COPY" = 1 ]; then
+    run mkdir -p "$dest"
+    run cp -R "$src/." "$dest/"
+    run touch "$dest/.mechanical-kit-installed"
+    echo "  + $dest (copy)"
+  else
+    run ln -s "$src" "$dest"
+    echo "  + $dest -> $src"
+  fi
+}
+
+uninstall_skill() {
+  local src="$1" dest="$2"
+  if [ -L "$dest" ]; then
+    if same_target "$dest" "$src"; then
+      run rm "$dest"; echo "  - $dest"
+    else
+      echo "  ! 跳过（链接不指向本仓库）：$dest" >&2
+    fi
+  elif [ -d "$dest" ] && [ -f "$dest/.mechanical-kit-installed" ]; then
+    run rm -rf "$dest"; echo "  - $dest"
+  elif [ -e "$dest" ]; then
+    echo "  ! 跳过（不是本脚本安装的）：$dest" >&2
+  fi
+}
+
+echo "mechanical-kit $(cat "$REPO/VERSION" 2>/dev/null || echo unknown)"
+echo "repo: $REPO"
+
+if [ "$MODE" = "uninstall" ]; then
+  echo "== 卸载 skills =="
+  for dir in "${TARGET_DIRS[@]}"; do
+    for s in "${SKILLS[@]}"; do uninstall_skill "$REPO/skills/$s" "$dir/$s"; done
+  done
+  if [ "$NO_BIN" = 0 ] && [ -L "$BIN_DIR/mdkit" ] && same_target "$BIN_DIR/mdkit" "$REPO/mdkit"; then
+    run rm "$BIN_DIR/mdkit"; echo "  - $BIN_DIR/mdkit"
+  fi
+  echo "完成。仓库本体与配置未删除。"
   exit 0
 fi
 
-mkdir -p "$SKILLS_ROOT"
-for s in "$REPO"/skills/*/; do
-  [ -d "$s" ] || continue
-  name="$(basename "$s")"
-  rsync -a --delete --exclude .DS_Store "$s" "$SKILLS_ROOT/$name/"
-  echo "已装 skill：$SKILLS_ROOT/$name"
+[ -x "$REPO/mdkit" ] || { echo "缺少可执行入口：$REPO/mdkit" >&2; exit 1; }
+
+fail=0
+echo "== 安装 skills =="
+for dir in "${TARGET_DIRS[@]}"; do
+  echo "target: $dir"
+  for s in "${SKILLS[@]}"; do
+    [ -f "$REPO/skills/$s/SKILL.md" ] || { echo "!! 缺少 skill：$s" >&2; fail=1; continue; }
+    install_skill "$REPO/skills/$s" "$dir/$s" || fail=1
+  done
 done
 
-echo
-echo "版本：mechanical-kit $(cat "$ENTRY/VERSION" 2>/dev/null || echo unknown)"
-echo "验证：python3 $ENTRY/mdkit.py test all"
-echo "改完 skill 回写快照：$ENTRY/sync-skills.sh \"说明\""
+if [ "$NO_BIN" = 0 ]; then
+  echo "== 安装 mdkit 命令 =="
+  run mkdir -p "$BIN_DIR"
+  if [ -L "$BIN_DIR/mdkit" ] && same_target "$BIN_DIR/mdkit" "$REPO/mdkit"; then
+    echo "  = $BIN_DIR/mdkit"
+  elif [ -e "$BIN_DIR/mdkit" ] || [ -L "$BIN_DIR/mdkit" ]; then
+    if [ "$FORCE" = 1 ]; then
+      run rm -f "$BIN_DIR/mdkit"; run ln -s "$REPO/mdkit" "$BIN_DIR/mdkit"
+      echo "  + $BIN_DIR/mdkit -> $REPO/mdkit"
+    else
+      echo "!! $BIN_DIR/mdkit 已存在且不是本仓库链接（加 --force 覆盖）" >&2
+      fail=1
+    fi
+  else
+    run ln -s "$REPO/mdkit" "$BIN_DIR/mdkit"
+    echo "  + $BIN_DIR/mdkit -> $REPO/mdkit"
+  fi
+  case ":$PATH:" in
+    *":$BIN_DIR:"*) ;;
+    *) echo "提示：$BIN_DIR 不在 PATH 中，可加入 shell 配置后重开终端。" ;;
+  esac
+fi
+
+[ "$fail" = 0 ] || { echo "安装存在失败项。" >&2; exit 1; }
+echo "完成。验证：mdkit doctor && mdkit list --book design"

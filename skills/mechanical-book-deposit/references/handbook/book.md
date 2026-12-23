@@ -6,10 +6,10 @@
 
 | 层 | 路径 |
 |---|---|
-| 原始 | `~/Documents/机械设计课程设计手册第5版.pdf`（68.6 MB，330 页，高等教育出版社 2018.6，ISBN 978-7-04-049787-8） |
-| 证据 | 页图 `Obsidian/机械知识库/raw/assets/handbook/chNN/p{k:03d}.png`（scale 4，496 MB）；OCR 源 `raw/sources/handbook/chNN-全章OCR.md`（21 个） |
-| 加工 | `~/.hermes/lib/mdkit/books/handbook/`：`章节地图.{json,md}`、`book_toc.json`、`页脚扫描.jsonl`、`表清单.json`、`沉淀进度.md`、`_批队列.md`、`验收记录.md`、`全书收官总表-2026-10-25.md`、`handoff-chNN/` |
-| 资产 | `~/.hermes/lib/mdkit/lib/handbook/`（`_lookup.py` + `<主题>_chNN.py`） |
+| 原始 | `$MDKIT_KB/books/机械设计课程设计手册第5版.pdf`（68.6 MB，330 页，高等教育出版社 2018.6，ISBN 978-7-04-049787-8） |
+| 证据 | 页图 `$MDKIT_KB/raw/assets/handbook/chNN/p{k:03d}.png`（scale 4，496 MB）；OCR 源 `$MDKIT_KB/raw/sources/handbook/chNN-全章OCR.md`（21 个） |
+| 加工 | `$MDKIT_BOOKS/handbook/`：`章节地图.{json,md}`、`book_toc.json`、`页脚扫描.jsonl`、`表清单.json`、`沉淀进度.md`、`_批队列.md`、`验收记录.md`、`全书收官总表-2026-10-25.md`、`handoff-chNN/` |
+| 资产 | `lib/handbook/`（`_lookup.py` + `<主题>_chNN.py`） |
 
 ## 页码与偏移
 
@@ -30,8 +30,8 @@
 - `mdkit/book/assemble_sources.py` —— 复用整本逐页 OCR 组装全章源（与 `book_prepare` 同格式），省一遍按章 OCR。
 - `books/handbook/parse_footer_pages.py` + `inventory.py` —— 页脚页码 → 伪 chmap；表号 → 印刷页清单。
 - `book_prepare.py`：① 锚点过滤从写死的 `2 <= pdf-printed <= 5` 改为「全书偏移众数 ±2」（手册类偏移 12 也能用；《机械设计》地图重跑逐字不变，已 diff 验过）；② Swift 小工具路径 `SCRIPTS/` → `BIN/`（原来指向 `book/pdfsplit`，当前布局下必崩）。
-- `mdkit/lib/handbook/_lookup.py` —— 表字典共用查询：`取` / `行` / `区间取`（档内不插值）/ `数值` / `校验`，支持 `merges` 纵向合并回落。
-- `mdkit/lib/handbook/_anno.py` —— 图样标注层：`尺寸`（`φ60+0.030/0`）/ `配合标注`（`φ40H7/k6`）/ `形位`（框格 cells）/ `粗糙度` / `技术要求`（自动编号）/ `未注公差` / `倒角` / `圆角` / `退刀槽` / `中心孔` / `键槽标注` / `齿轮检验表头`；输出直接喂 `gbdraw` 的 `T()/ROUGH()/TOL_FRAME()/DATUM()`，双解释器自检通过。
+- `lib/handbook/_lookup.py` —— 表字典共用查询：`取` / `行` / `区间取`（档内不插值）/ `数值` / `校验`，支持 `merges` 纵向合并回落。
+- `lib/handbook/_anno.py` —— 图样标注层：`尺寸`（`φ60+0.030/0`）/ `配合标注`（`φ40H7/k6`）/ `形位`（框格 cells）/ `粗糙度` / `技术要求`（自动编号）/ `未注公差` / `倒角` / `圆角` / `退刀槽` / `中心孔` / `键槽标注` / `齿轮检验表头`；输出直接喂 `gbdraw` 的 `T()/ROUGH()/TOL_FRAME()/DATUM()`，双解释器自检通过。
 
 ## 沉淀的交付形态（这条是用户当场纠正后定的）
 

@@ -10,9 +10,11 @@
                                              span_check / index_diff / 编号一致性
     draw/gbdraw.py                           GB 图元函数（零件图 / 图解法作图）
 
-常用：
-    mdkit.py --version                   打印版本（读仓库根 VERSION）
-    mdkit.py list                        列出某本书的全部公式库
+常用（安装后直接用 `mdkit`）：
+    mdkit --version                      打印版本（读仓库根 VERSION）
+    mdkit doctor                         显示路径解析与可用依赖
+    mdkit config [--set key=value ...]   查看/更新用户配置
+    mdkit list --book design             列出某本书的全部公式库
     mdkit.py lib 8                       打印第 8 章库的公开函数签名 + docstring 首行
     mdkit.py test all                    双解释器跑全部断言（验收第一关）
     mdkit.py test 8 --py 312             只跑第 8 章、只用 python3.12
@@ -26,7 +28,7 @@
     mdkit.py tables belt_ch08 表8_4_单根基本额定功率P0 ch08/p009.png
     mdkit.py numbers 答案.md --corpus raw/sources/design
     mdkit.py book 计算书.md [--pdf]       Markdown 计算书 → 可打印 HTML（KaTeX 预渲染）
-    mdkit.py book --selftest              转换器自检（4 坏样例必须报错 + 2 好样例必须过）
+    mdkit.py book --selftest              转换器自检（5 坏样例必须报错 + 4 好样例必须过）
 
 验收与对账子命令（都透传给 scripts/ 或 check/ 下的脚本，参数原样往后接）：
     mdkit.py audit  handoff-ch04 key_ch04 …   handoff ↔ 库逐格对账
@@ -39,8 +41,8 @@
     mdkit.py numbering                        式/表/图编号一致性（文档 ↔ 库，check/编号一致性.py）
     mdkit.py handscan footer|tables <book>    无页眉手册：页脚造伪 chmap / 表号归集
 
-解释器：公式库双解释器都能跑；check/*（numpy + PIL 只装在 ~/Library/Python/3.9）自动走
-/usr/bin/python3，不用调用方记。
+解释器：公式库可在 Python 3.9 / 3.12 下运行；需 NumPy/Pillow 的验收脚本优先走系统
+Python，缺依赖时由 `mdkit doctor` 和相关命令的错误信息提示。
 """
 from __future__ import annotations
 
@@ -49,16 +51,19 @@ import inspect
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
-LIB = ROOT / "lib"
-BIN = ROOT / "bin"
-CHECK = ROOT / "check"
-BOOK = ROOT / "book"
-DRAW = ROOT / "draw"
+import mdkit_paths
+
+ROOT = mdkit_paths.ROOT
+LIB = mdkit_paths.LIB
+BIN = mdkit_paths.BIN
+CHECK = mdkit_paths.CHECK
+BOOK = mdkit_paths.BOOK
+DRAW = mdkit_paths.DRAW
 
 def _version() -> str:
     """版本号唯一真源：仓库根的 VERSION 文件（README、架构图、git tag 都跟它走）。"""
@@ -66,9 +71,10 @@ def _version() -> str:
     return vf.read_text(encoding="utf-8").strip() if vf.exists() else "0.0.0-dev"
 
 
-PY39 = Path("/usr/bin/python3")
+_SYS_PY = Path("/usr/bin/python3")
+PY39 = _SYS_PY if _SYS_PY.exists() else Path(sys.executable)
 def _find_py312() -> Path:
-    """python3.12 的落点：先作者机的 ~/.local/bin，再 PATH 与常见前缀（访客机多半在 PATH 里）。"""
+    """python3.12 的落点：先 ~/.local/bin，再 PATH 与常见前缀。"""
     home = Path.home() / ".local" / "bin" / "python3.12"
     if home.exists():
         return home
@@ -170,7 +176,6 @@ def cmd_list(argv: list) -> int:
     print(f"# {book}  ({LIB / book})")
     print(f"{'章':>3}  {'库':<22} {'字节':>7}  测试  首行 docstring")
     for ch, p, t in libs:
-        doc = (inspect.getdoc(_load(p)) or "").split("\n")[0][:52] if False else ""
         doc = _first_doc(p)
         print(f"{ch:>3}  {p.name:<22} {p.stat().st_size:>7}  {'✓' if t else '—':<4}  {doc}")
     print(f"\n共 {len(libs)} 个库；测试文件 {sum(1 for _,_,t in libs if t)} 个")
@@ -373,22 +378,25 @@ def cmd_path(argv: list) -> int:
     return 0
 
 
-# 验收/对账脚本透传：脚本真身在 skill 的 scripts/（随 skill 可移植），仓库镜像兜底。
-SKILL_SCRIPTS = Path.home() / ".hermes/skills/engineering/mechanical-book-deposit/scripts"
-MIRROR_SCRIPTS = ROOT / "skills" / "mechanical-book-deposit" / "scripts"
+# 验收/对账脚本随套件分发，从仓库/skill 根解析，不依赖任何 Agent 的私有目录。
+SKILL_SCRIPTS = mdkit_paths.SKILLS / "mechanical-book-deposit" / "scripts"
 
 
 def _skill_script(name: str) -> Path:
-    for d in (SKILL_SCRIPTS, MIRROR_SCRIPTS):
-        if (d / name).exists():
-            return d / name
-    _die(f"找不到 {name}（查过 {SKILL_SCRIPTS} 与 {MIRROR_SCRIPTS}）")
+    if (SKILL_SCRIPTS / name).exists():
+        return SKILL_SCRIPTS / name
+    _die(f"找不到 {name}（查过 {SKILL_SCRIPTS}）")
 
 
 def _passthrough(script: Path, argv: list) -> int:
     if not script.exists():
         _die(f"脚本不存在: {script}")
-    return _run([PY39, script] + argv)
+    env = os.environ.copy()
+    env["MDKIT_HOME"] = str(ROOT)
+    pypath = env.get("PYTHONPATH", "")
+    env["PYTHONPATH"] = str(ROOT) + (os.pathsep + pypath if pypath else "")
+    print("+", PY39, script, *argv, file=sys.stderr)
+    return subprocess.run([str(PY39), str(script)] + [str(a) for a in argv], env=env).returncode
 
 
 def cmd_audit(argv):     return _passthrough(_skill_script("audit_handoff_vs_lib.py"), argv)
@@ -405,7 +413,7 @@ def cmd_numbering(argv): return _passthrough(CHECK / "编号一致性.py", argv)
 def cmd_selftest(argv: list) -> int:
     print(f"== 工具根自检 · v{_version()} ==")
     rc = cmd_path([])
-    for name in ["ocrbox", "ocrpdf", "renderall", "chmap", "pdfsplit"]:
+    for name in ["ocrbox", "ocrpdf", "renderall", "chmap", "pdfsplit", "pdftextlayer"]:
         exe = BIN / name
         print(f"  {name:<10} {'✓ 可执行' if exe.exists() and os.access(exe, os.X_OK) else '✗'}")
     n = cmd_test([])
@@ -416,12 +424,60 @@ def cmd_selftest(argv: list) -> int:
     return n
 
 
+def cmd_doctor(argv: list) -> int:
+    """Show resolved paths and optional runtime capabilities."""
+    info = mdkit_paths.as_dict()
+    print(f"mechanical-kit {_version()}")
+    for key in ("root", "home", "workspace", "knowledge_base", "books", "config"):
+        print(f"  {key:<15} {info[key]}")
+    print(f"  {'python':<15} {sys.executable}")
+    print(f"  {'python3.9':<15} {PY39}  {'✓' if PY39.exists() else '✗'}")
+    print(f"  {'python3.12':<15} {PY312}  {'✓' if PY312.exists() else '✗'}")
+    print(f"  {'node':<15} {shutil.which('node') or '✗'}")
+    chrome = mdkit_paths.find_chrome()
+    print(f"  {'chrome':<15} {chrome or '✗（仅出 PDF / 出图闸需要）'}")
+    for name in ("ocrbox", "ocrpdf", "renderall", "chmap", "pdfsplit", "pdftextlayer"):
+        exe = BIN / name
+        ok = exe.exists() and os.access(exe, os.X_OK)
+        print(f"  {name:<15} {'✓' if ok else '✗（macOS 上可用同名 .swift 重编）'}")
+    return 0
+
+
+def cmd_config(argv: list) -> int:
+    """Inspect or update the user config: `mdkit config [--set key=value ...]`."""
+    keys = {
+        "workspace": "workspace", "kb": "knowledge_base", "knowledge_base": "knowledge_base",
+        "books": "books", "chrome": "chrome", "designer": "designer", "organization": "organization",
+    }
+    if "--set" in argv:
+        i = argv.index("--set")
+        pairs = argv[i + 1:]
+        if not pairs:
+            _die("用法: mdkit config --set workspace=/path kb=/path")
+        cfg = mdkit_paths.load_config()
+        for pair in pairs:
+            if "=" not in pair:
+                _die(f"配置项应为 key=value: {pair}")
+            k, v = pair.split("=", 1)
+            if k == "org":
+                k = "organization"
+            if k not in keys:
+                _die(f"未知配置项 {k}；可用: {', '.join(sorted(keys))}")
+            cfg[keys[k]] = v
+        path = mdkit_paths.save_config(cfg)
+        print(f"已写入 {path}")
+    for k, v in mdkit_paths.as_dict().items():
+        print(f"{k:<15} {v}")
+    return 0
+
+
 CMDS = {
     "list": cmd_list, "lib": cmd_lib, "test": cmd_test,
     "ocr": cmd_ocr, "probe": cmd_probe, "page": cmd_page, "ocrpdf": cmd_ocrpdf,
     "chmap": cmd_chmap, "split": cmd_split, "prepare": cmd_prepare,
     "check": cmd_check, "tables": cmd_tables, "numbers": cmd_numbers,
     "path": cmd_path, "book": cmd_book, "selftest": cmd_selftest,
+    "doctor": cmd_doctor, "config": cmd_config,
     # 验收 / 对账（透传脚本）
     "audit": cmd_audit, "ranges": cmd_ranges, "missing": cmd_missing,
     "state": cmd_state, "paths": cmd_paths, "handscan": cmd_handscan,

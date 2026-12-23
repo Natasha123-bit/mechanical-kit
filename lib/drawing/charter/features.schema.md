@@ -99,3 +99,20 @@ L0~L3 其余二十九条都以「图上已经画出来的图元」为前提：�
   检查器只会说"你画的和你以为的一致"。**这一条的效力上限，取决于写清单的人对画法的理解**。
 - 圆角、倒角、剖面线、尺寸线不在清单要求范围内（它们由 L2-01~L2-09 管）。
 - 文字、标注、表格版面不在清单范围内（L1、L3 管）。
+
+## 齿轮 feature 命名约定（`data-feature`）
+
+齿轮类零件图（`--part gear`）按下面的命名给 feature，规则按名字定位要素：
+
+| 类别 | 命名 | 示例 |
+|---|---|---|
+| 齿部 | `tip` / `root` / `pitch`（端视图加 `.circle`） | `tip.上`、`root.circle` |
+| 轴孔 | `bore.*`（`bore` 也可） | `bore.wall.上`、`bore.mouth.L`、`bore.arc` |
+| 轮毂 | `hub.*` | `hub.od.上.L`、`hub.circle` |
+| 轮缘 | `rim.*` | `rim.in.上.L`、`rim.circle` |
+| 腹板 | `web.*` | `web.L.上`、`web.hole` |
+| 键槽 | `key.*` | `key.slot.L`、`key.slot.bottom` |
+
+- `P-11` 按 `tip/root/pitch` 定位齿部三线；
+- `P-12` 把 `bore`/`hole`/`bore.*`/`hole.*`（含 fixture 旧名 `bore.edge`/`hub.bore`）识别为孔特征；
+- `P-13` 的线性集除 `输入.几何.b`、`结构.hub_l`、`结构.web_t` 外，还收 `键.*.b`（键宽）。

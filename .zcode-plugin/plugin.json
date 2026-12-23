@@ -1,0 +1,10 @@
+{
+  "name": "mechanical-kit",
+  "version": "0.1.0",
+  "description": "Mechanical engineering calculation, lookup, drawing and document skills backed by a portable local toolkit.",
+  "author": {
+    "name": "mechanical-kit contributors"
+  },
+  "license": "MIT",
+  "skills": "./skills"
+}

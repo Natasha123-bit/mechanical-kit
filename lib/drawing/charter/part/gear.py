@@ -74,6 +74,13 @@ def p11(ctx):
     return "通过", "%d 个视图的齿部三线对（齿顶/齿根粗、分度点画）" % ok
 
 
+def _hole_feature(f):
+    """轴孔/腹板孔特征名：兼容 fixture 的 `bore`/`hole` 与 KC-01 的 `bore.*`/`hole.*`。"""
+    f = str(f or "")
+    return (f in ("bore", "hole", "bore.edge", "hub.bore")
+            or f.startswith(("bore.", "hole.", "hub.bore.")))
+
+
 def p12(ctx):
     """剖面线只落在实体里：不进轴孔、不进腹板孔，且在本视图断面轮廓范围内。"""
     hatch = [(float(a["x1"]), float(a["y1"]), float(a["x2"]), float(a["y2"]), a)
@@ -83,8 +90,7 @@ def p12(ctx):
     if not ctx.bounds:
         return "未检查", "没提供 --bounds"
     boxes = ctx.bounds.get("boxes", [])
-    holes = [b for b in boxes if str(b.get("feature") or "") in
-             ("bore", "hole", "bore.edge", "hub.bore")]
+    holes = [b for b in boxes if _hole_feature(b.get("feature"))]
     sec = [b for b in boxes if b.get("role") == "section-outline"]
     if not sec:
         return "未检查", "没有断面轮廓包围盒"
@@ -125,6 +131,13 @@ def p13(ctx):
     want_lin = {k: float(v) for k, v in {
         "b": g.get("b"), "hub_l": st.get("hub_l"), "web_t": st.get("web_t"),
     }.items() if v is not None}
+    # 键槽宽 b 也是图上必标读数（GB/T 1095、表 8/9），纳入线性集与缺失检查。
+    # 顶层标量项（不是字典）跳过，避免把版本号/说明字段误当尺寸。
+    keys = ctx.calc.get("键") or {}
+    if isinstance(keys, dict):
+        for kname, kval in keys.items():
+            if isinstance(kval, dict) and kval.get("b") is not None:
+                want_lin["键.%s.b" % kname] = float(kval["b"])
     if not want_dia and not want_lin:
         return "未检查", "calc 缺直径/线性尺寸字段"
     seen_dia, seen_lin, bad = [], [], []

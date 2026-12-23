@@ -18,7 +18,12 @@ from collections import Counter
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
-BIN = SCRIPTS.parent / "bin"   # Swift 小工具在 mdkit/bin/，不在 book/
+ROOT = SCRIPTS.parent
+import sys
+sys.path.insert(0, str(ROOT))
+import mdkit_paths  # noqa: E402
+
+BIN = ROOT / "bin"   # Swift 小工具在 mdkit/bin/，不在 book/
 
 ERRATA = """
 ## 勘误与说明（本书扫描件实测）
@@ -176,9 +181,9 @@ def main():
     ap.add_argument("--toc", default="",
                     help="目录页码 json；缺省用 books/<slug>/book_toc.json（工具目录不放某本书的数据）")
     ap.add_argument("--workdir", default="",
-                    help="默认 ~/.hermes/lib/mdkit/books/<slug>；换书时只传 --slug 即可")
-    ap.add_argument("--assets", default=os.path.expanduser("知识库根/raw/assets"))
-    ap.add_argument("--sources", default=os.path.expanduser("知识库根/raw/sources"))
+                    help="默认 $MDKIT_BOOKS/<slug>（缺省在套件 home/books 下）；换书时只传 --slug 即可")
+    ap.add_argument("--assets", default=str(mdkit_paths.assets_root()))
+    ap.add_argument("--sources", default=str(mdkit_paths.sources_root()))
     ap.add_argument("--slug", default="",
                     help="书短代号，决定 assets/<slug>/chNN/ 与 sources/<slug>/ 落点")
     ap.add_argument("--book-title", default="", help="章节地图标题里的书名")
@@ -200,7 +205,7 @@ def main():
             ap.error(f"缺目录文件：{cand}（用 --toc 指定）")
         a.toc = str(cand)
     if not a.workdir:
-        a.workdir = os.path.expanduser(f"~/.hermes/lib/mdkit/books/{a.slug}")
+        a.workdir = str(mdkit_paths.books_workdir() / a.slug)
 
     pages = load(a.chmap)
     chapters = build(json.loads(Path(a.toc).read_text()), pages)

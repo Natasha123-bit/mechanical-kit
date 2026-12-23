@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="200" viewBox="0 0 250 200" font-family="STFangsong, FangSong, serif">
+<line x1="16.0" y1="122.0" x2="218.7" y2="122.0" stroke="#000" stroke-width="1.6"/>
+<polygon points="26.0,124.0 20.0,133.0 32.0,133.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="208.7,124.0 202.7,133.0 214.7,133.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="20.0" y1="133.0" x2="32.0" y2="133.0" stroke="#000" stroke-width="1.2"/>
+<line x1="202.7" y1="133.0" x2="214.7" y2="133.0" stroke="#000" stroke-width="1.2"/>
+<text x="13.0" y="130.0" font-size="12" text-anchor="middle" fill="#000">A</text>
+<text x="38.0" y="166.0" font-size="9" text-anchor="start" fill="#000">接联轴器</text>
+<text x="221.7" y="130.0" font-size="12" text-anchor="middle" fill="#000">B</text>
+<line x1="110.35" y1="70" x2="110.35" y2="114.0" stroke="#000" stroke-width="1.2"/><polygon points="110.35,119.00 108.25,114.00 112.45,114.00" fill="#000"/>
+<line x1="124.35" y1="70" x2="124.35" y2="114.0" stroke="#000" stroke-width="1.2"/><polygon points="124.35,119.00 122.25,114.00 126.45,114.00" fill="#000"/>
+<text x="110.35" y="64" font-size="12" text-anchor="middle" fill="#000">F<tspan font-size="8" dy="3">t</tspan></text>
+<text x="124.35" y="64" font-size="12" text-anchor="middle" fill="#000">F<tspan font-size="8" dy="3">r</tspan></text>
+<line x1="26.0" y1="178.0" x2="26.0" y2="140.0" stroke="#000" stroke-width="1.2"/><polygon points="26.00,135.00 28.10,140.00 23.90,140.00" fill="#000"/>
+<line x1="208.7" y1="178.0" x2="208.7" y2="140.0" stroke="#000" stroke-width="1.2"/><polygon points="208.70,135.00 210.80,140.00 206.60,140.00" fill="#000"/>
+<text x="26.0" y="190.0" font-size="12" text-anchor="middle" fill="#000">R<tspan font-size="8" dy="3">A</tspan></text>
+<text x="208.7" y="190.0" font-size="12" text-anchor="middle" fill="#000">R<tspan font-size="8" dy="3">B</tspan></text>
+<line x1="26.0" y1="119.0" x2="26.0" y2="52.0" stroke="#000" stroke-width="0.7"/>
+<line x1="208.7" y1="119.0" x2="208.7" y2="52.0" stroke="#000" stroke-width="0.7"/>
+<line x1="26.0" y1="48.0" x2="204.7" y2="48.0" stroke="#000" stroke-width="0.8"/><polygon points="208.70,48.00 204.70,49.68 204.70,46.32" fill="#000"/>
+<line x1="208.7" y1="48.0" x2="30.0" y2="48.0" stroke="#000" stroke-width="0.8"/><polygon points="26.00,48.00 30.00,46.32 30.00,49.68" fill="#000"/>
+<text x="150.236" y="44.0" font-size="11" text-anchor="middle" fill="#000">L=126</text>
+<line x1="26.0" y1="42.0" x2="26.0" y2="30.0" stroke="#000" stroke-width="0.7"/>
+<line x1="117.35" y1="70" x2="117.35" y2="30.0" stroke="#000" stroke-width="0.7"/>
+<line x1="26.0" y1="26.0" x2="113.35" y2="26.0" stroke="#000" stroke-width="0.8"/><polygon points="117.35,26.00 113.35,27.68 113.35,24.32" fill="#000"/>
+<line x1="117.35" y1="26.0" x2="30.0" y2="26.0" stroke="#000" stroke-width="0.8"/><polygon points="26.00,26.00 30.00,24.32 30.00,27.68" fill="#000"/>
+<text x="64.36699999999999" y="22.0" font-size="11" text-anchor="middle" fill="#000">a=63</text>
+</svg>

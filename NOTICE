@@ -8,8 +8,8 @@
 
 | 部分 | 许可 |
 |---|---|
-| 代码：`mdkit.py`、`bin/`、`check/`、`draw/`、`templates/`、`scripts/`、`lib/**/*.py`、`install.sh`、`sync-skills.sh` | MIT（见 [LICENSE](LICENSE)） |
-| 数据与整理成果：`lib/handbook/` 表值字典、`lib/handbook/_data/` 索引、`lib/drawing/tables/`、`skills/**/references/**`、`books/**` 报告 | CC BY-NC 4.0（见 [LICENSE-DATA](LICENSE-DATA)） |
+| 代码：`mdkit`、`mdkit.py`、`mdkit_paths.py`、`bin/`、`check/`、`draw/`、`templates/`、`scripts/`、`lib/**/*.py`、`install.sh` | MIT（见 [LICENSE](LICENSE)） |
+| 数据与整理成果：`lib/handbook/` 表值字典、`lib/handbook/_data/` 索引、`lib/drawing/tables/`、`skills/**/references/**`、开发主干中的 `books/**` 报告 | CC BY-NC 4.0（见 [LICENSE-DATA](LICENSE-DATA)） |
 
 ## 2. 数值的来源
 

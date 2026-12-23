@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<title>输出轴零件图 KC-02 / A3 / 1:1</title>
+<style>.thick{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;}.thin{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;}.center{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:8 2 1 2;}.hidden{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:4 1.5;}.wavy{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:6 2;}.phase{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;}.thick-hidden{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;stroke-dasharray:4 1.5;}.thick-center{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;stroke-dasharray:18 3 1 3;}.double-dash{stroke:#000;stroke-width:0.25;fill:none;stroke-linecap:round;stroke-dasharray:18 5 1 5 1 5;}@font-face{font-family:'GBFang';src:url('fonts/STFANGSO.ttf') format('truetype');}.dimline{stroke:#000;stroke-width:0.2;fill:none;stroke-linecap:round}.hatch{stroke:#000;stroke-width:0.18;fill:none;stroke-linecap:butt}.ra{stroke:#000;stroke-width:0.2;fill:none;stroke-linecap:round}.txt{fill:#000;font-family:'FangSong','STFangsong','GBFang','华文仿宋',serif;}polygon.solid{fill:#000}</style>
+<rect x="5" y="5" width="410" height="287" class="thin" fill="none" data-role="sheet" data-name="幅面线" id="sheet001"/>
+<rect x="25" y="10" width="385" height="277" class="thick" fill="none" data-role="sheet" data-name="内图框" id="sheet002"/>
+<rect x="258" y="247" width="152" height="40" class="thick" fill="none" data-role="title-grid" data-name="标题栏" id="title-grid003"/>
+<line x1="258" y1="277" x2="410" y2="277" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid004"/>
+<line x1="258" y1="267.5" x2="410" y2="267.5" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid005"/>
+<line x1="314" y1="257.5" x2="410" y2="257.5" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid006"/>
+<line x1="272" y1="287" x2="272" y2="267.5" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid007"/>
+<line x1="296" y1="287" x2="296" y2="267.5" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid008"/>
+<line x1="326" y1="287" x2="326" y2="267.5" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid009"/>
+<line x1="346" y1="277" x2="346" y2="267.5" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid010"/>
+<line x1="368" y1="277" x2="368" y2="267.5" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid011"/>
+<line x1="314" y1="267.5" x2="314" y2="247" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid012"/>
+<line x1="336" y1="267.5" x2="336" y2="247" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid013"/>
+<line x1="368" y1="267.5" x2="368" y2="247" class="thin" data-role="title-grid" data-name="标题栏" id="title-grid014"/>
+<text x="286" y="258.45" font-size="5" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid015">输出轴</text>
+<text x="325" y="252.778" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid016">材料</text>
+<text x="352" y="252.826" font-size="2.4" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid017">45</text>
+<text x="325" y="263.028" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid018">比例</text>
+<text x="352" y="263.172" font-size="2.8" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid019">1:1</text>
+<text x="389" y="252.778" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid020">图号</text>
+<text x="389" y="263.316" font-size="3.4" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid021">KC-02</text>
+<text x="265" y="272.778" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid022">制图</text>
+<text x="284" y="272.85" font-size="2.5" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid023">示例</text>
+<text x="311" y="272.802" font-size="2.3" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid024">2026.12.23</text>
+<text x="336" y="272.778" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid025">数量</text>
+<text x="357" y="272.874" font-size="2.6" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid026">1</text>
+<text x="389" y="272.778" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid027">共 1 页  第 1 页</text>
+<text x="265" y="282.528" font-size="2.2" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid028">审核</text>
+<text x="368" y="282.72" font-size="3" text-anchor="middle" class="txt" data-role="title-grid" data-name="标题栏" data-view="title" id="title-grid029">示例单位</text>
+<text x="29" y="151" font-size="3.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text030">技术要求</text>
+<text x="29" y="157.5" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text031">1. 45 钢调质，硬度 217~255 HBW。</text>
+<text x="29" y="162.4" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text032">2. 未注线性、角度尺寸公差按 GB/T 1804—m；未注几何公差按 GB/T 1184—K。</text>
+<text x="29" y="167.3" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text033">3. 未注圆角 R2、未注倒角 C2；轴肩过渡圆角一律 R1（≤ 6209 的 ras max=1.0），φ56 定位轴肩 R0.5。</text>
+<text x="29" y="172.2" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text034">4. 两键槽在同一母线上；槽根圆角 R0.25~0.40。</text>
+<text x="29" y="177.1" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text035">5. 键槽工作侧面 Ra1.6，槽底 Ra6.3。</text>
+<text x="29" y="182" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text036">6. φ50r6、φ40k6 及轴承颈 b、d 的表面 Ra1.6；定位端面 Ra3.2。</text>
+<text x="29" y="186.9" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text037">7. φ56 定位端面的端面圆跳动 0.02；φ40k6 面的径向圆跳动 0.02（基准 A—B）。</text>
+<text x="29" y="191.8" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text038">8. 密封带 a 不许有螺旋加工纹；分区表以外的未注轴径按 h11；锐边去毛刺。</text>
+<text x="29" y="196.7" font-size="2.6" text-anchor="start" class="txt" data-role="text" data-view="tech" id="text039">9. 轴端攻 M8-6H 螺孔（深 16），配 GB/T 891 轴端挡圈压紧联轴器轮毂。</text>
+<text x="334" y="126.8" font-size="2.8" text-anchor="start" class="txt" data-role="text" data-name="分区表标题" data-view="tech" id="text040">φ45 轴段局部要求</text>
+<rect x="334" y="132" width="54" height="27" class="thin" fill="none" data-role="table-grid" data-name="分区表" data-view="tech" id="table-grid041"/>
+<line x1="334" y1="137.4" x2="388" y2="137.4" class="thin" data-role="table-grid" data-name="分区表" data-view="tech" id="table-grid042"/>
+<line x1="334" y1="142.8" x2="388" y2="142.8" class="thin" data-role="table-grid" data-name="分区表" data-view="tech" id="table-grid043"/>
+<line x1="334" y1="148.2" x2="388" y2="148.2" class="thin" data-role="table-grid" data-name="分区表" data-view="tech" id="table-grid044"/>
+<line x1="334" y1="153.6" x2="388" y2="153.6" class="thin" data-role="table-grid" data-name="分区表" data-view="tech" id="table-grid045"/>
+<line x1="343" y1="159" x2="343" y2="132" class="thin" data-role="table-grid" data-name="分区表" data-view="tech" id="table-grid046"/>
+<line x1="367" y1="159" x2="367" y2="132" class="thin" data-role="table-grid" data-name="分区表" data-view="tech" id="table-grid047"/>
+<line x1="378" y1="159" x2="378" y2="132" class="thin" data-role="table-grid" data-name="分区表" data-view="tech" id="table-grid048"/>
+<text x="338.5" y="135.42" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text049">区段</text>
+<text x="355" y="135.42" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text050">轴向范围</text>
+<text x="372.5" y="135.42" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text051">公差</text>
+<text x="383" y="135.42" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text052">Ra</text>
+<text x="338.5" y="140.82" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text053">a</text>
+<text x="355" y="140.82" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text054">100~154</text>
+<text x="372.5" y="140.82" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text055">h11</text>
+<text x="383" y="140.82" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text056">1.6</text>
+<text x="338.5" y="146.22" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text057">b</text>
+<text x="355" y="146.22" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text058">154~173</text>
+<text x="372.5" y="146.22" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text059">k6</text>
+<text x="383" y="146.22" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text060">0.8</text>
+<text x="338.5" y="151.62" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text061">c</text>
+<text x="355" y="151.62" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text062">173~190.5</text>
+<text x="372.5" y="151.62" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text063">h11</text>
+<text x="383" y="151.62" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text064">3.2</text>
+<text x="338.5" y="157.02" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text065">d</text>
+<text x="355" y="157.02" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text066">280~299</text>
+<text x="372.5" y="157.02" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text067">k6</text>
+<text x="383" y="157.02" font-size="2.4" text-anchor="middle" class="txt" data-role="text" data-name="分区表" data-view="tech" id="text068">0.8</text>
+<text x="334" y="163.2" font-size="2.2" text-anchor="start" class="txt" data-role="text" data-name="分区表注1" data-view="tech" id="text069">轴向范围均自左端面起算（mm）</text>
+<text x="334" y="167.2" font-size="2.2" text-anchor="start" class="txt" data-role="text" data-name="分区表注2" data-view="tech" id="text070">b、d 为基准 A、B 的轴承颈；a 为毡圈密封带；c 为套筒位。</text>
+<line x1="176" y1="260.3" x2="190" y2="262.1" class="thin" data-role="projection-symbol" data-name="第一角" data-view="proj" id="projection-symbol071"/>
+<line x1="190" y1="262.1" x2="190" y2="253.3" class="thin" data-role="projection-symbol" data-name="第一角" data-view="proj" id="projection-symbol072"/>
+<line x1="190" y1="253.3" x2="176" y2="255.1" class="thin" data-role="projection-symbol" data-name="第一角" data-view="proj" id="projection-symbol073"/>
+<line x1="176" y1="255.1" x2="176" y2="260.3" class="thin" data-role="projection-symbol" data-name="第一角" data-view="proj" id="projection-symbol074"/>
+<circle cx="200" cy="257.7" r="4.4" class="thin" fill="none" data-role="projection-symbol" data-name="第一角" data-view="proj" id="projection-symbol075"/>
+<circle cx="200" cy="257.7" r="2.2" class="thin" fill="none" data-role="projection-symbol" data-name="第一角" data-view="proj" id="projection-symbol076"/>
+<line x1="194" y1="257.7" x2="206" y2="257.7" class="center" data-role="projection-symbol" data-name="第一角" data-view="proj" id="projection-symbol077"/>
+<line x1="200" y1="263.7" x2="200" y2="251.7" class="center" data-role="projection-symbol" data-name="第一角" data-view="proj" id="projection-symbol078"/>
+<text x="187" y="269" font-size="2.2" text-anchor="middle" class="txt" data-role="text" data-name="第一角" data-view="proj" id="text079">第一角投影</text>
+<line x1="56.5" y1="69" x2="154" y2="69" class="thick" data-role="outline" data-name="主视图" data-feature="seg1.od.up" data-view="main" id="outline080"/>
+<line x1="56.5" y1="109" x2="154" y2="109" class="thick" data-role="outline" data-name="主视图" data-feature="seg1.od.dn" data-view="main" id="outline081"/>
+<line x1="155" y1="66.5" x2="244.5" y2="66.5" class="thick" data-role="outline" data-name="主视图" data-feature="seg2.od.up" data-view="main" id="outline082"/>
+<line x1="155" y1="111.5" x2="244.5" y2="111.5" class="thick" data-role="outline" data-name="主视图" data-feature="seg2.od.dn" data-view="main" id="outline083"/>
+<line x1="245.5" y1="64" x2="317" y2="64" class="thick" data-role="outline" data-name="主视图" data-feature="seg3.od.up" data-view="main" id="outline084"/>
+<line x1="245.5" y1="114" x2="317" y2="114" class="thick" data-role="outline" data-name="主视图" data-feature="seg3.od.dn" data-view="main" id="outline085"/>
+<line x1="317.5" y1="61" x2="335" y2="61" class="thick" data-role="outline" data-name="主视图" data-feature="seg4.od.up" data-view="main" id="outline086"/>
+<line x1="317.5" y1="117" x2="335" y2="117" class="thick" data-role="outline" data-name="主视图" data-feature="seg4.od.dn" data-view="main" id="outline087"/>
+<line x1="336" y1="66.5" x2="354" y2="66.5" class="thick" data-role="outline" data-name="主视图" data-feature="seg5.od.up" data-view="main" id="outline088"/>
+<line x1="336" y1="111.5" x2="354" y2="111.5" class="thick" data-role="outline" data-name="主视图" data-feature="seg5.od.dn" data-view="main" id="outline089"/>
+<line x1="355" y1="68" x2="358.5" y2="68" class="thick" data-role="outline" data-name="主视图" data-feature="seg6.od.up" data-view="main" id="outline090"/>
+<line x1="355" y1="110" x2="358.5" y2="110" class="thick" data-role="outline" data-name="主视图" data-feature="seg6.od.dn" data-view="main" id="outline091"/>
+<line x1="155" y1="111.5" x2="155" y2="110" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder1.dn" data-view="main" id="outline092"/>
+<line x1="155" y1="110" x2="155" y2="68" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder1.mid" data-view="main" id="outline093"/>
+<line x1="155" y1="68" x2="155" y2="66.5" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder1.up" data-view="main" id="outline094"/>
+<line x1="245.5" y1="114" x2="245.5" y2="112.5" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder2.dn" data-view="main" id="outline095"/>
+<line x1="245.5" y1="112.5" x2="245.5" y2="65.5" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder2.mid" data-view="main" id="outline096"/>
+<line x1="245.5" y1="65.5" x2="245.5" y2="64" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder2.up" data-view="main" id="outline097"/>
+<line x1="317.5" y1="117" x2="317.5" y2="114.5" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder3.dn" data-view="main" id="outline098"/>
+<line x1="317.5" y1="114.5" x2="317.5" y2="63.5" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder3.mid" data-view="main" id="outline099"/>
+<line x1="317.5" y1="63.5" x2="317.5" y2="61" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder3.up" data-view="main" id="outline100"/>
+<line x1="335" y1="117" x2="335" y2="112.5" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder4.dn" data-view="main" id="outline101"/>
+<line x1="335" y1="112.5" x2="335" y2="65.5" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder4.mid" data-view="main" id="outline102"/>
+<line x1="335" y1="65.5" x2="335" y2="61" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder4.up" data-view="main" id="outline103"/>
+<line x1="354" y1="111.5" x2="354" y2="111" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder5.dn" data-view="main" id="outline104"/>
+<line x1="354" y1="111" x2="354" y2="67" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder5.mid" data-view="main" id="outline105"/>
+<line x1="354" y1="67" x2="354" y2="66.5" class="thick" data-role="outline" data-name="主视图" data-feature="shoulder5.up" data-view="main" id="outline106"/>
+<line x1="55" y1="107.5" x2="55" y2="70.5" class="thick" data-role="outline" data-name="主视图" data-feature="endface" data-view="main" id="outline107"/>
+<line x1="360" y1="108.5" x2="360" y2="69.5" class="thick" data-role="outline" data-name="主视图" data-feature="endface" data-view="main" id="outline108"/>
+<line x1="55" y1="70.5" x2="56.5" y2="69" class="thick" data-role="outline" data-name="主视图" data-feature="chamfer" data-view="main" id="outline109"/>
+<line x1="55" y1="107.5" x2="56.5" y2="109" class="thick" data-role="outline" data-name="主视图" data-feature="chamfer" data-view="main" id="outline110"/>
+<line x1="360" y1="69.5" x2="358.5" y2="68" class="thick" data-role="outline" data-name="主视图" data-feature="chamfer" data-view="main" id="outline111"/>
+<line x1="360" y1="108.5" x2="358.5" y2="110" class="thick" data-role="outline" data-name="主视图" data-feature="chamfer" data-view="main" id="outline112"/>
+<line x1="56.5" y1="109" x2="56.5" y2="69" class="thick" data-role="outline" data-name="主视图" data-feature="chamfer-edge" data-view="main" id="outline113"/>
+<line x1="358.5" y1="110" x2="358.5" y2="68" class="thick" data-role="outline" data-name="主视图" data-feature="chamfer-edge" data-view="main" id="outline114"/>
+<path d="M 154 69 A 1 1 0 0 0 155 68" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet1" data-view="main" id="outline115"/>
+<path d="M 154 109 A 1 1 0 0 1 155 110" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet1" data-view="main" id="outline116"/>
+<path d="M 244.5 66.5 A 1 1 0 0 0 245.5 65.5" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet2" data-view="main" id="outline117"/>
+<path d="M 244.5 111.5 A 1 1 0 0 1 245.5 112.5" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet2" data-view="main" id="outline118"/>
+<path d="M 317 64 A 0.5 0.5 0 0 0 317.5 63.5" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet3" data-view="main" id="outline119"/>
+<path d="M 317 114 A 0.5 0.5 0 0 1 317.5 114.5" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet3" data-view="main" id="outline120"/>
+<path d="M 336 66.5 A 1 1 0 0 1 335 65.5" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet4" data-view="main" id="outline121"/>
+<path d="M 336 111.5 A 1 1 0 0 0 335 112.5" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet4" data-view="main" id="outline122"/>
+<path d="M 355 68 A 1 1 0 0 1 354 67" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet5" data-view="main" id="outline123"/>
+<path d="M 355 110 A 1 1 0 0 0 354 111" class="thick" fill="none" data-role="outline" data-name="主视图" data-feature="fillet5" data-view="main" id="outline124"/>
+<line x1="50" y1="89" x2="365" y2="89" class="center" data-role="centerline" data-name="主视图" data-feature="axis" data-view="main" id="centerline125"/>
+<line x1="71" y1="83" x2="139" y2="83" class="thick" data-role="key-outline" data-name="键槽Ⅰ" data-feature="key.Ⅰ.up" data-view="main" id="key-outline126"/>
+<line x1="71" y1="95" x2="139" y2="95" class="thick" data-role="key-outline" data-name="键槽Ⅰ" data-feature="key.Ⅰ.dn" data-view="main" id="key-outline127"/>
+<path d="M 71 83 A 6.0001 6.0001 0 1 0 71 95" class="thick" fill="none" data-role="key-outline" data-name="键槽Ⅰ" data-feature="key.Ⅰ.endL" data-view="main" id="key-outline128"/>
+<path d="M 139 95 A 6.0001 6.0001 0 1 0 139 83" class="thick" fill="none" data-role="key-outline" data-name="键槽Ⅰ" data-feature="key.Ⅰ.endR" data-view="main" id="key-outline129"/>
+<line x1="257" y1="82" x2="306" y2="82" class="thick" data-role="key-outline" data-name="键槽Ⅲ" data-feature="key.Ⅲ.up" data-view="main" id="key-outline130"/>
+<line x1="257" y1="96" x2="306" y2="96" class="thick" data-role="key-outline" data-name="键槽Ⅲ" data-feature="key.Ⅲ.dn" data-view="main" id="key-outline131"/>
+<path d="M 257 82 A 7.0001 7.0001 0 1 0 257 96" class="thick" fill="none" data-role="key-outline" data-name="键槽Ⅲ" data-feature="key.Ⅲ.endL" data-view="main" id="key-outline132"/>
+<path d="M 306 96 A 7.0001 7.0001 0 1 0 306 82" class="thick" fill="none" data-role="key-outline" data-name="键槽Ⅲ" data-feature="key.Ⅲ.endR" data-view="main" id="key-outline133"/>
+<path d="M 224.07878 181 A 20 20 0 0 0 185 187" class="thick" fill="none" data-role="section-outline" data-name="A" data-feature="sec.circle.u" data-view="A" id="section-outline134"/>
+<path d="M 185 187 A 20 20 0 0 0 224.07878 193" class="thick" fill="none" data-role="section-outline" data-name="A" data-feature="sec.circle.l" data-view="A" id="section-outline135"/>
+<line x1="224.079" y1="181" x2="220.3" y2="181" class="thick" data-role="section-outline" data-name="A" data-feature="sec.wall" data-view="A" id="section-outline136"/>
+<line x1="224.079" y1="193" x2="220.3" y2="193" class="thick" data-role="section-outline" data-name="A" data-feature="sec.wall" data-view="A" id="section-outline137"/>
+<line x1="220" y1="192.7" x2="220" y2="181.3" class="thick" data-role="section-outline" data-name="A" data-feature="sec.bottom" data-view="A" id="section-outline138"/>
+<path d="M 220.3 181 A 0.3 0.3 0 0 0 220 181.3" class="thick" fill="none" data-role="section-outline" data-name="A" data-feature="sec.root" data-view="A" id="section-outline139"/>
+<path d="M 220.3 193 A 0.3 0.3 0 0 1 220 192.7" class="thick" fill="none" data-role="section-outline" data-name="A" data-feature="sec.root" data-view="A" id="section-outline140"/>
+<line x1="181" y1="187" x2="227" y2="187" class="center" data-role="centerline" data-name="A" data-feature="cl.h" data-view="A" id="centerline141"/>
+<line x1="205" y1="211" x2="205" y2="163" class="center" data-role="centerline" data-name="A" data-feature="cl.v" data-view="A" id="centerline142"/>
+<line x1="199.214" y1="206.145" x2="185.855" y2="192.786" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch143"/>
+<line x1="204.3" y1="206.988" x2="185.012" y2="187.7" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch144"/>
+<line x1="208.283" y1="206.729" x2="185.271" y2="183.717" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch145"/>
+<line x1="211.657" y1="205.86" x2="186.14" y2="180.343" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch146"/>
+<line x1="214.59" y1="204.551" x2="187.449" y2="177.41" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch147"/>
+<line x1="217.161" y1="202.878" x2="189.122" y2="174.839" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch148"/>
+<line x1="219.402" y1="200.877" x2="191.123" y2="172.598" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch149"/>
+<line x1="221.324" y1="198.556" x2="193.444" y2="170.676" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch150"/>
+<line x1="222.911" y1="195.9" x2="220.01" y2="193" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch151"/>
+<line x1="220" y1="192.99" x2="196.1" y2="169.089" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch152"/>
+<line x1="220" y1="188.747" x2="199.133" y2="167.88" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch153"/>
+<line x1="220" y1="184.504" x2="202.636" y2="167.14" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch154"/>
+<line x1="220.738" y1="181" x2="206.822" y2="167.083" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch155"/>
+<line x1="223.58" y1="179.599" x2="212.401" y2="168.42" class="hatch" data-role="hatch" data-name="A" data-view="A" id="hatch156"/>
+<text x="205" y="161" font-size="5" text-anchor="middle" class="txt" data-role="view-label" data-name="A" data-view="A" id="view-label157">A—A</text>
+<line x1="224.079" y1="181" x2="235.5" y2="181" class="thin" data-role="extension" data-name="键槽Ⅰ" data-view="A" id="extension158"/>
+<line x1="224.079" y1="193" x2="235.5" y2="193" class="thin" data-role="extension" data-name="键槽Ⅰ" data-view="A" id="extension159"/>
+<line x1="233.5" y1="193" x2="233.5" y2="181" class="dimline" data-role="dimension" data-name="键槽Ⅰ" data-feature="key.Ⅰ.b" data-view="A" id="dimension160"/>
+<polygon points="233.5,193 233.084,190.4 233.916,190.4" class="thin solid" fill="#000" data-role="arrow" data-name="键槽Ⅰ" data-view="A" id="arrow161"/>
+<polygon points="233.5,181 233.916,183.6 233.084,183.6" class="thin solid" fill="#000" data-role="arrow" data-name="键槽Ⅰ" data-view="A" id="arrow162"/>
+<text x="232.3" y="187" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 232.3 187)" data-role="dimension" data-name="键槽Ⅰ" data-view="A" id="dimension163">12 N9</text>
+<line x1="185" y1="187" x2="185" y2="221" class="thin" data-role="extension" data-name="键槽Ⅰ" data-view="A" id="extension164"/>
+<line x1="220" y1="193" x2="220" y2="221" class="thin" data-role="extension" data-name="键槽Ⅰ" data-view="A" id="extension165"/>
+<line x1="185" y1="219" x2="220" y2="219" class="dimline" data-role="dimension" data-name="键槽Ⅰ" data-feature="key.Ⅰ.depth" data-view="A" id="dimension166"/>
+<polygon points="185,219 187.6,218.584 187.6,219.416" class="thin solid" fill="#000" data-role="arrow" data-name="键槽Ⅰ" data-view="A" id="arrow167"/>
+<polygon points="220,219 217.4,219.416 217.4,218.584" class="thin solid" fill="#000" data-role="arrow" data-name="键槽Ⅰ" data-view="A" id="arrow168"/>
+<text x="202.5" y="217" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="键槽Ⅰ" data-view="A" id="dimension169">35</text>
+<text x="204.825" y="215.7" font-size="2.2" text-anchor="start" class="txt" data-role="dimension" data-name="upper deviation" data-view="A" id="dimension170">0</text>
+<text x="204.825" y="218.1" font-size="2.2" text-anchor="start" class="txt" data-role="dimension" data-name="lower deviation" data-view="A" id="dimension171">−0.2</text>
+<path d="M 324 180 A 25 25 0 0 0 275 187" class="thick" fill="none" data-role="section-outline" data-name="B" data-feature="sec.circle.u" data-view="B" id="section-outline172"/>
+<path d="M 275 187 A 25 25 0 0 0 324 194" class="thick" fill="none" data-role="section-outline" data-name="B" data-feature="sec.circle.l" data-view="B" id="section-outline173"/>
+<line x1="324" y1="180" x2="319.8" y2="180" class="thick" data-role="section-outline" data-name="B" data-feature="sec.wall" data-view="B" id="section-outline174"/>
+<line x1="324" y1="194" x2="319.8" y2="194" class="thick" data-role="section-outline" data-name="B" data-feature="sec.wall" data-view="B" id="section-outline175"/>
+<line x1="319.5" y1="193.7" x2="319.5" y2="180.3" class="thick" data-role="section-outline" data-name="B" data-feature="sec.bottom" data-view="B" id="section-outline176"/>
+<path d="M 319.8 180 A 0.3 0.3 0 0 0 319.5 180.3" class="thick" fill="none" data-role="section-outline" data-name="B" data-feature="sec.root" data-view="B" id="section-outline177"/>
+<path d="M 319.8 194 A 0.3 0.3 0 0 1 319.5 193.7" class="thick" fill="none" data-role="section-outline" data-name="B" data-feature="sec.root" data-view="B" id="section-outline178"/>
+<line x1="271" y1="187" x2="327" y2="187" class="center" data-role="centerline" data-name="B" data-feature="cl.h" data-view="B" id="centerline179"/>
+<line x1="300" y1="216" x2="300" y2="158" class="center" data-role="centerline" data-name="B" data-feature="cl.v" data-view="B" id="centerline180"/>
+<line x1="284.672" y1="206.749" x2="280.251" y2="202.328" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch181"/>
+<line x1="293.231" y1="211.066" x2="275.934" y2="193.769" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch182"/>
+<line x1="298.353" y1="211.946" x2="275.054" y2="188.647" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch183"/>
+<line x1="302.522" y1="211.872" x2="275.128" y2="184.478" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch184"/>
+<line x1="306.13" y1="211.237" x2="275.763" y2="180.87" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch185"/>
+<line x1="309.329" y1="210.194" x2="276.806" y2="177.671" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch186"/>
+<line x1="312.199" y1="208.821" x2="278.179" y2="174.801" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch187"/>
+<line x1="314.782" y1="207.162" x2="279.838" y2="172.218" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch188"/>
+<line x1="317.1" y1="205.237" x2="281.763" y2="169.9" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch189"/>
+<line x1="319.162" y1="203.056" x2="283.944" y2="167.838" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch190"/>
+<line x1="320.966" y1="200.617" x2="286.383" y2="166.034" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch191"/>
+<line x1="322.496" y1="197.905" x2="289.095" y2="164.504" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch192"/>
+<line x1="323.723" y1="194.889" x2="322.834" y2="194" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch193"/>
+<line x1="319.5" y1="190.666" x2="292.111" y2="163.277" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch194"/>
+<line x1="319.5" y1="186.424" x2="295.487" y2="162.411" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch195"/>
+<line x1="319.5" y1="182.181" x2="299.328" y2="162.009" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch196"/>
+<line x1="321.562" y1="180" x2="303.862" y2="162.3" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch197"/>
+<line x1="322.995" y1="177.191" x2="309.809" y2="164.005" class="hatch" data-role="hatch" data-name="B" data-view="B" id="hatch198"/>
+<text x="300" y="156" font-size="5" text-anchor="middle" class="txt" data-role="view-label" data-name="B" data-view="B" id="view-label199">B—B</text>
+<line x1="324" y1="180" x2="335.5" y2="180" class="thin" data-role="extension" data-name="键槽Ⅲ" data-view="B" id="extension200"/>
+<line x1="324" y1="194" x2="335.5" y2="194" class="thin" data-role="extension" data-name="键槽Ⅲ" data-view="B" id="extension201"/>
+<line x1="333.5" y1="194" x2="333.5" y2="180" class="dimline" data-role="dimension" data-name="键槽Ⅲ" data-feature="key.Ⅲ.b" data-view="B" id="dimension202"/>
+<polygon points="333.5,194 333.084,191.4 333.916,191.4" class="thin solid" fill="#000" data-role="arrow" data-name="键槽Ⅲ" data-view="B" id="arrow203"/>
+<polygon points="333.5,180 333.916,182.6 333.084,182.6" class="thin solid" fill="#000" data-role="arrow" data-name="键槽Ⅲ" data-view="B" id="arrow204"/>
+<text x="332.3" y="187" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 332.3 187)" data-role="dimension" data-name="键槽Ⅲ" data-view="B" id="dimension205">14 N9</text>
+<line x1="275" y1="187" x2="275" y2="226" class="thin" data-role="extension" data-name="键槽Ⅲ" data-view="B" id="extension206"/>
+<line x1="319.5" y1="194" x2="319.5" y2="226" class="thin" data-role="extension" data-name="键槽Ⅲ" data-view="B" id="extension207"/>
+<line x1="275" y1="224" x2="319.5" y2="224" class="dimline" data-role="dimension" data-name="键槽Ⅲ" data-feature="key.Ⅲ.depth" data-view="B" id="dimension208"/>
+<polygon points="275,224 277.6,223.584 277.6,224.416" class="thin solid" fill="#000" data-role="arrow" data-name="键槽Ⅲ" data-view="B" id="arrow209"/>
+<polygon points="319.5,224 316.9,224.416 316.9,223.584" class="thin solid" fill="#000" data-role="arrow" data-name="键槽Ⅲ" data-view="B" id="arrow210"/>
+<text x="297.25" y="222" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="键槽Ⅲ" data-view="B" id="dimension211">44.5</text>
+<text x="301.5" y="220.7" font-size="2.2" text-anchor="start" class="txt" data-role="dimension" data-name="upper deviation" data-view="B" id="dimension212">0</text>
+<text x="301.5" y="223.1" font-size="2.2" text-anchor="start" class="txt" data-role="dimension" data-name="lower deviation" data-view="B" id="dimension213">−0.2</text>
+<line x1="97" y1="70" x2="97" y2="66" class="thick" data-role="cutting-plane" data-name="A" data-view="main" id="cutting-plane214"/>
+<line x1="97" y1="68" x2="104" y2="68" class="thin" data-role="cutting-plane" data-name="A" data-view="main" id="cutting-plane215"/>
+<polygon points="104.8,68 102.6,68.352 102.6,67.648" class="thin solid" fill="#000" data-role="arrow" data-name="A" data-view="main" id="arrow216"/>
+<text x="94.6" y="65.1" font-size="3.5" text-anchor="middle" class="txt" data-role="cutting-plane" data-name="A" data-view="main" id="cutting-plane217">A</text>
+<line x1="97" y1="108" x2="97" y2="112" class="thick" data-role="cutting-plane" data-name="A" data-view="main" id="cutting-plane218"/>
+<line x1="97" y1="110" x2="104" y2="110" class="thin" data-role="cutting-plane" data-name="A" data-view="main" id="cutting-plane219"/>
+<polygon points="104.8,110 102.6,110.352 102.6,109.648" class="thin solid" fill="#000" data-role="arrow" data-name="A" data-view="main" id="arrow220"/>
+<text x="94.6" y="116.4" font-size="3.5" text-anchor="middle" class="txt" data-role="cutting-plane" data-name="A" data-view="main" id="cutting-plane221">A</text>
+<line x1="265.5" y1="65" x2="265.5" y2="61" class="thick" data-role="cutting-plane" data-name="B" data-view="main" id="cutting-plane222"/>
+<line x1="265.5" y1="63" x2="272.5" y2="63" class="thin" data-role="cutting-plane" data-name="B" data-view="main" id="cutting-plane223"/>
+<polygon points="273.3,63 271.1,63.352 271.1,62.648" class="thin solid" fill="#000" data-role="arrow" data-name="B" data-view="main" id="arrow224"/>
+<text x="263.1" y="60.1" font-size="3.5" text-anchor="middle" class="txt" data-role="cutting-plane" data-name="B" data-view="main" id="cutting-plane225">B</text>
+<line x1="265.5" y1="113" x2="265.5" y2="117" class="thick" data-role="cutting-plane" data-name="B" data-view="main" id="cutting-plane226"/>
+<line x1="265.5" y1="115" x2="272.5" y2="115" class="thin" data-role="cutting-plane" data-name="B" data-view="main" id="cutting-plane227"/>
+<polygon points="273.3,115 271.1,115.352 271.1,114.648" class="thin solid" fill="#000" data-role="arrow" data-name="B" data-view="main" id="arrow228"/>
+<text x="263.1" y="121.4" font-size="3.5" text-anchor="middle" class="txt" data-role="cutting-plane" data-name="B" data-view="main" id="cutting-plane229">B</text>
+<line x1="55" y1="69.9" x2="55" y2="27" class="thin" data-role="extension" data-name="总长" data-view="main" id="extension230"/>
+<line x1="360" y1="68.9" x2="360" y2="27" class="thin" data-role="extension" data-name="总长" data-view="main" id="extension231"/>
+<line x1="55" y1="29" x2="360" y2="29" class="dimline" data-role="dimension" data-name="总长" data-view="main" id="dimension232"/>
+<polygon points="55,29 57.6,28.584 57.6,29.416" class="thin solid" fill="#000" data-role="arrow" data-name="总长" data-view="main" id="arrow233"/>
+<polygon points="360,29 357.4,29.416 357.4,28.584" class="thin solid" fill="#000" data-role="arrow" data-name="总长" data-view="main" id="arrow234"/>
+<text x="207.5" y="27.9" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="总长" data-view="main" id="dimension235">305</text>
+<line x1="55" y1="69.9" x2="55" y2="37" class="thin" data-role="extension" data-name="段长Ⅰ" data-view="main" id="extension236"/>
+<line x1="155" y1="65.9" x2="155" y2="37" class="thin" data-role="extension" data-name="段长Ⅰ" data-view="main" id="extension237"/>
+<line x1="55" y1="39" x2="155" y2="39" class="dimline" data-role="dimension" data-name="段长Ⅰ" data-view="main" id="dimension238"/>
+<polygon points="55,39 57.6,38.584 57.6,39.416" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅰ" data-view="main" id="arrow239"/>
+<polygon points="155,39 152.4,39.416 152.4,38.584" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅰ" data-view="main" id="arrow240"/>
+<text x="105" y="37.9" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="段长Ⅰ" data-view="main" id="dimension241">100</text>
+<line x1="245.5" y1="63.4" x2="245.5" y2="37" class="thin" data-role="extension" data-name="段长Ⅱ" data-view="main" id="extension242"/>
+<line x1="155" y1="39" x2="245.5" y2="39" class="dimline" data-role="dimension" data-name="段长Ⅱ" data-view="main" id="dimension243"/>
+<polygon points="155,39 157.6,38.584 157.6,39.416" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅱ" data-view="main" id="arrow244"/>
+<polygon points="245.5,39 242.9,39.416 242.9,38.584" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅱ" data-view="main" id="arrow245"/>
+<text x="200.25" y="37.9" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="段长Ⅱ" data-view="main" id="dimension246">90.5</text>
+<line x1="317.5" y1="60.4" x2="317.5" y2="37" class="thin" data-role="extension" data-name="段长Ⅲ" data-view="main" id="extension247"/>
+<line x1="245.5" y1="39" x2="317.5" y2="39" class="dimline" data-role="dimension" data-name="段长Ⅲ" data-view="main" id="dimension248"/>
+<polygon points="245.5,39 248.1,38.584 248.1,39.416" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅲ" data-view="main" id="arrow249"/>
+<polygon points="317.5,39 314.9,39.416 314.9,38.584" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅲ" data-view="main" id="arrow250"/>
+<text x="281.5" y="37.9" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="段长Ⅲ" data-view="main" id="dimension251">72</text>
+<line x1="335" y1="60.4" x2="335" y2="37" class="thin" data-role="extension" data-name="段长Ⅳ" data-view="main" id="extension252"/>
+<line x1="317.5" y1="39" x2="335" y2="39" class="dimline" data-role="dimension" data-name="段长Ⅳ" data-view="main" id="dimension253"/>
+<polygon points="317.5,39 320.1,38.584 320.1,39.416" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅳ" data-view="main" id="arrow254"/>
+<polygon points="335,39 332.4,39.416 332.4,38.584" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅳ" data-view="main" id="arrow255"/>
+<text x="326.25" y="37.9" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="段长Ⅳ" data-view="main" id="dimension256">17.5</text>
+<line x1="354" y1="65.9" x2="354" y2="37" class="thin" data-role="extension" data-name="段长Ⅴ" data-view="main" id="extension257"/>
+<line x1="335" y1="39" x2="354" y2="39" class="dimline" data-role="dimension" data-name="段长Ⅴ" data-view="main" id="dimension258"/>
+<polygon points="335,39 337.6,38.584 337.6,39.416" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅴ" data-view="main" id="arrow259"/>
+<polygon points="354,39 351.4,39.416 351.4,38.584" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅴ" data-view="main" id="arrow260"/>
+<text x="344.5" y="37.9" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="段长Ⅴ" data-view="main" id="dimension261">19</text>
+<line x1="360" y1="68.9" x2="360" y2="37" class="thin" data-role="extension" data-name="段长Ⅵ" data-view="main" id="extension262"/>
+<line x1="354" y1="39" x2="360" y2="39" class="dimline" data-role="dimension" data-name="段长Ⅵ" data-view="main" id="dimension263"/>
+<polygon points="354,39 356.6,38.584 356.6,39.416" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅵ" data-view="main" id="arrow264"/>
+<polygon points="360,39 357.4,39.416 357.4,38.584" class="thin solid" fill="#000" data-role="arrow" data-name="段长Ⅵ" data-view="main" id="arrow265"/>
+<text x="357" y="37.9" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="段长Ⅵ" data-view="main" id="dimension266">6</text>
+<line x1="56.5" y1="69" x2="46" y2="69" class="thin" data-role="extension" data-name="φ40k6" data-view="main" id="extension267"/>
+<line x1="56.5" y1="109" x2="46" y2="109" class="thin" data-role="extension" data-name="φ40k6" data-view="main" id="extension268"/>
+<line x1="48" y1="109" x2="48" y2="69" class="dimline" data-role="dimension" data-name="φ40k6" data-view="main" id="dimension269"/>
+<polygon points="48,109 47.584,106.4 48.416,106.4" class="thin solid" fill="#000" data-role="arrow" data-name="φ40k6" data-view="main" id="arrow270"/>
+<polygon points="48,69 48.416,71.6 47.584,71.6" class="thin solid" fill="#000" data-role="arrow" data-name="φ40k6" data-view="main" id="arrow271"/>
+<text x="47" y="89" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 47 89)" data-role="dimension" data-name="φ40k6" data-view="main" id="dimension272">φ40 k6</text>
+<line x1="193" y1="111.5" x2="193" y2="66.5" class="dimline" data-role="dimension" data-name="φ45-②" data-feature="seg2.od" data-view="main" id="dimension273"/>
+<polygon points="193,111.5 192.584,108.9 193.416,108.9" class="thin solid" fill="#000" data-role="arrow" data-name="φ45-②" data-view="main" id="arrow274"/>
+<polygon points="193,66.5 193.416,69.1 192.584,69.1" class="thin solid" fill="#000" data-role="arrow" data-name="φ45-②" data-view="main" id="arrow275"/>
+<text x="192" y="73" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 192 73)" data-role="dimension" data-name="φ45-②" data-view="main" id="dimension276">φ45</text>
+<line x1="344.5" y1="111.5" x2="344.5" y2="66.5" class="dimline" data-role="dimension" data-name="φ45-⑤" data-feature="seg5.od" data-view="main" id="dimension277"/>
+<polygon points="344.5,111.5 344.084,108.9 344.916,108.9" class="thin solid" fill="#000" data-role="arrow" data-name="φ45-⑤" data-view="main" id="arrow278"/>
+<polygon points="344.5,66.5 344.916,69.1 344.084,69.1" class="thin solid" fill="#000" data-role="arrow" data-name="φ45-⑤" data-view="main" id="arrow279"/>
+<text x="343.5" y="73" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 343.5 73)" data-role="dimension" data-name="φ45-⑤" data-view="main" id="dimension280">φ45</text>
+<line x1="249.5" y1="114" x2="249.5" y2="64" class="dimline" data-role="dimension" data-name="φ50r6" data-feature="seg3.od" data-view="main" id="dimension281"/>
+<polygon points="249.5,114 249.084,111.4 249.916,111.4" class="thin solid" fill="#000" data-role="arrow" data-name="φ50r6" data-view="main" id="arrow282"/>
+<polygon points="249.5,64 249.916,66.6 249.084,66.6" class="thin solid" fill="#000" data-role="arrow" data-name="φ50r6" data-view="main" id="arrow283"/>
+<text x="248.5" y="73" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 248.5 73)" data-role="dimension" data-name="φ50r6" data-view="main" id="dimension284">φ50 r6</text>
+<line x1="326.25" y1="117" x2="326.25" y2="61" class="dimline" data-role="dimension" data-name="φ56" data-feature="seg4.od" data-view="main" id="dimension285"/>
+<polygon points="326.25,117 325.834,114.4 326.666,114.4" class="thin solid" fill="#000" data-role="arrow" data-name="φ56" data-view="main" id="arrow286"/>
+<polygon points="326.25,61 326.666,63.6 325.834,63.6" class="thin solid" fill="#000" data-role="arrow" data-name="φ56" data-view="main" id="arrow287"/>
+<text x="325.25" y="71" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 325.25 71)" data-role="dimension" data-name="φ56" data-view="main" id="dimension288">φ56</text>
+<line x1="358.5" y1="68" x2="370" y2="68" class="thin" data-role="extension" data-name="φ42" data-view="main" id="extension289"/>
+<line x1="358.5" y1="110" x2="370" y2="110" class="thin" data-role="extension" data-name="φ42" data-view="main" id="extension290"/>
+<line x1="368" y1="110" x2="368" y2="68" class="dimline" data-role="dimension" data-name="φ42" data-view="main" id="dimension291"/>
+<polygon points="368,110 367.584,107.4 368.416,107.4" class="thin solid" fill="#000" data-role="arrow" data-name="φ42" data-view="main" id="arrow292"/>
+<polygon points="368,68 368.416,70.6 367.584,70.6" class="thin solid" fill="#000" data-role="arrow" data-name="φ42" data-view="main" id="arrow293"/>
+<text x="372.5" y="89" font-size="3.5" text-anchor="middle" class="txt" transform="rotate(-90 372.5 89)" data-role="dimension" data-name="φ42" data-view="main" id="dimension294">φ42</text>
+<line x1="65" y1="89.6" x2="65" y2="129" class="thin" data-role="extension" data-name="键槽长Ⅰ" data-view="main" id="extension295"/>
+<line x1="145" y1="89.6" x2="145" y2="129" class="thin" data-role="extension" data-name="键槽长Ⅰ" data-view="main" id="extension296"/>
+<line x1="65" y1="127" x2="145" y2="127" class="dimline" data-role="dimension" data-name="键槽长Ⅰ" data-view="main" id="dimension297"/>
+<polygon points="65,127 67.6,126.584 67.6,127.416" class="thin solid" fill="#000" data-role="arrow" data-name="键槽长Ⅰ" data-view="main" id="arrow298"/>
+<polygon points="145,127 142.4,127.416 142.4,126.584" class="thin solid" fill="#000" data-role="arrow" data-name="键槽长Ⅰ" data-view="main" id="arrow299"/>
+<text x="104.6" y="125.8" font-size="3.5" text-anchor="end" class="txt" data-role="dimension" data-name="键槽长Ⅰ" data-view="main" id="dimension300">80</text>
+<text x="105.4" y="123.8" font-size="2" text-anchor="start" class="txt" data-role="dimension" data-name="upper deviation" data-view="main" id="dimension301">+0.3</text>
+<text x="105.4" y="126.3" font-size="2" text-anchor="start" class="txt" data-role="dimension" data-name="lower deviation" data-view="main" id="dimension302">0</text>
+<line x1="55" y1="89.6" x2="55" y2="137" class="thin" data-role="extension" data-name="键槽位Ⅰ" data-view="main" id="extension303"/>
+<line x1="65" y1="109.6" x2="65" y2="137" class="thin" data-role="extension" data-name="键槽位Ⅰ" data-view="main" id="extension304"/>
+<line x1="55" y1="135" x2="65" y2="135" class="dimline" data-role="dimension" data-name="键槽位Ⅰ" data-view="main" id="dimension305"/>
+<polygon points="55,135 52.4,135.416 52.4,134.584" class="thin solid" fill="#000" data-role="arrow" data-name="键槽位Ⅰ" data-view="main" id="arrow306"/>
+<polygon points="65,135 67.6,134.584 67.6,135.416" class="thin solid" fill="#000" data-role="arrow" data-name="键槽位Ⅰ" data-view="main" id="arrow307"/>
+<text x="60" y="133.9" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="键槽位Ⅰ" data-view="main" id="dimension308"></text>
+<text x="66.5" y="133.8" font-size="3.5" text-anchor="start" class="txt" data-role="dimension" data-name="键槽位Ⅰ" data-view="main" id="dimension309">10</text>
+<line x1="250" y1="89.6" x2="250" y2="129" class="thin" data-role="extension" data-name="键槽长Ⅲ" data-view="main" id="extension310"/>
+<line x1="313" y1="89.6" x2="313" y2="129" class="thin" data-role="extension" data-name="键槽长Ⅲ" data-view="main" id="extension311"/>
+<line x1="250" y1="127" x2="313" y2="127" class="dimline" data-role="dimension" data-name="键槽长Ⅲ" data-view="main" id="dimension312"/>
+<polygon points="250,127 252.6,126.584 252.6,127.416" class="thin solid" fill="#000" data-role="arrow" data-name="键槽长Ⅲ" data-view="main" id="arrow313"/>
+<polygon points="313,127 310.4,127.416 310.4,126.584" class="thin solid" fill="#000" data-role="arrow" data-name="键槽长Ⅲ" data-view="main" id="arrow314"/>
+<text x="281.1" y="125.8" font-size="3.5" text-anchor="end" class="txt" data-role="dimension" data-name="键槽长Ⅲ" data-view="main" id="dimension315">63</text>
+<text x="281.9" y="123.8" font-size="2" text-anchor="start" class="txt" data-role="dimension" data-name="upper deviation" data-view="main" id="dimension316">+0.3</text>
+<text x="281.9" y="126.3" font-size="2" text-anchor="start" class="txt" data-role="dimension" data-name="lower deviation" data-view="main" id="dimension317">0</text>
+<line x1="245.5" y1="89.6" x2="245.5" y2="137" class="thin" data-role="extension" data-name="键槽位Ⅲ" data-view="main" id="extension318"/>
+<line x1="250" y1="114.6" x2="250" y2="137" class="thin" data-role="extension" data-name="键槽位Ⅲ" data-view="main" id="extension319"/>
+<line x1="245.5" y1="135" x2="250" y2="135" class="dimline" data-role="dimension" data-name="键槽位Ⅲ" data-view="main" id="dimension320"/>
+<polygon points="245.5,135 242.9,135.416 242.9,134.584" class="thin solid" fill="#000" data-role="arrow" data-name="键槽位Ⅲ" data-view="main" id="arrow321"/>
+<polygon points="250,135 252.6,134.584 252.6,135.416" class="thin solid" fill="#000" data-role="arrow" data-name="键槽位Ⅲ" data-view="main" id="arrow322"/>
+<text x="247.75" y="133.9" font-size="3.5" text-anchor="middle" class="txt" data-role="dimension" data-name="键槽位Ⅲ" data-view="main" id="dimension323"></text>
+<text x="251.5" y="133.8" font-size="3.5" text-anchor="start" class="txt" data-role="dimension" data-name="键槽位Ⅲ" data-view="main" id="dimension324">4.5</text>
+<line x1="55.675" y1="69.675" x2="61" y2="60.5" class="thin" data-role="leader" data-name="倒角" data-view="main" id="leader325"/>
+<polygon points="55.675,69.675 56.475,67.596 57.084,67.949" class="thin solid" fill="#000" data-role="arrow" data-name="倒角" data-view="main" id="arrow326"/>
+<line x1="61" y1="60.5" x2="62.6" y2="60.5" class="thin" data-role="leader" data-name="倒角" data-view="main" id="leader327"/>
+<text x="63.3" y="60.5" font-size="3.5" text-anchor="start" class="txt" data-role="text" data-name="倒角" data-view="main" id="text328">2×1.5×45°</text>
+<line x1="154.56" y1="68.56" x2="147" y2="60" class="thin" data-role="leader" data-name="圆角R1.5" data-view="main" id="leader329"/>
+<polygon points="154.56,68.56 152.84,67.144 153.368,66.678" class="thin solid" fill="#000" data-role="arrow" data-name="圆角R1.5" data-view="main" id="arrow330"/>
+<line x1="147" y1="60" x2="145.6" y2="60" class="thin" data-role="leader" data-name="圆角R1.5" data-view="main" id="leader331"/>
+<text x="144.9" y="60" font-size="3.5" text-anchor="end" class="txt" data-role="text" data-name="圆角R1.5" data-view="main" id="text332">R1</text>
+<line x1="317.14" y1="63.64" x2="323.5" y2="54" class="thin" data-role="leader" data-name="圆角R0.5" data-view="main" id="leader333"/>
+<polygon points="317.14,63.64 318.058,61.61 318.645,61.997" class="thin solid" fill="#000" data-role="arrow" data-name="圆角R0.5" data-view="main" id="arrow334"/>
+<line x1="323.5" y1="54" x2="324.9" y2="54" class="thin" data-role="leader" data-name="圆角R0.5" data-view="main" id="leader335"/>
+<text x="325.6" y="54" font-size="3.5" text-anchor="start" class="txt" data-role="text" data-name="圆角R0.5" data-view="main" id="text336">R0.5</text>
+<rect x="62" y="47" width="7" height="6" class="thin" fill="none" data-role="tolerance-frame" data-name="φ40跳动" data-view="main" id="tolerance-frame337"/>
+<rect x="69" y="47" width="15" height="6" class="thin" fill="none" data-role="tolerance-frame" data-name="φ40跳动" data-view="main" id="tolerance-frame338"/>
+<text x="76.5" y="52.1" font-size="3" text-anchor="middle" class="txt" data-role="text" data-name="φ40跳动" data-view="main" id="text339">0.02</text>
+<rect x="84" y="47" width="14" height="6" class="thin" fill="none" data-role="tolerance-frame" data-name="φ40跳动" data-view="main" id="tolerance-frame340"/>
+<text x="91" y="52.1" font-size="3" text-anchor="middle" class="txt" data-role="text" data-name="φ40跳动" data-view="main" id="text341">A—B</text>
+<line x1="69" y1="53" x2="69" y2="47" class="thin" data-role="tolerance-frame" data-name="φ40跳动" data-view="main" id="tolerance-frame342"/>
+<line x1="84" y1="53" x2="84" y2="47" class="thin" data-role="tolerance-frame" data-name="φ40跳动" data-view="main" id="tolerance-frame343"/>
+<circle cx="65.5" cy="50" r="1" class="thin" fill="none" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol344"/>
+<line x1="66.05" y1="49.16" x2="67.3" y2="47.9" class="thin" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol345"/>
+<line x1="67.3" y1="47.9" x2="67.184" y2="48.335" class="thin" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol346"/>
+<line x1="67.3" y1="47.9" x2="66.865" y2="48.016" class="thin" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol347"/>
+<line x1="80" y1="53" x2="80" y2="67.8" class="thin" data-role="leader" data-name="φ40跳动" data-view="main" id="leader348"/>
+<polygon points="80,69 79.648,66.8 80.352,66.8" class="thin solid" fill="#000" data-role="arrow" data-name="φ40跳动" data-view="main" id="arrow349"/>
+<rect x="186" y="47" width="7" height="6" class="thin" fill="none" data-role="tolerance-frame" data-name="右颈跳动" data-view="main" id="tolerance-frame350"/>
+<rect x="193" y="47" width="15" height="6" class="thin" fill="none" data-role="tolerance-frame" data-name="右颈跳动" data-view="main" id="tolerance-frame351"/>
+<text x="200.5" y="52.1" font-size="3" text-anchor="middle" class="txt" data-role="text" data-name="右颈跳动" data-view="main" id="text352">0.005</text>
+<rect x="208" y="47" width="14" height="6" class="thin" fill="none" data-role="tolerance-frame" data-name="右颈跳动" data-view="main" id="tolerance-frame353"/>
+<text x="215" y="52.1" font-size="3" text-anchor="middle" class="txt" data-role="text" data-name="右颈跳动" data-view="main" id="text354">A—B</text>
+<line x1="193" y1="53" x2="193" y2="47" class="thin" data-role="tolerance-frame" data-name="右颈跳动" data-view="main" id="tolerance-frame355"/>
+<line x1="208" y1="53" x2="208" y2="47" class="thin" data-role="tolerance-frame" data-name="右颈跳动" data-view="main" id="tolerance-frame356"/>
+<circle cx="189.5" cy="50" r="1" class="thin" fill="none" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol357"/>
+<line x1="190.05" y1="49.16" x2="191.3" y2="47.9" class="thin" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol358"/>
+<line x1="191.3" y1="47.9" x2="191.184" y2="48.335" class="thin" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol359"/>
+<line x1="191.3" y1="47.9" x2="190.865" y2="48.016" class="thin" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol360"/>
+<line x1="218.5" y1="53" x2="218.5" y2="65.3" class="thin" data-role="leader" data-name="右颈跳动" data-view="main" id="leader361"/>
+<polygon points="218.5,66.5 218.148,64.3 218.852,64.3" class="thin solid" fill="#000" data-role="arrow" data-name="右颈跳动" data-view="main" id="arrow362"/>
+<rect x="250" y="47" width="7" height="6" class="thin" fill="none" data-role="tolerance-frame" data-name="φ50跳动" data-view="main" id="tolerance-frame363"/>
+<rect x="257" y="47" width="15" height="6" class="thin" fill="none" data-role="tolerance-frame" data-name="φ50跳动" data-view="main" id="tolerance-frame364"/>
+<text x="264.5" y="52.1" font-size="3" text-anchor="middle" class="txt" data-role="text" data-name="φ50跳动" data-view="main" id="text365">0.012</text>
+<rect x="272" y="47" width="14" height="6" class="thin" fill="none" data-role="tolerance-frame" data-name="φ50跳动" data-view="main" id="tolerance-frame366"/>
+<text x="279" y="52.1" font-size="3" text-anchor="middle" class="txt" data-role="text" data-name="φ50跳动" data-view="main" id="text367">A—B</text>
+<line x1="257" y1="53" x2="257" y2="47" class="thin" data-role="tolerance-frame" data-name="φ50跳动" data-view="main" id="tolerance-frame368"/>
+<line x1="272" y1="53" x2="272" y2="47" class="thin" data-role="tolerance-frame" data-name="φ50跳动" data-view="main" id="tolerance-frame369"/>
+<circle cx="253.5" cy="50" r="1" class="thin" fill="none" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol370"/>
+<line x1="254.05" y1="49.16" x2="255.3" y2="47.9" class="thin" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol371"/>
+<line x1="255.3" y1="47.9" x2="255.184" y2="48.335" class="thin" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol372"/>
+<line x1="255.3" y1="47.9" x2="254.865" y2="48.016" class="thin" data-role="tolerance-symbol" data-name="圆跳动" id="tolerance-symbol373"/>
+<line x1="260" y1="53" x2="260" y2="62.8" class="thin" data-role="leader" data-name="φ50跳动" data-view="main" id="leader374"/>
+<polygon points="260,64 259.648,61.8 260.352,61.8" class="thin solid" fill="#000" data-role="arrow" data-name="φ50跳动" data-view="main" id="arrow375"/>
+<polygon points="217,111.5 220,111.5 218.5,114.1" class="thin solid" fill="#000" data-role="datum" data-name="A" data-view="main" id="datum376"/>
+<line x1="218.5" y1="114.1" x2="218.5" y2="116.5" class="thin" data-role="datum" data-name="A" data-view="main" id="datum377"/>
+<rect x="215.5" y="116.5" width="6" height="6" class="thin" fill="none" data-role="datum" data-name="A" data-view="main" id="datum378"/>
+<text x="218.5" y="120.375" font-size="2.5" text-anchor="middle" class="txt" data-role="text" data-name="A" data-view="main" id="text379">A</text>
+<polygon points="343,111.5 346,111.5 344.5,114.1" class="thin solid" fill="#000" data-role="datum" data-name="B" data-view="main" id="datum380"/>
+<line x1="344.5" y1="114.1" x2="344.5" y2="116.5" class="thin" data-role="datum" data-name="B" data-view="main" id="datum381"/>
+<rect x="341.5" y="116.5" width="6" height="6" class="thin" fill="none" data-role="datum" data-name="B" data-view="main" id="datum382"/>
+<text x="344.5" y="120.375" font-size="2.5" text-anchor="middle" class="txt" data-role="text" data-name="B" data-view="main" id="text383">B</text>
+<polygon points="245,64.2 243.672,61.9 246.328,61.9 245,64.2" class="ra" fill="none" data-role="roughness" data-name="φ50粗糙度" data-view="main" id="roughness384"/>
+<line x1="245" y1="64.2" x2="247.309" y2="60.2" class="ra" data-role="roughness" data-name="φ50粗糙度" data-view="main" id="roughness385"/>
+<line x1="247.309" y1="60.2" x2="255.784" y2="60.2" class="ra" data-role="roughness" data-name="φ50粗糙度" data-view="main" id="roughness386"/>
+<text x="248.009" y="62.75" font-size="2.5" text-anchor="start" class="txt" data-role="text" data-name="φ50粗糙度" data-view="main" id="text387">Ra1.6</text>
+<line x1="317.3" y1="62.4" x2="304.5" y2="62.4" class="ra" data-role="leader" data-name="端面粗糙度" data-view="main" id="leader388"/>
+<polygon points="317.3,62.4 315.3,62.72 315.3,62.08" class="thin solid" fill="#000" data-role="arrow" data-name="端面粗糙度" data-view="main" id="arrow389"/>
+<polygon points="304.5,62.4 303.172,60.1 305.828,60.1 304.5,62.4" class="ra" fill="none" data-role="roughness" data-name="端面粗糙度" data-view="main" id="roughness390"/>
+<line x1="304.5" y1="62.4" x2="306.809" y2="58.4" class="ra" data-role="roughness" data-name="端面粗糙度" data-view="main" id="roughness391"/>
+<line x1="306.809" y1="58.4" x2="315.284" y2="58.4" class="ra" data-role="roughness" data-name="端面粗糙度" data-view="main" id="roughness392"/>
+<text x="307.509" y="60.95" font-size="2.5" text-anchor="start" class="txt" data-role="text" data-name="端面粗糙度" data-view="main" id="text393">Ra3.2</text>
+<polygon points="379.673,237 377.814,233.78 381.532,233.78 379.673,237" class="ra" fill="none" data-role="roughness" data-name="uniform" data-view="note" id="roughness394"/>
+<line x1="379.673" y1="237" x2="382.906" y2="231.4" class="ra" data-role="roughness" data-name="uniform" data-view="note" id="roughness395"/>
+<line x1="382.906" y1="231.4" x2="394.771" y2="231.4" class="ra" data-role="roughness" data-name="uniform" data-view="note" id="roughness396"/>
+<text x="383.886" y="234.65" font-size="3.5" text-anchor="start" class="txt" data-role="text" data-name="uniform" data-view="note" id="text397">Ra6.3</text>
+<text x="399.684" y="234.65" font-size="5.04" text-anchor="start" class="txt" data-role="text" data-name="uniform" data-view="note" id="text398">(√)</text>
+</svg>

@@ -11,7 +11,7 @@
 
 用法：
   python3 verify_book_state.py <book> <lib_dir> [--raw <raw_root>] [--since YYYY-MM-DD]
-  例：python3 verify_book_state.py handbook ~/.hermes/lib/mdkit/lib/handbook \\
+  例：python3 verify_book_state.py handbook lib/handbook \\
         --raw 知识库根/raw --since 2026-10-22
 
 判据：快照「已变 / 缺」必须为 0；断言实测 == 进度表；进度表状态只能是四态之一；
@@ -26,7 +26,14 @@ import subprocess
 import sys
 
 STATES = ("未开始", "进行中", "待验收（自检已过）", "已验收（抽查过）")
-PY = [os.path.expanduser("~/.local/bin/python3.12"), "/usr/bin/python3"]
+import shutil
+PY = [p for p in (
+    os.environ.get("MDKIT_PYTHON"),
+    shutil.which("python3.12"),
+    "/usr/bin/python3",
+    sys.executable,
+) if p and os.path.exists(p)]
+PY = list(dict.fromkeys(PY))
 
 
 def sha(p):
@@ -108,7 +115,7 @@ def run_tests(lib_dir):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("book", help="短代号，如 handbook")
-    ap.add_argument("lib_dir", help="章库目录，如 ~/.hermes/lib/mdkit/lib/handbook")
+    ap.add_argument("lib_dir", help="章库目录，如 lib/handbook")
     ap.add_argument("--raw", default=None, help="raw 根目录（可选，查今日是否有写入）")
     ap.add_argument("--since", default=None, help="查 raw 改动的起始日期，默认今天")
     a = ap.parse_args()

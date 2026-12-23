@@ -6,7 +6,7 @@
 跑 6 分钟后拿到全 null。改用「整本逐页 OCR + 页脚页码」这条链，本脚本做其中两步。
 
 前置（只跑一次，约 0.6 s/页）：
-    ~/.hermes/lib/mdkit/bin/ocrpdf <整本.pdf> 1 <总页> _full_ocr
+    bin/ocrpdf <整本.pdf> 1 <总页> _full_ocr
 
 用法：
     handbook_scan.py footer  _full_ocr -o books/<book>/页脚扫描.jsonl

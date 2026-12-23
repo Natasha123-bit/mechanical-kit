@@ -6,10 +6,10 @@
 
 | 项 | 值 |
 |---|---|
-| PDF | `~/Documents/机械制图.pdf`，331 页，23 MB，**无文本层**（整本 OCR） |
+| PDF | `$MDKIT_KB/books/机械制图.pdf`，331 页，23 MB，**无文本层**（整本 OCR） |
 | 页图 | `知识库根/raw/assets/drawing/chNN/pNNN.png`，scale 4，238 MB |
 | 全章 OCR | `知识库根/raw/sources/drawing/chNN-全章OCR.md`（11 个） |
-| 章节地图 | `~/.hermes/lib/mdkit/books/drawing/章节地图.{json,md}` |
+| 章节地图 | `$MDKIT_BOOKS/drawing/章节地图.{json,md}` |
 | 图表清单 | `books/drawing/图表清单.json`：440 图 / 31 表 / 49 附表 |
 | 页码 | 页眉 `12  第一章 制图的基本知识` → **印刷页 = PDF 页 − 8**，136 页锚点零例外 |
 | 章号 | **汉字**（第一章…第九章），`chmap` 的阿拉伯数字正则失效，用 `books/drawing/parse_header_pages.py` |
@@ -35,11 +35,11 @@
 - **L2** 画法函数 → `lib/drawing/*.py`，返回 `图形`，**必须**经 `_prim` 的原语（`线/圆/弧/矩形/文/剖面线/尺寸H/尺寸V/引出线/公差框/基准/粗糙度`）
 - **L3** 图幅层 → `lib/drawing/sheet.py`（`图框()` `标题栏()` `明细栏()` `序号()`）
 
-## 已就位的接口（Hermes 写，ZCode 不许重写）
+## 已就位的接口（已固定接口，不要重写）
 
 - `lib/drawing/_prim.py`：`图形`（elems/注记/bbox）+ `拼()` + `校验图元()` + `落图()`。`校验图元` 拒收非 AST 元素、未知图元种类、`STYLES` 之外线型（手写 `<path>`/`hairline` 直接抛错），双解释器自检通过。
 - `lib/drawing/_demo_thread.py`：M12 外螺纹画法样板，**已跑通全链**——SVG → Chrome → PDF → `bin/renderall` → PNG → `verify_drawing_lines.py`。像素实测：大径线 50–95 mm 全长（粗 0.36 mm）、小径线从倒角内侧 52 mm 起（细 0.18 mm），2 : 1 线宽档成立；空白行 0 段（无误画）。
-- 出图链模板：`draw/gear_pipeline/build.sh`（`gear_draw.py` 参数化零件图 + 六项几何校验 + `verify_raster.py`）。
+- 当前零件图模板：`skills/mechanical-homework/examples/worm-wheel-11-3/`（`calc.json` → `SemSheet` → `features.json` → `lib/drawing/charter/check.py`）；`draw/gear_pipeline/` 是历史 svgwrite 参考，不作新生成器模板。
 
 ## 容易踩的坑
 

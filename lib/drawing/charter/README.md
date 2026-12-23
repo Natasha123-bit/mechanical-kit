@@ -2,7 +2,7 @@
 
 生成器出图之后，用这套东西验收。四层各管一件事，一条命令跑完。
 
-> 本文件说明**怎么用**；做到哪了、下一步做什么，见 `ITERATIONS.md`。
+> 本文件说明**怎么用**；规则条数与覆盖状态以 `check_charter.py` 的实测输出为准。
 
 ## 一条命令
 
@@ -20,7 +20,7 @@ python3 lib/drawing/charter/check.py 图.svg \
   + 汇总 + L4 返回码。证据和图纸版本绑死，事后能对账。
 - `--no-browser` 跳过量测，L3 六条全部判未检查。
 
-依赖：本机 headless Chromium（`~/.hermes/tools/chromium-1208/...`），可用 `CHROME` 环境变量覆盖。
+依赖：本机 Chromium/Chrome，可用 `MDKIT_CHROME` / `CHROME` 环境变量或 `mdkit config --set chrome=...` 指定；`mdkit doctor` 会显示实际解析路径。
 
 ## 四层
 
@@ -30,7 +30,7 @@ python3 lib/drawing/charter/check.py 图.svg \
 | L1 | `check_rules.py` A 段 | 图元之间关系对不对：尺寸四件套、界线越过量、剖切字母、键槽对计算书、断面缺口方向、变换可解析 | 12 |
 | L2 | `check_rules.py` B 段 | 几何成不成立：圆弧能不能画、圆角接没接上、剖面线在不在轮廓内、重复线、越框、**该画的线画了没有**、**该盖的区间盖没盖** | 11 |
 | L3 | `check_rules.py` C 段 | 东西撞不撞：文字互压、字压线（含圆/弧/路径）、尺寸线穿插、实心符号压字 | 6 |
-| L4 | `mutants.py` | 检查器自己看不看得见错（注错 27 个） | 27 注入 |
+| L4 | `mutants.py` | 检查器自己看不看得见错 | 以运行输出为准 |
 | common | `common/*.py` | 任何工程图都该查：基准符号、圆跳动、公差框、字体、字形覆盖、线宽、表格 | 10 |
 | part | `part/*.py` | 零件类型画法（`--part` 加载）：轴 4 条 / 齿轮 3 条 | 4 / 3 |
 
@@ -81,7 +81,7 @@ devloop.sh build_shaft.py --svg 轴图.svg --calc calc.json --fig-no CS2-01 --pa
 不传就只有 L0~L3 + `common`，零件层规则（P-01、P-03~P-06 / P-11~P-13）不会跑。
 退出码：0 无 ✗ / 1 有 ✗ / 2 build、截图或检查器自身失败——截图仍会出，方便看错在哪。
 
-## 四种状态
+## 五种状态
 
 | 状态 | 含义 |
 |---|---|
@@ -89,8 +89,11 @@ devloop.sh build_shaft.py --svg 轴图.svg --calc calc.json --fig-no CS2-01 --pa
 | ✗ 不通过 | 跑了，不合格 |
 | ! 警示 | 跑了，但判据是可选项（如命名覆盖率） |
 | ? 未检查 | **没有判据或缺少输入**——不算通过 |
+| — 不适用 | 规则不适用于该零件类型（由 `--part` 判定并给理由）——不计入通过，也不计入未检查 |
 
-「未检查」不会混进 ✓ 里。`check.py` 末尾会把未检查清单单独列出来（CHK-08 要求）。
+「未检查」不会混进 ✓ 里。`check.py` 末尾会把未检查清单和「不适用」清单（含理由）单独列出来（CHK-08 要求）。
+`--part gear` 时 `L1-06`、`L1-11`、`L2-14` 判「不适用」：齿轮没有移出断面的剖切字母/键槽开口判据，
+也没有轴段表（不伪造数据，不硬凑通过）。
 
 ## 退出码
 
@@ -136,8 +139,8 @@ python3 lib/drawing/charter/check.py 齿轮图.svg --calc calc.json --part gear
 - 轴肩线画满那条（`L2-14`）放在 L2 而不是 part 层：只要有 `calc` 段表就能跑，不加 `--part` 也生效。
 - `part/shaft.py`（P-01/P-03~P-06）从 `calc.json` 的 `派生.段界/半径/台阶/圆角/倒角` 与 `键` 读期望值，
   几何从图上看（轴线取最长水平中心线、X0 取轮廓最左点），**不靠 `data-name` 配对**
-- `part/gear.py`（P-11~P-13）靠 `data-feature`（tip/root/pitch/bore/hole）定位齿部，
-  读数与计算书的直径集/线性集一一对应
+- `part/gear.py`（P-11~P-13）靠 `data-feature`（tip/root/pitch、bore.*/hole.* 等，约定见 `features.schema.md`）定位，
+  读数与计算书的直径集/线性集（含 `键.*.b` 键宽）一一对应；P-12 兼容 `bore`/`hole` 与 `bore.*`/`hole.*` 前缀
 - 报告里单独一节；缺输入（没有 calc 段表、没有 `data-feature`）判「未检查」并说明缺什么，不算通过
 
 ## 碰撞判据：线宽胶囊 + 净距
